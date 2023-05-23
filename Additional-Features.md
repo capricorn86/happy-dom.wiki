@@ -20,31 +20,3 @@ window.setTimeout(() => {
 });
 window.happyDOM.cancelAsync();
 ```
-
-# Window Size
-
-## setInnerWidth()
-
-Sets the property `window.innerWidth` and dispatches a "resize" event.
-
-```javascript
-window.happyDOM.setInnerWidth(1920);
-```
-
-## setInnerHeight()
-
-Sets the property `window.innerHeight` and dispatches a "resize" event.
-
-```javascript
-window.happyDOM.setInnerHeight(1080);
-```
-
-# URL
-
-## setURL()
-
-Sets the property `window.location.href`.
-
-```javascript
-window.happyDOM.setURL('https://localhost:3000');
-```
