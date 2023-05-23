@@ -29,7 +29,7 @@ const window = new Window({
 });
 ```
 
-# Changing Window Size
+## Changing Window Size
 
 ### setInnerWidth()
 
