@@ -8,9 +8,7 @@ const window = new Window({
 });
 ```
 
-## Changing URL
-
-### setURL()
+## setURL()
 
 Sets the property `Window.location.href`.
 
@@ -24,27 +22,17 @@ The window size can be sent as properties to the constructor. The window size is
 
 ```javascript
 const window = new Window({
-   innerWidth: 1920,
-   innerHeight: 1080
+   width: 1920,
+   height: 1080
 });
 ```
 
-## Changing Window Size
+## setWindowSize()
 
-### setInnerWidth()
-
-Sets the property `Window.innerWidth` and dispatches a "resize" event.
+Sets the properties `Window.innerWidth` and `Window.innerHeight`. Dispatches a "resize" event.
 
 ```javascript
-window.happyDOM.setInnerWidth(1920);
-```
-
-### setInnerHeight()
-
-Sets the property `Window.innerHeight` and dispatches a "resize" event.
-
-```javascript
-window.happyDOM.setInnerHeight(1080);
+window.happyDOM.setWindowSize({ width: 1920, height: 1080 });
 ```
 
 # Settings
