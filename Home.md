@@ -1,1 +1,7 @@
 Welcome to the happy-dom wiki!
+
+* [Getting Started](https://github.com/capricorn86/happy-dom/wiki/Getting-started)
+* [Settings](https://github.com/capricorn86/happy-dom/wiki/Settings)
+* [Server-Side Rendering](https://github.com/capricorn86/happy-dom/wiki/Server-Side-Rendering)
+* [Virtual Machine Context](https://github.com/capricorn86/happy-dom/wiki/Virtual-Machine-Context)
+* [Additional Features](https://github.com/capricorn86/happy-dom/wiki/Additional-Features)
