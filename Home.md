@@ -1,4 +1,4 @@
-Welcome to the happy-dom wiki!
+Welcome to the Happy DOM wiki!
 
 * [Getting Started](https://github.com/capricorn86/happy-dom/wiki/Getting-started)
 * [Settings](https://github.com/capricorn86/happy-dom/wiki/Settings)
