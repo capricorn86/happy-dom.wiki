@@ -18,7 +18,7 @@ window.happyDOM.setURL('https://localhost:3000');
 
 # Window Size
 
-The window size can be sent as properties to the constructor. The window size is 1024px x 768px.
+The window size can be sent as properties to the constructor. The window size defaults to the width "1024" and height "768".
 
 ```javascript
 const window = new Window({
