@@ -13,9 +13,9 @@ A simple example of how you can use Happy DOM.
 import { Window } from 'happy-dom';
 
 const window = new Window({
-   url: 'https://localhost:8080',
-   innerWidth: 1024,
-   innerHeight: 768
+   url: 'https://localhost:8080',,
+   width: 1024,
+   height: 768
 });
 const document = window.document;
 
