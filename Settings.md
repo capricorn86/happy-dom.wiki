@@ -2,6 +2,8 @@
 
 The URL can be sent as a property to the constructor. The URL defaults to "about:blank".
 
+The URL has to be set in order for relative URL:s to work in the Happy DOM environment.
+
 ```javascript
 const window = new Window({
    url: 'https://localhost:8080'
