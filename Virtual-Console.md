@@ -73,7 +73,7 @@ window.console.clear();
 
 ## Use Another Console
 
-It is possible to replace the Virtual Console with another console (such as the Node.js console).
+It is possible to replace the Virtual Console with another console (such as with the Node.js console).
 
 ```javascript
 import { Window } from 'happy-dom';
