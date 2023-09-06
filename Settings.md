@@ -36,6 +36,14 @@ Sets the properties `Window.innerWidth` and `Window.innerHeight`. Dispatches a "
 ```javascript
 window.happyDOM.setWindowSize({ width: 1920, height: 1080 });
 ```
+# Console
+Happy DOM uses a [Virtual Console](https://github.com/capricorn86/happy-dom/wiki/Virtual-Console) by default on the `Window.console` property. It is possible to send in another console to the constructor.
+
+```javascript
+const window = new Window({
+   console: global.console
+});
+```
 
 # Settings
 
