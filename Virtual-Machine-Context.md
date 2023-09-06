@@ -1,5 +1,3 @@
-# Virtual Machine Context
-
 The default `Window` class is a NodeJS [VM context](https://nodejs.org/api/vm.html#vm_vm_createcontext_sandbox_options). A [VM context](https://nodejs.org/api/vm.html#vm_vm_createcontext_sandbox_options) will execute JavaScript sandboxed within the context. The Window instance will be the global object within the [VM context](https://nodejs.org/api/vm.html#vm_vm_createcontext_sandbox_options).
 
 ```javascript
