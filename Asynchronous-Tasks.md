@@ -1,5 +1,3 @@
-# Asynchronous Tasks
-
 Happy DOM comes with two functions built in to make it easier to manage asynchronous tasks.
 
 ## whenAsyncComplete()
