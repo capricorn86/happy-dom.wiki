@@ -36,7 +36,7 @@ When closing a Happy DOM window, you should call `window.happyDOM.cancelAsync()`
 
 If you rather wish to wait for all async tasks to complete, you can call `await window.happyDOM.whenAsyncComplete()`. Note that this may take a long time, so you may want to implement some kind of timeout logic.
 
-Read more under [Additional Features](https://github.com/capricorn86/happy-dom/wiki/Additional-Features#handle-asynchronous-tasks).
+Read more under [Asynchronous Tasks](https://github.com/capricorn86/happy-dom/wiki/Asynchronous-Tasks).
 
 # Virtual Console
 
