@@ -79,7 +79,7 @@ const window = new Window({
 | disableIframePageLoading | Set it to "true" to disable page loading in HTMLIFrameElement. | false |
 | disableComputedStyleRendering | Set it to "true" to disable the simulation of rendering when calculating computed style. The rendering process will convert values such as "rem", "em", "cm" etc. to pixels. However, it is currently very limited and will therefore not give the same result as the browser. | false |
 | enableFileSystemHttpRequests | Set it to "true" to enable file system HTTP requests using XMLHttpRequest. | false |
-| navigator.userAgent | The browser user agent string. It will be used by Window.navigator and added as an header to requests. | "Mozilla/5.0 (X11; {process.platform} {process.arch}) AppleWebKit/537.36 (KHTML, like Gecko) HappyDOM/{packageVersion}" |
+| navigator.userAgent | The browser user agent string. It is used by Window.navigator, Window.fetch() and XMLHttpRequest. | "Mozilla/5.0 (X11; {process.platform} {process.arch}) AppleWebKit/537.36 (KHTML, like Gecko) HappyDOM/{packageVersion}" |
 | device.mediaType | Used by media queries. Acceptable values are "screen" or "print". | "screen" |
 | device.prefersColorScheme | Used by media queries. Acceptable values are "light" or "dark". | "light" |
 
