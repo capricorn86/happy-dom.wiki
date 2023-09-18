@@ -57,6 +57,7 @@ const window = new Window({
        disableCSSFileLoading: true,
        disableIframePageLoading: true,
        disableComputedStyleRendering: true,
+       disableErrorCapturing: true,
        enableFileSystemHttpRequests: true,
        navigator: {
           userAgent: 'Mozilla/5.0 (Win32) AppleWebKit/537.36 (KHTML, like Gecko) MyCustomBrowser/1.0'
@@ -78,6 +79,7 @@ const window = new Window({
 | disableCSSFileLoading | Set it to "true" to disable CSS file loading in HTMLLinkElement. | false |
 | disableIframePageLoading | Set it to "true" to disable page loading in HTMLIFrameElement. | false |
 | disableComputedStyleRendering | Set it to "true" to disable the simulation of rendering when calculating computed style. The rendering process will convert values such as "rem", "em", "cm" etc. to pixels. However, it is currently very limited and will therefore not give the same result as the browser. | false |
+| disableErrorCapturing | Happy DOM will by default try to catch errors in functionality such as scripts, timers and event listeners. This setting makes it possible to disable this functionality and handle errors yourself (e.g. by using @happy-dom/uncaught-exception-observer). | false |
 | enableFileSystemHttpRequests | Set it to "true" to enable file system HTTP requests using XMLHttpRequest. | false |
 | navigator.userAgent | The browser user agent string. It is used by Window.navigator, Window.fetch() and XMLHttpRequest. | "Mozilla/5.0 (X11; {process.platform} {process.arch}) AppleWebKit/537.36 (KHTML, like Gecko) HappyDOM/{packageVersion}" |
 | device.mediaType | Used by media queries. Acceptable values are "screen" or "print". | "screen" |
@@ -95,6 +97,7 @@ window.happyDOM.settings.disableJavaScriptEvaluation = true;
 window.happyDOM.settings.disableCSSFileLoading = true;
 window.happyDOM.settings.disableIframePageLoading = true;
 window.happyDOM.settings.disableComputedStyleRendering = true;
+window.happyDOM.settings.disableErrorCapturing = true;
 window.happyDOM.settings.enableFileSystemHttpRequests = true;
 window.happyDOM.settings.navigator.userAgent = 'Mozilla/5.0 (Win32) AppleWebKit/537.36 (KHTML, like Gecko) MyCustomBrowser/1.0';
 window.happyDOM.settings.device.mediaType = 'print';
