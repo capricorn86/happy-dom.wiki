@@ -2,7 +2,7 @@
   <summary>API Documentation</summary>
   <ul>
     <details>
-      <summary><a href="https://github.com/capricorn86/happy-dom/wiki/Browser">Browser class</a></summary>
+      <summary><a href="https://github.com/capricorn86/happy-dom/wiki/Browser-class">Browser class</a></summary>
       <ul>
         <li><a href="https://github.com/capricorn86/happy-dom/wiki/Browser.close()">Browser.close()</a></li>
         <li><a href="https://github.com/capricorn86/happy-dom/wiki/Browser.waitUntilComplete()">Browser.waitUntilComplete()</a></li>
