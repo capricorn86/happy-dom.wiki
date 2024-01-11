@@ -1,5 +1,5 @@
 <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Getting-started">Getting started</a></p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/BrowserSettings">Examples</a></p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Examples">Examples</a></p>
 <p>
 <details>
   <summary>API Documentation</summary>
@@ -15,7 +15,7 @@
       </ul>
     </details>
     <details>
-      <summary><a href="https://github.com/capricorn86/happy-dom/wiki/Browser">BrowserContext</a></summary>
+      <summary><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserContext">BrowserContext</a></summary>
       <ul>
         <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserContext.close()">BrowserContext.close()</a></li>
         <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserContext.waitUntilComplete()">BrowserContext.waitUntilComplete()</a></li>
