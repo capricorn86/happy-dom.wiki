@@ -1,10 +1,10 @@
 Closes the context.
 
-**Signature**
+### Signature
 ```typescript
 async close(): Promise<void>;
 ```
 
-**Returns**
+### Returns
 
 Promise\<void\>
