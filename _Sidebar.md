@@ -1,10 +1,15 @@
 <details>
-  <summary><a href="https://github.com/capricorn86/happy-dom/wiki/Browser">Browser</a></summary>
+  <summary>API Documentation</summary>
   <ul>
-    <li><a href="https://github.com/capricorn86/happy-dom/wiki/Browser.close()">Browser.close()</a></li>
-    <li><a href="https://github.com/capricorn86/happy-dom/wiki/Browser.waitUntilComplete()">Browser.waitUntilComplete()</a></li>
-    <li><a href="https://github.com/capricorn86/happy-dom/wiki/Browser.abort()">Browser.abort()</a></li>
-    <li><a href="https://github.com/capricorn86/happy-dom/wiki/Browser.newIncognitoContext()">Browser.newIncognitoContext()</a></li>
-    <li><a href="https://github.com/capricorn86/happy-dom/wiki/Browser.newPage()">Browser.newPage()</a></li>
+    <details>
+      <summary><a href="https://github.com/capricorn86/happy-dom/wiki/Browser">Browser class</a></summary>
+      <ul>
+        <li><a href="https://github.com/capricorn86/happy-dom/wiki/Browser.close()">Browser.close()</a></li>
+        <li><a href="https://github.com/capricorn86/happy-dom/wiki/Browser.waitUntilComplete()">Browser.waitUntilComplete()</a></li>
+        <li><a href="https://github.com/capricorn86/happy-dom/wiki/Browser.abort()">Browser.abort()</a></li>
+        <li><a href="https://github.com/capricorn86/happy-dom/wiki/Browser.newIncognitoContext()">Browser.newIncognitoContext()</a></li>
+        <li><a href="https://github.com/capricorn86/happy-dom/wiki/Browser.newPage()">Browser.newPage()</a></li>
+      </ul>
+    </details>
   </ul>
 </details>
