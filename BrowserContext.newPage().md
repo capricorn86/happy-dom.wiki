@@ -1,10 +1,10 @@
 Creates a new page in the context.
 
-**Signature**
+### Signature
 ```typescript
 newPage(): BrowserPage;
 ```
 
-**Returns**
+### Returns
 
 [BrowserPage](https://github.com/capricorn86/happy-dom/wiki/BrowserPage)
