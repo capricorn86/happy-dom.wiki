@@ -6,6 +6,5 @@ newPage(): BrowserContext;
 ```
 
 **Returns**
-```typescript
-BrowserContext
-```
+
+[BrowserContext](https://github.com/capricorn86/happy-dom/wiki/BrowserContext)
