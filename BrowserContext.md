@@ -1,4 +1,4 @@
-Browser context represents a context where data such as cache and cookies can be shared between its pages.
+BrowserContext represents a context where data such as cache and cookies can be shared between its pages.
 
 **Signature:**
 
