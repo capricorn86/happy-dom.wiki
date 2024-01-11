@@ -1,10 +1,10 @@
 Creates a new incognito context.
 
-**Signature**
+### Signature
 ```typescript
 newPage(): BrowserContext;
 ```
 
-**Returns**
+Returns
 
 [BrowserContext](https://github.com/capricorn86/happy-dom/wiki/BrowserContext)
