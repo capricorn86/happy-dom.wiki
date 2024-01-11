@@ -2,16 +2,16 @@ Waits for the page to be navigated. This is resolved when the HTML of the new UR
 
 This method is useful when JavaScript triggers a redirect or if you click on a link.
 
-**Signature**
+### Signature
 ```typescript
 async waitForNavigation(): Promise<void>;
 ```
 
-**Returns**
+### Returns
 
 Promise\<void\>
 
-**Example**
+### Example
 ```typescript
 import { Browser } from "happy-dom";
 
