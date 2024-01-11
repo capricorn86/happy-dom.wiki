@@ -7,16 +7,12 @@ npm install happy-dom
 
 # Usage
 
-A simple example of how you can use Happy DOM.
+## Window
 
 ```javascript
 import { Window } from 'happy-dom';
 
-const window = new Window({
-   url: 'https://localhost:8080',
-   width: 1024,
-   height: 768
-});
+const window = new Window({ url: 'https://localhost:8080' });
 const document = window.document;
 
 document.body.innerHTML = '<div class="container"></div>';
@@ -28,16 +24,34 @@ container.appendChild(button);
 
 // Outputs "<div class="container"><button></button></div>"
 console.log(document.body.innerHTML);
+
+// Aborts any ongoing operations (such as fetch and timers)
+await window.happyDOM.abort();
+
+// Closes the window
+window.close();
 ```
 
-# Teardown
+## Browser
 
-When closing a Happy DOM window, you should call `window.happyDOM.cancelAsync()`, which will clear timers and abort ongoing requests.
+```javascript
+import { Browser, BrowserErrorCaptureEnum } from 'happy-dom';
 
-If you rather wish to wait for all async tasks to complete, you can call `await window.happyDOM.whenAsyncComplete()`. Note that this may take a long time, so you may want to implement some kind of timeout logic.
+const browser = new Browser({ settings: { errorCapture: BrowserErrorCaptureEnum.processLevel } });
+const page = browser.newPage();
 
-Read more under [Asynchronous Tasks](https://github.com/capricorn86/happy-dom/wiki/Asynchronous-Tasks).
+// Navigates page
+await page.goto('https://github.com/capricorn86');
 
-# Virtual Console
+// Clicks on link
+page.mainFrame.document.querySelector('a[href*="capricorn86/happy-dom"]').click();
 
-Happy DOM uses a virtual console by default for all outputs to "window.console". You can read more about it under [Virtual Console](https://github.com/capricorn86/happy-dom/wiki/Virtual-Console).
+// Waits for all operations on the page to complete (fetch, timers etc.)
+await page.waitUntilComplete();
+
+// Outputs "GitHub - capricorn86/happy-dom: Happy DOM..."
+console.log(page.mainFrame.document.title);
+
+// Closes the browser
+await browser.close();
+```
