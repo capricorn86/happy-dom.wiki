@@ -8,9 +8,8 @@ async waitForNavigation(): Promise<void>;
 ```
 
 **Returns**
-```typescript
-Promise<void>
-```
+
+Promise\<void\>
 
 **Example**
 ```typescript
