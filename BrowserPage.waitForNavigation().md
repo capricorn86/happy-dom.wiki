@@ -13,20 +13,10 @@ Promise\<void\>
 
 ### Example
 ```typescript
-import { Browser } from "happy-dom";
-
-const browser = new Browser();
-const page = browser.newPage();
-
-await page.goto("https://example.com");
 
 // Clicks on a link
 page.mainFrame.document.querySelector('a').click();
 
+// Waits for the navigation to complete
 await page.waitForNavigation();
-
-// Page has been navigated
-// Do something with the content here
-
-await browser.close();
 ```
