@@ -6,6 +6,5 @@ newPage(): BrowserPage;
 ```
 
 **Returns**
-```typescript
-BrowserPage
-```
+
+[BrowserPage](https://github.com/capricorn86/happy-dom/wiki/BrowserPage)
