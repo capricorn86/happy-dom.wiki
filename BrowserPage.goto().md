@@ -1,21 +1,21 @@
 Navigates to URL.
 
-## Signature
+### Signature
 ```typescript
 goto(url: string, options?: IGoToOptions): void;
 ```
 
-## Parameters
+### Parameters
 | Parameter | Type | Description |
 | ---- | ---- | ----------- |
 | url | string | URL |
 | options? | [IGoToOptions](https://github.com/capricorn86/happy-dom/wiki/IGoToOptions) | Options (Optional) |
 
-## Returns
+### Returns
 
 void
 
-## Example
+### Example
 ```typescript
 import { Browser } from "happy-dom";
 
