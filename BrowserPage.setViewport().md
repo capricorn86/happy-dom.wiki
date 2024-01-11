@@ -1,16 +1,16 @@
 Sets the page viewport.
 
-**Signature**
+### Signature
 ```typescript
 setViewport(viewport: IBrowserPageViewport): void;
 ```
 
-**Parameters**
+### Parameters
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | viewport | [IBrowserPageViewport](https://github.com/capricorn86/happy-dom/wiki/IBrowserPageViewport) | Viewport object |
 
-**Returns**
+### Returns
 
 void
 
