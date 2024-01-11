@@ -1,6 +1,4 @@
-# Browser
-
-Browser represents an instance of a Happy DOM browser.
+[Browser](https://github.com/capricorn86/happy-dom/wiki/Browser-class) represents an instance of a Happy DOM browser.
 
 **Signature:**
 ```typescript
