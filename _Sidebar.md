@@ -1,4 +1,11 @@
 <details>
+  <summary>Getting started</summary>
+  <ul>
+    <li><a href="https://github.com/capricorn86/happy-dom/wiki/Browser.close()">Installation</a></li>
+    <li><a href="https://github.com/capricorn86/happy-dom/wiki/Browser.close()">Usage</a></li>
+  </ul>
+</details>
+<details>
   <summary>API Documentation</summary>
   <ul>
     <details>
