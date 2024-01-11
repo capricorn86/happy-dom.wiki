@@ -14,6 +14,15 @@
         <li><a href="https://github.com/capricorn86/happy-dom/wiki/Browser.newPage()">Browser.newPage()</a></li>
       </ul>
     </details>
+    <details>
+      <summary><a href="https://github.com/capricorn86/happy-dom/wiki/Browser-class">BrowserContext class</a></summary>
+      <ul>
+        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserContext.close()">BrowserContext.close()</a></li>
+        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserContext.waitUntilComplete()">BrowserContext.waitUntilComplete()</a></li>
+        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserContext.abort()">BrowserContext.abort()</a></li>
+        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserContext.newPage()">BrowserContext.newPage()</a></li>
+      </ul>
+    </details>
   </ul>
 </details>
 </p>
