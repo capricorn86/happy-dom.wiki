@@ -1,5 +1,3 @@
-# Browser.newPage() method
-
 Creates a new incognito context.
 
 **Signature**
