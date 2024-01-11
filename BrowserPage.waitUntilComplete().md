@@ -1,10 +1,10 @@
 Waits for all ongoing operations to complete. This includes operations such as loading resources and executing scripts.
 
-**Signature**
+### Signature
 ```typescript
 async waitUntilComplete(): Promise<void>;
 ```
 
-**Returns**
+### Returns
 
 Promise\<void\>
