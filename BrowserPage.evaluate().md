@@ -1,15 +1,15 @@
 Evaluates code or a VM Script in the context of the page.
 
-**Signature**
+### Signature
 ```typescript
 execute(): any;
 ```
 
-**Returns**
+### Returns
 
 any
 
-**Example 1**
+### Example 1
 ```typescript
 import { Browser } from "happy-dom";
 
@@ -24,7 +24,7 @@ console.log(page.mainFrame.document.querySelector('span').innerText);
 await browser.close();
 ```
 
-**Example 2**
+### Example 2
 ```typescript
 import { Browser } from "happy-dom";
 import { Script } from 'vm';
