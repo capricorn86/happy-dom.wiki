@@ -24,17 +24,17 @@ await browser.close();
 
 | Name                   | Modifiers | Type                                                                              | Description               |
 | ---------------------- | --------- | --------------------------------------------------------------------------------- | ------------------------- |
-| pages                  | readonly  | [BrowserPage](https://github.com/capricorn86/happy-dom/wiki/BrowserPage>)[]       | Pages.                    |
-| browser                | readonly  | [Browser](https://github.com/capricorn86/happy-dom/wiki/Browser>)                 | Owner Browser.            |
-| cookieContainer        | readonly  | [CookieContainer](https://github.com/capricorn86/happy-dom/wiki/CookieContainer>) | Cookie container.         |
-| responseCache          | readonly  | [ResponseCache](https://github.com/capricorn86/happy-dom/wiki/ResponseCache>)     | Response cache.           |
-| preflightResponseCache | readonly  | [PreflightResponseCache](https://github.com/capricorn86/happy-dom/wiki/PreflightResponseCache>) | Preflight response cache. |
+| pages                  | readonly  | [BrowserPage](https://github.com/capricorn86/happy-dom/wiki/BrowserPage)[]       | Pages.                    |
+| browser                | readonly  | [Browser](https://github.com/capricorn86/happy-dom/wiki/Browser)                 | Owner Browser.            |
+| cookieContainer        | readonly  | [CookieContainer](https://github.com/capricorn86/happy-dom/wiki/CookieContainer) | Cookie container.         |
+| responseCache          | readonly  | [ResponseCache](https://github.com/capricorn86/happy-dom/wiki/ResponseCache)     | Response cache.           |
+| preflightResponseCache | readonly  | [PreflightResponseCache](https://github.com/capricorn86/happy-dom/wiki/PreflightResponseCache) | Preflight response cache. |
 
 ## Methods
 
 | Name                                                                                               | Return type     | Description                                                                                                                                       |
 | -------------------------------------------------------------------------------------------------- | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [close()](<https://github.com/capricorn86/happy-dom/wiki/Browser.close()>)                         | `Promise<void>` | Closes the context.                                                                                                                               |
-| [waitUntilComplete()](<https://github.com/capricorn86/happy-dom/wiki/Browser.waitUntilComplete()>) | `Promise<void>` | Waits for all ongoing operations to complete. This includes operations done inside loaded pages, such as loading resources and executing scripts. |
-| [abort()](<https://github.com/capricorn86/happy-dom/wiki/Browser.abort()>)                         | `Promise<void>` | Aborts all ongoing operations.                                                                                                                    |
-| [newPage()](<https://github.com/capricorn86/happy-dom/wiki/Browser.newPage()>)                     | `BrowserPage`   | Creates a new page.                                                                                                                               |
+| [close()](<https://github.com/capricorn86/happy-dom/wiki/Browser.close())                         | `Promise<void>` | Closes the context.                                                                                                                               |
+| [waitUntilComplete()](<https://github.com/capricorn86/happy-dom/wiki/Browser.waitUntilComplete()) | `Promise<void>` | Waits for all ongoing operations to complete. This includes operations done inside loaded pages, such as loading resources and executing scripts. |
+| [abort()](<https://github.com/capricorn86/happy-dom/wiki/Browser.abort())                         | `Promise<void>` | Aborts all ongoing operations.                                                                                                                    |
+| [newPage()](<https://github.com/capricorn86/happy-dom/wiki/Browser.newPage())                     | `BrowserPage`   | Creates a new page.                                                                                                                               |
