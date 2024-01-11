@@ -1,5 +1,3 @@
-# Browser.close() method
-
 Closes the browser.
 
 **Signature**
