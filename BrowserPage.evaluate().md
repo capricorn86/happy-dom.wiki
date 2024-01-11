@@ -6,9 +6,8 @@ execute(): any;
 ```
 
 **Returns**
-```typescript
+
 any
-```
 
 **Example 1**
 ```typescript
