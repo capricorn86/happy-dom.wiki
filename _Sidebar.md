@@ -1,4 +1,5 @@
 &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Browser.close()">Getting started</a>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Browser.close()">Settings</a>
 <details>
   <summary>API Documentation</summary>
   <ul>
