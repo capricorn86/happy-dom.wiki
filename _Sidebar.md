@@ -1,5 +1,10 @@
 <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Getting-started">Getting started</a></p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Examples">Examples</a></p>
+<p>
+<details>
+  <summary>Examples</summary>
+  <ul><a href="https://github.com/capricorn86/happy-dom/wiki/Server-side-rendering-of-Web-Compontents/">Server side rendering of Web Compontents</a></ul>
+</details>
+</p>
 <p>
 <details>
   <summary>API Documentation</summary>
