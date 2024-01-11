@@ -4,10 +4,10 @@ Creates a new page in the default context.
 
 **Signature**
 ```typescript
-async newPage(): Promise<BrowserPage>;
+newPage(): BrowserPage;
 ```
 
 **Returns**
 ```typescript
-Promise<BrowserPage>
+BrowserPage
 ```
