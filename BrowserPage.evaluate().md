@@ -9,16 +9,17 @@ execute(): any;
 
 any
 
-### Example 1
+### Example
 ```typescript
 import { Browser } from "happy-dom";
 
 const browser = new Browser();
 const page = browser.newPage();
 
-page.execute('document.body.innerHTML = "<span>Hello world!</span>";');
+page.execute('document.body.innerHTML = "<span>hello world</span>";');
+page.execute(new Script('document.body.innerHTML = "<span>Hello world!!!!</span>";'));
 
-// Outputs: "Hello world!"
+// Outputs: "Hello world!!!!"
 console.log(page.mainFrame.document.querySelector('span').innerText);
 
 await browser.close();
