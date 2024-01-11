@@ -1,4 +1,4 @@
-_Browser_ represents an instance of a Happy DOM browser.
+Browser represents an instance of a Happy DOM browser.
 
 **Signature:**
 ```typescript
