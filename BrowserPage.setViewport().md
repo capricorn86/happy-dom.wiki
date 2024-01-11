@@ -1,16 +1,16 @@
-Waits for the page to be navigated. This is resolved when the HTML of the new URL has been loaded into the main frame.
-
-This method is useful when JavaScript triggers a redirect or if you click on a link.
+Sets the page viewport.
 
 **Signature**
 ```typescript
 setViewport(viewport: IBrowserPageViewport): void;
 ```
 
+**Parameters**
+* viewport: [IBrowserPageViewport](https://github.com/capricorn86/happy-dom/wiki/IBrowserPageViewport)
+
 **Returns**
-```typescript
+
 void
-```
 
 **Example**
 ```typescript
