@@ -1,10 +1,10 @@
 Aborts all ongoing operations.
 
-**Signature**
+### Signature
 ```typescript
 async abort(): Promise<void>;
 ```
 
-**Returns**
+### Returns
 
 Promise\<void\>
