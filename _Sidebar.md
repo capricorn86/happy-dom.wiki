@@ -29,12 +29,15 @@
       </ul>
     </details>
     <details>
-      <summary><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserContext">BrowserPage</a></summary>
+      <summary><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserPage">BrowserPage</a></summary>
       <ul>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserContext.close()">BrowserContext.close()</a></li>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserContext.waitUntilComplete()">BrowserContext.waitUntilComplete()</a></li>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserContext.abort()">BrowserContext.abort()</a></li>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserContext.newPage()">BrowserContext.newPage()</a></li>
+        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserPage.close()">BrowserPage.close()</a></li>
+        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserPage.waitUntilComplete()">BrowserPage.waitUntilComplete()</a></li>
+        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserPage.waitForNavigation()">BrowserPage.waitForNavigation()</a></li>
+        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserPage.abort()">BrowserPage.abort()</a></li>
+        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserPage.evaluate()">BrowserPage.evaluate()</a></li>
+        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserPage.setViewport()">BrowserPage.setViewport()</a></li>
+        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserPage.goto()">BrowserPage.goto()</a></li>
       </ul>
     </details>
   </ul>
