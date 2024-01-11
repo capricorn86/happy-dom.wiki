@@ -5,7 +5,7 @@
   <summary>API Documentation</summary>
   <ul>
     <details>
-      <summary><a href="https://github.com/capricorn86/happy-dom/wiki/Browser-class">Browser class</a></summary>
+      <summary><a href="https://github.com/capricorn86/happy-dom/wiki/Browser">Browser</a></summary>
       <ul>
         <li><a href="https://github.com/capricorn86/happy-dom/wiki/Browser.close()">Browser.close()</a></li>
         <li><a href="https://github.com/capricorn86/happy-dom/wiki/Browser.waitUntilComplete()">Browser.waitUntilComplete()</a></li>
@@ -15,7 +15,7 @@
       </ul>
     </details>
     <details>
-      <summary><a href="https://github.com/capricorn86/happy-dom/wiki/Browser-class">BrowserContext class</a></summary>
+      <summary><a href="https://github.com/capricorn86/happy-dom/wiki/Browser">BrowserContext</a></summary>
       <ul>
         <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserContext.close()">BrowserContext.close()</a></li>
         <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserContext.waitUntilComplete()">BrowserContext.waitUntilComplete()</a></li>
