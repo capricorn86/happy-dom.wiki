@@ -6,6 +6,5 @@ async abort(): Promise<void>;
 ```
 
 **Returns**
-```typescript
-Promise<void>
-```
+
+Promise\<void\>
