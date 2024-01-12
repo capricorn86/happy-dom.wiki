@@ -47,6 +47,6 @@ console.log(document.body.innerHTML);
 
 ### Properties
 
-| Name     | Modifiers | Type                                                                                 | Description                                                           |
+| Property     | Modifiers | Type                                                                                 | Description                                                           |
 | -------- | --------- | ------------------------------------------------------------------------------------ | --------------------------------------------------------------------- |
 | happyDOM | readonly  | [DetachedWindowAPI](https://github.com/capricorn86/happy-dom/wiki/DetachedWindowAPI) | API for communicating with the underlying browser when inside a detached Window. |
