@@ -4,7 +4,7 @@
 <details open>
   <summary><b>Examples</b></summary>
   &nbsp;
-  <ul><a href="https://github.com/capricorn86/happy-dom/wiki/Server-side-rendering-of-Web-Compontents/"><b>Server side rendering of Web Compontents</b></a></ul>
+  <ul><p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Server-side-rendering-of-Web-Compontents/"><b>Server side rendering of Web Compontents</b></a></p></ul>
 </details>
 </p>
 <p>
