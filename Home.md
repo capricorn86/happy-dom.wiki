@@ -1,4 +1,4 @@
-Welcome to the Happy DOM wiki! :yum:
+<b>Welcome to the Happy DOM wiki!</b>
 
 ## Sitemap
 <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki"><b>Home</b></a></p>
