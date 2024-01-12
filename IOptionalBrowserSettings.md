@@ -20,7 +20,7 @@ const browser = new Browser({
 
 ### Properties
 
-| Name                                   | Type                                                                                                                           | Description                                                                                                             |
+| Property                                   | Type                                                                                                                           | Description                                                                                                             |
 | -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------- |
 | disableJavaScriptEvaluation?            | boolean                                                                                                                        | Disables JavaScript evaluation.                                                                                         |
 | disableJavaScriptFileLoading?           | boolean                                                                                                                        | Disables JavaScript file loading.                                                                                       |
