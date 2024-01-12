@@ -22,7 +22,7 @@ await browser.close();
 
 ### Properties
 
-| Name                   | Modifiers | Type                                                                                           | Description               |
+| Property                   | Modifiers | Type                                                                                           | Description               |
 | ---------------------- | --------- | ---------------------------------------------------------------------------------------------- | ------------------------- |
 | pages                  | readonly  | [BrowserPage](https://github.com/capricorn86/happy-dom/wiki/BrowserPage)[]                     | Pages.                    |
 | browser                | readonly  | [Browser](https://github.com/capricorn86/happy-dom/wiki/Browser)                               | Owner Browser.            |
@@ -32,7 +32,7 @@ await browser.close();
 
 ### Methods
 
-| Name                                                                                              | Return type     | Description                                                                                                                                       |
+| Method                                                                                              | Return type     | Description                                                                                                                                       |
 | ------------------------------------------------------------------------------------------------- | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [close()](https://github.com/capricorn86/happy-dom/wiki/BrowserContext.close())                         | `Promise<void>` | Closes the context.                                                                                                                               |
 | [waitUntilComplete()](https://github.com/capricorn86/happy-dom/wiki/BrowserContext.waitUntilComplete()) | `Promise<void>` | Waits for all ongoing operations to complete. This includes operations done inside loaded pages, such as loading resources and executing scripts. |
