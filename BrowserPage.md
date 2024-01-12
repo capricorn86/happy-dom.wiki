@@ -27,6 +27,7 @@ await browser.close();
 | mainFrame               | readonly  | [BrowserFrame](https://github.com/capricorn86/happy-dom/wiki/BrowserFrame)                     | Main frame.               |
 | context                | readonly  | [BrowserContext](https://github.com/capricorn86/happy-dom/wiki/BrowserContext)               | Owner context.               |
 | console                 | readonly  | Console \| [VirtualConsole](https://github.com/capricorn86/happy-dom/wiki/VirtualConsole) | Console object sent in to the constructor or a virtual console.               |
+| viewport                 | readonly  | [IBrowserPageViewport](https://github.com/capricorn86/happy-dom/wiki/IBrowserPageViewport) | Viewport.               |
 | frames                 | readonly  | [BrowserFrame](https://github.com/capricorn86/happy-dom/wiki/BrowserFrame)[] | All frames associated with the page.               |
 | content                 |  | string | Page content HTML.               |
 | url                 |  | string | Page URL.               |
