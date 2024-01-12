@@ -52,6 +52,6 @@ await page.waitUntilComplete();
 // Outputs "GitHub - capricorn86/happy-dom: Happy DOM..."
 console.log(page.mainFrame.document.title);
 
-// Closes the browser
+// Aborts all ongoing operations and closes the browser
 await browser.close();
 ```
