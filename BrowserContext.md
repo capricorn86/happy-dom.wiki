@@ -1,12 +1,12 @@
 BrowserContext represents a context where data such as cache and cookies can be shared between its pages.
 
-**Signature:**
+### Signature:
 
 ```typescript
 class BrowserContext implements IBrowserContext
 ```
 
-## Example
+### Example
 
 ```typescript
 import { Browser } from "happy-dom";
@@ -20,7 +20,7 @@ await page.goto("https://example.com");
 await browser.close();
 ```
 
-## Properties
+### Properties
 
 | Name                   | Modifiers | Type                                                                                           | Description               |
 | ---------------------- | --------- | ---------------------------------------------------------------------------------------------- | ------------------------- |
@@ -30,7 +30,7 @@ await browser.close();
 | responseCache          | readonly  | [ResponseCache](https://github.com/capricorn86/happy-dom/wiki/ResponseCache)                   | Response cache.           |
 | preflightResponseCache | readonly  | [PreflightResponseCache](https://github.com/capricorn86/happy-dom/wiki/PreflightResponseCache) | Preflight response cache. |
 
-## Methods
+### Methods
 
 | Name                                                                                              | Return type     | Description                                                                                                                                       |
 | ------------------------------------------------------------------------------------------------- | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
