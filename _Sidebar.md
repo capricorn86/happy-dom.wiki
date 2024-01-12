@@ -53,9 +53,9 @@
         <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserFrame.reload()">BrowserFrame.reload()</a></li>
       </ul>
     </details>
-    <p><a href="https://github.com/capricorn86/happy-dom/wiki/Window">Window</a></p>
-    <p><a href="https://github.com/capricorn86/happy-dom/wiki/IBrowserSettings">IBrowserSettings</a></p>
-    <p><a href="https://github.com/capricorn86/happy-dom/wiki/IOptionalBrowserSettings">IOptionalBrowserSettings</a></p>
+    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Window">Window</a></p>
+    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/IBrowserSettings">IBrowserSettings</a></p>
+    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/IOptionalBrowserSettings">IOptionalBrowserSettings</a></p>
   </ul>
 </details>
 </p>
