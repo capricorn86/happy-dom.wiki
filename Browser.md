@@ -11,13 +11,23 @@ class Browser implements IBrowser
 ```typescript
 import { Browser } from "happy-dom";
 
-const browser = new Browser();
+const browser = new Browser({
+   navigator: {
+      userAgent: 'Mozilla/5.0 (X11; Linux x64) AppleWebKit/537.36 (KHTML, like Gecko) HappyDOM/2.0.0'
+   }
+});
 const page = browser.newPage();
 
 await page.goto("https://example.com");
 
 await browser.close();
 ```
+
+### Constructor
+
+| Parameter | Type | Description |
+| ---- | ---- | ----------- |
+| options? | { settings?: [IOptionalBrowserSettings](https://github.com/capricorn86/happy-dom/wiki/IOptionalBrowserSettings), console?: Console } | Browser options (Optional) |
 
 ### Properties
 
