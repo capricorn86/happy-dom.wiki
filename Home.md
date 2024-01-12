@@ -1,3 +1,5 @@
+<img src="https://github.com/capricorn86/happy-dom/raw/master/docs/happy-dom-logo.jpg" width="300">
+
 <h3><a href="https://github.com/capricorn86/happy-dom/wiki">Home</a></b>
 <h3><a href="https://github.com/capricorn86/happy-dom/wiki/Getting-started">Getting started</a></b>
 
