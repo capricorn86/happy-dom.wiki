@@ -27,7 +27,7 @@ await browser.close();
 
 | Parameter | Type | Description |
 | ---- | ---- | ----------- |
-| options? | { settings?: [IOptionalBrowserSettings](https://github.com/capricorn86/happy-dom/wiki/IOptionalBrowserSettings), console?: Console } | Browser options (Optional) |
+| options? | { settings?: [IOptionalBrowserSettings](https://github.com/capricorn86/happy-dom/wiki/IBrowserSettings), console?: Console } | Browser options (Optional) |
 
 ### Properties
 
