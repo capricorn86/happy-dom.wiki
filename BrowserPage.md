@@ -1,12 +1,12 @@
 BrowserPage represents a browser page (popup window or a tab).
 
-**Signature:**
+### Signature
 
 ```typescript
 class BrowserPage implements IBrowserPage
 ```
 
-## Example
+### Example
 
 ```typescript
 import { Browser } from "happy-dom";
@@ -19,7 +19,7 @@ await page.goto("https://example.com");
 await browser.close();
 ```
 
-## Properties
+### Properties
 
 | Name                   | Modifiers | Type                                                                                           | Description               |
 | ---------------------- | --------- | ---------------------------------------------------------------------------------------------- | ------------------------- |
@@ -32,7 +32,7 @@ await browser.close();
 | content                 |  | string | Page content HTML.               |
 | url                 |  | string | Page URL.               |
 
-## Methods
+### Methods
 
 | Name                                                                                                      | Return type     | Description                                                                                                                                       |
 | --------------------------------------------------------------------------------------------------------- | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
