@@ -1,13 +1,13 @@
 <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki"><b>Home</b></a></p>
 <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Getting-started"><b>Getting started</b></a></p>
 <p>
-<details>
+<details open>
   <summary><b>Examples</b></summary>
   <ul><a href="https://github.com/capricorn86/happy-dom/wiki/Server-side-rendering-of-Web-Compontents/"><b>Server side rendering of Web Compontents</b></a></ul>
 </details>
 </p>
 <p>
-<details>
+<details open>
   <summary><b>API Documentation</b></summary>
   <ul>
     <details>
