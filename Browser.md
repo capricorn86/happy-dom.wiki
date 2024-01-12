@@ -20,6 +20,9 @@ const page = browser.newPage();
 
 await page.goto("https://example.com");
 
+// Wait for all operations to complete
+await page.waitUntilComplete();
+
 await browser.close();
 ```
 
