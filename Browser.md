@@ -1,12 +1,12 @@
 Browser represents an instance of a Happy DOM browser. The API is similar to the API for [Puppeteer](https://pptr.dev/) and [Playwright](https://playwright.dev/).
 
-**Signature:**
+### Signature
 
 ```typescript
 class Browser implements IBrowser
 ```
 
-## Example
+### Example
 
 ```typescript
 import { Browser } from "happy-dom";
@@ -19,7 +19,7 @@ await page.goto("https://example.com");
 await browser.close();
 ```
 
-## Properties
+### Properties
 
 | Name           | Modifiers | Type                                                                                 | Description                                             |
 | -------------- | --------- | ------------------------------------------------------------------------------------ | ------------------------------------------------------- |
@@ -28,7 +28,7 @@ await browser.close();
 | console        | readonly  | [Console](https://github.com/capricorn86/happy-dom/wiki/Console)                     | Console object sent in to the constructor.              |
 | defaultContext | readonly  | [BrowserContext](https://github.com/capricorn86/happy-dom/wiki/BrowserContext)       | Default context.                                        |
 
-## Methods
+### Methods
 
 | Name                                                                                               | Return type      | Description        |
 | -------------------------------------------------------------------------------------------------- | ---------------- | -------------- |
