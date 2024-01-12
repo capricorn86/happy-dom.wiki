@@ -21,7 +21,7 @@ await browser.close();
 
 ### Properties
 
-| Name                   | Modifiers | Type                                                                                           | Description               |
+| Property                   | Modifiers | Type                                                                                           | Description               |
 | ---------------------- | --------- | ---------------------------------------------------------------------------------------------- | ------------------------- |
 | virtualConsolePrinter                  | readonly  | [VirtualConsolePrinter](https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter)  | API for reading the output of the virtual console. |
 | mainFrame               | readonly  | [BrowserFrame](https://github.com/capricorn86/happy-dom/wiki/BrowserFrame)                     | Main frame.               |
@@ -34,7 +34,7 @@ await browser.close();
 
 ### Methods
 
-| Name                                                                                                      | Return type     | Description                                                                                                                                       |
+| Method                                                                                                      | Return type     | Description                                                                                                                                       |
 | --------------------------------------------------------------------------------------------------------- | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [close()](https://github.com/capricorn86/happy-dom/wiki/BrowserPage.close())                         | `Promise<void>` | Closes the page.                                                                                                                               |
 | [waitUntilComplete()](https://github.com/capricorn86/happy-dom/wiki/BrowserPage.waitUntilComplete()) | `Promise<void>` | Waits for all ongoing operations to complete. This includes operations such as loading resources and executing scripts. |
