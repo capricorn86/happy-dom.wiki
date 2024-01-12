@@ -29,7 +29,7 @@ await browser.close();
 | ---- | ---- | ----------- |
 | options? | object | Browser options. |
 | options.settings? | [IOptionalBrowserSettings](https://github.com/capricorn86/happy-dom/wiki/IOptionalBrowserSettings) | Browser settings. |
-| options.console? | Console | Console object. Each context will use an instance of [VirtualConsole](https://github.com/capricorn86/happy-dom/wiki/VirtualConsole) by default if not specified. |
+| options.console? | Console | Console object. Each page will create an instance of [VirtualConsole](https://github.com/capricorn86/happy-dom/wiki/VirtualConsole) by default if not specified. |
 
 ### Properties
 
