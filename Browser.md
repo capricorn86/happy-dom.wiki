@@ -33,7 +33,7 @@ await browser.close();
 
 ### Properties
 
-| Name           | Modifiers | Type                                                                                 | Description                                             |
+| Property           | Modifiers | Type                                                                                 | Description                                             |
 | -------------- | --------- | ------------------------------------------------------------------------------------ | ------------------------------------------------------- |
 | contexts       | readonly  | [BrowserContext](https://github.com/capricorn86/happy-dom/wiki/BrowserContext)[]   | Browser contexts. Defaults to one main context.         |
 | settings       | readonly  | [IBrowserSettings](https://github.com/capricorn86/happy-dom/wiki/IBrowserSettings) | Browser settings. The settings can be modified runtime. |
@@ -42,7 +42,7 @@ await browser.close();
 
 ### Methods
 
-| Name                                                                                               | Return type      | Description        |
+| Method                                                                                               | Return type      | Description        |
 | -------------------------------------------------------------------------------------------------- | ---------------- | -------------- |
 | [close()](https://github.com/capricorn86/happy-dom/wiki/Browser.close())                             | `Promise<void>`  | Closes the browser.   |
 | [waitUntilComplete()](https://github.com/capricorn86/happy-dom/wiki/Browser.waitUntilComplete())     | `Promise<void>`  | Waits for all ongoing operations to complete. This includes operations done inside loaded pages, such as loading resources and executing scripts. |
