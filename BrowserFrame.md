@@ -1,0 +1,41 @@
+BrowserFrame represents a browser frame.
+
+### Signature
+
+```typescript
+class BrowserFrame implements IBrowserFrame
+```
+
+### Example
+
+```typescript
+import { Browser } from "happy-dom";
+
+const browser = new Browser();
+const page = browser.newPage();
+
+page.mainFrame.url = "https://example.com";
+```
+
+### Properties
+
+| Property    | Modifiers | Type                                                                               | Description                                  |
+| ----------- | --------- | ---------------------------------------------------------------------------------- | -------------------------------------------- |
+| childFrames | readonly  | [BrowserFrame](https://github.com/capricorn86/happy-dom/wiki/BrowserFrame)[]       | Child frames.                                |
+| parentFrame | readonly  | [BrowserFrame](https://github.com/capricorn86/happy-dom/wiki/BrowserFrame) \| null | Parent frame.                                |
+| page        | readonly  | [BrowserPage](https://github.com/capricorn86/happy-dom/wiki/BrowserPage)           | Owner page.                                  |
+| window      | readonly  | BrowserWindow                                                                      | Window instance associated with the frame.   |
+| document    | readonly  | Document                                                                           | Document instance associated with the frame. |
+| content     |           | string                                                                             | Document content HTML.                       |
+| url         |           | string                                                                             | URL.                                         |
+
+### Methods
+
+| Method                                                                                                  | Return type                | Description                                                                                                             |
+| ------------------------------------------------------------------------------------------------------- | -------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| [waitUntilComplete()](<https://github.com/capricorn86/happy-dom/wiki/BrowserFrame.waitUntilComplete()>) | Promise<void>              | Waits for all ongoing operations to complete. This includes operations such as loading resources and executing scripts. |
+| [waitForNavigation()](<https://github.com/capricorn86/happy-dom/wiki/BrowserFrame.waitForNavigation()>) | Promise<void>              | Waits for the page to be navigated. This is resolved when the HTML of the new URL has been loaded into the main frame.  |
+| [abort()](<https://github.com/capricorn86/happy-dom/wiki/BrowserFrame.abort()>)                         | Promise<void>              | Aborts all ongoing operations.                                                                                          |
+| [evaluate()](<https://github.com/capricorn86/happy-dom/wiki/BrowserFrame.evaluate()>)                   | Promise<any>               | Evaluates code or a VM Script in the frame's context.                                                                   |
+| [goto()](<https://github.com/capricorn86/happy-dom/wiki/BrowserFrame.goto()>)                           | Promise<IResponse \| null> | Navigate to a URL.                                                                                                      |
+| [reload()](<https://github.com/capricorn86/happy-dom/wiki/BrowserFrame.reload()>)                       | Promise<IResponse \| null> | Reloads the frame.                                                                                                      |
