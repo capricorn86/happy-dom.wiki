@@ -47,5 +47,5 @@ await browser.close();
 | [close()](https://github.com/capricorn86/happy-dom/wiki/Browser.close())                             | Promise<void>  | Closes the browser.   |
 | [waitUntilComplete()](https://github.com/capricorn86/happy-dom/wiki/Browser.waitUntilComplete())     | Promise<void>  | Waits for all ongoing operations to complete. This includes operations done inside loaded pages, such as loading resources and executing scripts. |
 | [abort()](https://github.com/capricorn86/happy-dom/wiki/Browser.abort())                             | Promise<void>  | Aborts all ongoing operations. |
-| [newIncognitoContext()](https://github.com/capricorn86/happy-dom/wiki/Browser.newIncognitoContext()) | BrowserContext | Creates a new incognito context. |
-| [newPage()](https://github.com/capricorn86/happy-dom/wiki/Browser.newPage())                         | BrowserPage    | Creates a new page. |
+| [newIncognitoContext()](https://github.com/capricorn86/happy-dom/wiki/Browser.newIncognitoContext()) | [BrowserContext](https://github.com/capricorn86/happy-dom/wiki/BrowserContext) | Creates a new incognito context. |
+| [newPage()](https://github.com/capricorn86/happy-dom/wiki/Browser.newPage())                         | [BrowserPage](https://github.com/capricorn86/happy-dom/wiki/BrowserPage)    | Creates a new page. |
