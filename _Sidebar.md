@@ -44,7 +44,6 @@
     <details>
       <summary><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserFrame">BrowserFrame</a></summary>
       <ul>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserFrame.close()">BrowserFrame.close()</a></li>
         <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserFrame.waitUntilComplete()">BrowserFrame.waitUntilComplete()</a></li>
         <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserFrame.waitForNavigation()">BrowserFrame.waitForNavigation()</a></li>
         <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserFrame.abort()">BrowserFrame.abort()</a></li>
