@@ -6,7 +6,7 @@ Browser represents an instance of a Happy DOM browser. The API is similar to the
 class Browser implements IBrowser
 ```
 
-### Example
+### Example 1
 
 ```typescript
 import { Browser } from "happy-dom";
@@ -19,6 +19,23 @@ const browser = new Browser({
 const page = browser.newPage();
 
 await page.goto("https://example.com");
+
+await browser.close();
+```
+
+### Example 2
+
+```typescript
+import { Browser } from "happy-dom";
+
+const browser = new Browser();
+const page = browser.newPage();
+
+page.url = 'https://example.com';
+page.content = '<html><body>Hello world!</body></html>';
+
+// Outputs "Hello world!"
+console.log(page.mainFrame.document.body.textContent);
 
 await browser.close();
 ```
