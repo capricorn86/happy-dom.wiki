@@ -3,12 +3,14 @@
 <p>
 <details open>
   <summary><b>Examples</b></summary>
+  &nbsp;
   <ul><a href="https://github.com/capricorn86/happy-dom/wiki/Server-side-rendering-of-Web-Compontents/"><b>Server side rendering of Web Compontents</b></a></ul>
 </details>
 </p>
 <p>
 <details open>
   <summary><b>API Documentation</b></summary>
+  &nbsp;
   <ul>
     <details>
       <summary><a href="https://github.com/capricorn86/happy-dom/wiki/Browser"><b>Browser</b></a></summary>
