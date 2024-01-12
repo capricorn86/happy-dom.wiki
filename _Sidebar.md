@@ -38,6 +38,7 @@
         <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserPage.evaluate()">BrowserPage.evaluate()</a></li>
         <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserPage.setViewport()">BrowserPage.setViewport()</a></li>
         <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserPage.goto()">BrowserPage.goto()</a></li>
+        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserPage.reload()">BrowserPage.reload()</a></li>
       </ul>
     </details>
     <details>
