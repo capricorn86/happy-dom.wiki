@@ -5,6 +5,8 @@
   <summary><b>Examples</b></summary>
   &nbsp;
   <ul><p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Server-side-rendering"><b>Server side rendering</b></a></p></ul>
+  &nbsp;
+  <ul><p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Happy-DOM-Without-Node"><b>Using Happy DOM without Node.js</b></a></p></ul>
 </details>
 </p>
 <p>
