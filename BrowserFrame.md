@@ -27,7 +27,7 @@ page.mainFrame.url = "https://example.com";
 | window      | readonly  | BrowserWindow                                                                      | Window instance associated with the frame.   |
 | document    | readonly  | Document                                                                           | Document instance associated with the frame. |
 | content     |           | string                                                                             | Document content HTML.                       |
-| url         |           | string                                                                             | URL.                                         |
+| url         |           | string                                                                             | Set or get the Window URL without navigating the page.                                         |
 
 ### Methods
 
