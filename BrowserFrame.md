@@ -26,7 +26,7 @@ page.mainFrame.url = "https://example.com";
 | page        | readonly  | [BrowserPage](https://github.com/capricorn86/happy-dom/wiki/BrowserPage)           | Owner page.                                  |
 | window      | readonly  | BrowserWindow                                                                      | Window instance associated with the frame.   |
 | document    | readonly  | Document                                                                           | Document instance associated with the frame. |
-| content     |           | string                                                                             | Document content HTML.                       |
+| content     |           | string                                                                             | Set or get the Document content HTML.                       |
 | url         |           | string                                                                             | Set or get the Window URL without navigating the page.                                         |
 
 ### Methods
