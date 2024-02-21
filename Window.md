@@ -37,7 +37,7 @@ console.log(document.body.innerHTML);
 await window.happyDOM.abort();
 
 // Close window
-window.close();
+await window.happyDOM.close();
 ```
 
 ### Constructor
