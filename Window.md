@@ -33,9 +33,6 @@ container.appendChild(button);
 // Outputs "<div class="container"><button></button></div>"
 console.log(document.body.innerHTML);
 
-// Abort all ongoing operations
-await window.happyDOM.abort();
-
 // Close window
 await window.happyDOM.close();
 ```
