@@ -26,7 +26,7 @@ And much more..
 
 -   Virtual Console
 -   [Browser API](https://github.com/capricorn86/happy-dom/wiki/Browser)
--   Wait Until Complete
+-   [Wait Until Complete](https://github.com/capricorn86/happy-dom/wiki/BrowserPage.waitUntilComplete())
 -   [Server-Side Rendering](https://github.com/capricorn86/happy-dom/wiki/Server%E2%80%90Side-Rendering)
 
 And much more..
