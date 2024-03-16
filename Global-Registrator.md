@@ -1,5 +1,5 @@
 # About
-[Global Registrator](https://github.com/capricorn86/happy-dom/tree/master/packages/global-registrator) is a utility that registers [Happy DOM](https://github.com/capricorn86/happy-dom) globally, which makes it easy to setup your own test environment.
+[@happy-dom/global-registrator](https://github.com/capricorn86/happy-dom/tree/master/packages/global-registrator) is a utility that registers [Happy DOM](https://github.com/capricorn86/happy-dom) globally, which makes it easy to setup your own test environment.
 
 # Installation
 
