@@ -1,89 +1,45 @@
-<p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki"><b>Home</b></a></p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/About"><b>About</b></a></p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Getting-started"><b>Getting Started</b></a></p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Setup-as-Test-Environment"><b>Setup as Test Environment</b></a></p>
-<p>
-<details open>
-  <summary><b>Help Packages</b></summary>
-  &nbsp;
-  <ul>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Global-Registrator"><b>Global Registrator</b></a></p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Jest-Environment"><b>Jest Environment</b></a></p>
-</ul>
-</details>
-</p>
-<p>
-<details open>
-  <summary><b>Examples</b></summary>
-  &nbsp;
-  <ul>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Server%E2%80%90Side-Rendering"><b>Server-Side Rendering</b></a></p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Happy-DOM-Without-Node"><b>Using Happy DOM Without Node.js</b></a></p>
-</ul>
-</details>
-</p>
-<p>
-<details open>
-  <summary><b>API Documentation</b></summary>
-  &nbsp;
-  <ul>
-    <details>
-      <summary><a href="https://github.com/capricorn86/happy-dom/wiki/Browser"><b>Browser</b></a></summary>
-      <ul>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/Browser.close()"><b>Browser.close()</b></a></li>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/Browser.waitUntilComplete()"><b>Browser.waitUntilComplete()</b></a></li>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/Browser.abort()"><b>Browser.abort()</b></a></li>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/Browser.newIncognitoContext()"><b>Browser.newIncognitoContext()</b></a></li>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/Browser.newPage()"><b>Browser.newPage()</b></a></li>
-      </ul>
-    </details>
-    <details>
-      <summary><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserContext"><b>BrowserContext</b></a></summary>
-      <ul>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserContext.close()"><b>BrowserContext.close()</b></a></li>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserContext.waitUntilComplete()"><b>BrowserContext.waitUntilComplete()</b></a></li>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserContext.abort()"><b>BrowserContext.abort()</b></a></li>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserContext.newPage()"><b>BrowserContext.newPage()</b></a></li>
-      </ul>
-    </details>
-    <details>
-      <summary><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserPage"><b>BrowserPage</b></a></summary>
-      <ul>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserPage.close()"><b>BrowserPage.close()</b></a></li>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserPage.waitUntilComplete()"><b>BrowserPage.waitUntilComplete()</b></a></li>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserPage.waitForNavigation()"><b>BrowserPage.waitForNavigation()</b></a></li>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserPage.abort()"><b>BrowserPage.abort()</b></a></li>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserPage.evaluate()"><b>BrowserPage.evaluate()</b></a></li>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserPage.setViewport()"><b>BrowserPage.setViewport()</b></a></li>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserPage.goto()"><b>BrowserPage.goto()</b></a></li>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserPage.reload()"><b>BrowserPage.reload()</b></a></li>
-      </ul>
-    </details>
-    <details>
-      <summary><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserFrame"><b>BrowserFrame</b></a></summary>
-      <ul>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserFrame.waitUntilComplete()"><b>BrowserFrame.waitUntilComplete()</b></a></li>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserFrame.waitForNavigation()"><b>BrowserFrame.waitForNavigation()</b></a></li>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserFrame.abort()"><b>BrowserFrame.abort()</b></a></li>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserFrame.evaluate()"><b>BrowserFrame.evaluate()</b></a></li>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserFrame.goto()"><b>rowserFrame.goto()</b></a></li>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserFrame.reload()"><b>BrowserFrame.reload()</b></a></li>
-      </ul>
-    </details>
-    <details>
-      <summary><a href="https://github.com/capricorn86/happy-dom/wiki/DetachedWindowAPI"><b>DetachedWindowAPI</b></a></summary>
-      <ul>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/DetachedWindowAPI.close()"><b>DetachedWindowAPI.close()</b></a></li>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/DetachedWindowAPI.waitUntilComplete()"><b>DetachedWindowAPI.waitUntilComplete()</b></a></li>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/DetachedWindowAPI.abort()"><b>DetachedWindowAPI.abort()</b></a></li>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/DetachedWindowAPI.setURL()"><b>DetachedWindowAPI.setURL()</b></a></li>
-        <li><a href="https://github.com/capricorn86/happy-dom/wiki/DetachedWindowAPI.setViewport()"><b>DetachedWindowAPI.setViewport()</b></a></li>
-      </ul>
-    </details>
-    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Window"><b>Window</b></a></p>
-    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/GlobalWindow"><b>GlobalWindow</b></a></p>
-    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/IBrowserSettings"><b>IBrowserSettings</b></a></p>
-    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/IOptionalBrowserSettings"><b>IOptionalBrowserSettings</b></a></p>
-  </ul>
-</details>
-</p>
+Happy DOM is a JavaScript implementation of a web browser without its graphical user interface. It includes many web standards from WHATWG [DOM](https://dom.spec.whatwg.org/) and [HTML](https://html.spec.whatwg.org/multipage/).
+
+The goal of Happy DOM is to emulate enough of a web browser to be useful for testing, scraping web sites and server-side rendering.
+
+Happy DOM focuses heavily on performance and can be used as an alternative to [JSDOM](https://github.com/jsdom/jsdom).
+
+# DOM Features
+
+-   Custom Elements (Web Components)
+-   Declarative Shadow DOM
+-   Mutation Observer
+-   Tree Walker
+-   Fetch API
+-   File Reader
+-   CSS Style Declaration
+-   Form Data
+-   Selection
+-   Form Validity State
+-   IFrames
+-   Cookies
+-   Clipboard
+
+And much more..
+
+# Other Features
+
+-   Virtual Console
+-   Browser API
+-   Wait Until Complete
+-   Server-Side Rendering
+
+And much more..
+
+# Performance
+
+| Operation                            | JSDOM   | Happy DOM |
+| ------------------------------------ | ------- | --------- |
+| Import / Require                     | 333 ms  | 45 ms     |
+| Parse HTML                           | 256 ms  | 26 ms     |
+| Serialize HTML                       | 65 ms   | 8 ms      |
+| Render custom element                | 214 ms  | 19 ms     |
+| querySelectorAll('tagname')          | 4.9 ms  | 0.7 ms    |
+| querySelectorAll(':nth-child(2n+1)') | 10.4 ms | 3.8 ms    |
+
+See how the test was done [here](https://github.com/capricorn86/happy-dom-performance-test)
