@@ -9,6 +9,23 @@ class Browser implements IBrowser
 ### Example 1
 
 ```typescript
+import { Browser } from "happy-dom";
+
+const browser = new Browser();
+const page = browser.newPage();
+
+page.url = 'https://example.com';
+page.content = '<html><body>Hello world!</body></html>';
+
+// Outputs "Hello world!"
+console.log(page.mainFrame.document.body.textContent);
+
+await browser.close();
+```
+
+### Example 2
+
+```typescript
 import { Browser, BrowserErrorCaptureEnum } from 'happy-dom';
 
 const browser = new Browser({ settings: { errorCapture: BrowserErrorCaptureEnum.processLevel } });
@@ -27,23 +44,6 @@ await page.waitUntilComplete();
 console.log(page.mainFrame.document.title);
 
 // Aborts all ongoing operations and closes the browser
-await browser.close();
-```
-
-### Example 2
-
-```typescript
-import { Browser } from "happy-dom";
-
-const browser = new Browser();
-const page = browser.newPage();
-
-page.url = 'https://example.com';
-page.content = '<html><body>Hello world!</body></html>';
-
-// Outputs "Hello world!"
-console.log(page.mainFrame.document.body.textContent);
-
 await browser.close();
 ```
 
