@@ -1,5 +1,4 @@
 <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki"><b>Home</b></a></p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/About"><b>About</b></a></p>
 <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Getting-started"><b>Getting Started</b></a></p>
 <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Setup-as-Test-Environment"><b>Setup as Test Environment</b></a></p>
 <p>
