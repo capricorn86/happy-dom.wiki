@@ -11,7 +11,7 @@ npm install @happy-dom/jest-environment --save-dev
 
 Jest uses `node` as test environment by default. In order to tell Jest to use a different environment we will either have to set a CLI attribute, define it in "package.json" or add a property to your Jest config file.
 
-## CLI
+### CLI
 
 When calling the "jest" command add `--env=@happy-dom/jest-environment` as an attribute.
 
@@ -19,7 +19,7 @@ When calling the "jest" command add `--env=@happy-dom/jest-environment` as an at
 jest --env=@happy-dom/jest-environment
 ```
 
-## In Package.json
+### In Package.json
 
 It is possible to add the Jest config to your `package.json`.
 
@@ -31,7 +31,7 @@ It is possible to add the Jest config to your `package.json`.
 }
 ```
 
-## Jest Config File
+### Jest Config File
 
 Add the snippet below to your Jest config file (usually jest.config.js).
 
