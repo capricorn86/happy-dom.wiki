@@ -25,7 +25,7 @@ And much more..
 ## Other Features
 
 -   Virtual Console
--   Browser API
+-   [Browser API](https://github.com/capricorn86/happy-dom/wiki/Browser)
 -   Wait Until Complete
 -   [Server-Side Rendering](https://github.com/capricorn86/happy-dom/wiki/Server%E2%80%90Side-Rendering)
 
