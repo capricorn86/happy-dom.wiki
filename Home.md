@@ -22,11 +22,12 @@ Happy DOM focuses heavily on performance and can be used as an alternative to [J
 
 And much more..
 
-## Other Features
+## Browser Features
 
--   Virtual Console
+-   [Virtual Console](https://github.com/capricorn86/happy-dom/wiki/VirtualConsole)
 -   [Browser API](https://github.com/capricorn86/happy-dom/wiki/Browser)
 -   [Wait Until Complete](https://github.com/capricorn86/happy-dom/wiki/BrowserPage.waitUntilComplete())
+-   [Wait For Navigation](https://github.com/capricorn86/happy-dom/wiki/BrowserPage.waitForNavigation())
 -   [Server-Side Rendering](https://github.com/capricorn86/happy-dom/wiki/Server%E2%80%90Side-Rendering)
 
 And much more..
