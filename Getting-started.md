@@ -9,7 +9,7 @@ npm install happy-dom
 
 Happy DOM can be used as a simulated [Browser](https://github.com/capricorn86/happy-dom/wiki/Browser) or by using the [Window](https://github.com/capricorn86/happy-dom/wiki/Window) class directly to quickly setup up a DOM.
 
-## Window
+## Window Instance
 
 ```javascript
 import { Window } from 'happy-dom';
@@ -34,7 +34,7 @@ await window.happyDOM.abort();
 window.close();
 ```
 
-## Browser
+## Browser API
 
 #### Example 1
 
