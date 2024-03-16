@@ -24,8 +24,8 @@ And much more..
 
 ## Browser Features
 
--   [Virtual Console](https://github.com/capricorn86/happy-dom/wiki/VirtualConsole)
 -   [Browser API](https://github.com/capricorn86/happy-dom/wiki/Browser)
+-   [Virtual Console](https://github.com/capricorn86/happy-dom/wiki/VirtualConsole)
 -   [Wait Until Complete](https://github.com/capricorn86/happy-dom/wiki/BrowserPage.waitUntilComplete())
 -   [Wait For Navigation](https://github.com/capricorn86/happy-dom/wiki/BrowserPage.waitForNavigation())
 
