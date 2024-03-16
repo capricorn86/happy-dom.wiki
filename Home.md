@@ -4,7 +4,7 @@ The goal of Happy DOM is to emulate enough of a web browser to be useful for tes
 
 Happy DOM focuses heavily on performance and can be used as an alternative to [JSDOM](https://github.com/jsdom/jsdom).
 
-# DOM Features
+## DOM Features
 
 -   Custom Elements (Web Components)
 -   Declarative Shadow DOM
@@ -22,7 +22,7 @@ Happy DOM focuses heavily on performance and can be used as an alternative to [J
 
 And much more..
 
-# Other Features
+## Other Features
 
 -   Virtual Console
 -   Browser API
@@ -31,7 +31,7 @@ And much more..
 
 And much more..
 
-# Performance
+## Performance
 
 | Operation                            | JSDOM   | Happy DOM |
 | ------------------------------------ | ------- | --------- |
