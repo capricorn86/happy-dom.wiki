@@ -28,9 +28,10 @@ And much more..
 -   [Browser API](https://github.com/capricorn86/happy-dom/wiki/Browser)
 -   [Wait Until Complete](https://github.com/capricorn86/happy-dom/wiki/BrowserPage.waitUntilComplete())
 -   [Wait For Navigation](https://github.com/capricorn86/happy-dom/wiki/BrowserPage.waitForNavigation())
--   [Server-Side Rendering](https://github.com/capricorn86/happy-dom/wiki/Server%E2%80%90Side-Rendering)
 
-And much more..
+## Other Features
+
+-   [Server-Side Rendering](https://github.com/capricorn86/happy-dom/wiki/Server%E2%80%90Side-Rendering)
 
 ## Performance
 
