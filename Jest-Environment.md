@@ -19,8 +19,7 @@ When calling the "jest" command add `--env=@happy-dom/jest-environment` as an at
 jest --env=@happy-dom/jest-environment
 ```
 
-## Configuration
-### In Package.json
+## In Package.json
 
 It is possible to add the Jest config to your `package.json`.
 
@@ -32,7 +31,17 @@ It is possible to add the Jest config to your `package.json`.
 }
 ```
 
-# Environment Options
+## Jest Config File
+
+Add the snippet below to your Jest config file (usually jest.config.js).
+
+```json
+{
+  "testEnvironment": "@happy-dom/jest-environment"
+}
+```
+
+# Options
 
 It is possible to send in Happy DOM [Browser Settings](https://github.com/capricorn86/happy-dom/wiki/IOptionalBrowserSettings) as environment options to [Jest](https://jestjs.io/).
 
