@@ -1,7 +1,16 @@
 <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki"><b>Home</b></a></p>
 <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Getting-started"><b>Getting started</b></a></p>
 <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/UI-testing"><b>UI testing</b></a></p>
-https://github.com/capricorn86/happy-dom/wiki/Global-Registrator
+<p>
+<details open>
+  <summary><b>Help Libraries</b></summary>
+  &nbsp;
+  <ul>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Global-Registrator"><b>Global registrator</b></a></p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Jest-Environment"><b>Jest environment</b></a></p>
+</ul>
+</details>
+</p>
 <p>
 <details open>
   <summary><b>Examples</b></summary>
