@@ -17,7 +17,7 @@
   &nbsp;
   <ul>
 <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Server%E2%80%90Side-Rendering"><b>Server-Side Rendering</b></a></p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Happy-DOM-Without-Node"><b>Using Happy DOM without Node.js</b></a></p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Happy-DOM-Without-Node"><b>Using Happy DOM Without Node.js</b></a></p>
 </ul>
 </details>
 </p>
