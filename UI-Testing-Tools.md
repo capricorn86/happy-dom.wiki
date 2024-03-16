@@ -8,7 +8,7 @@
 
 [Bun](https://bun.sh) supports Happy DOM out of the box.
 
-[Link to guide](https://bun.sh/guides/test/happy-dom)
+[Link to guide](https://bun.sh/docs/test/dom)
 
 # Testing Library
 
