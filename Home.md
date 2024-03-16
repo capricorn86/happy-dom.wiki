@@ -4,7 +4,7 @@
 <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Setup-as-Test-Environment"><b>Setup as Test Environment</b></a></p>
 <p>
 <details open>
-  <summary><b>Help Libraries</b></summary>
+  <summary><b>Help Packages</b></summary>
   &nbsp;
   <ul>
 <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Global-Registrator"><b>Global Registrator</b></a></p>
