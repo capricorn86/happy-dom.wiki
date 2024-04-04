@@ -11,6 +11,8 @@ npm install @happy-dom/global-registrator --save-dev
 
 ## Register
 
+Calling `GlobalRegistrator.register()` creates a Window instance and applies the properties of the Window instance to the global scope.
+
 ```javascript
 import { GlobalRegistrator } from '@happy-dom/global-registrator';
 
@@ -26,12 +28,14 @@ console.log(button.innerText);
 
 ## Unregister
 
+Calling `GlobalRegistrator.unregister()` closes/destroyes the Window instance and restores properties to the same values as they where before calling `GlobalRegistrator.register()`.
+
 ```javascript
 import { GlobalRegistrator } from '@happy-dom/global-registrator';
 
 GlobalRegistrator.register();
 
-GlobalRegistrator.unregister();
+await GlobalRegistrator.unregister();
 
 // Outputs: "undefined"
 console.log(global.document);
