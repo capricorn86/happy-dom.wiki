@@ -1,8 +1,8 @@
 ## Web Compontents
 
-Happy DOM supports rendering custom elements (web components) server-side using a new web feature called [Declarative Shadow DOM](https://chromestatus.com/feature/5191745052606464).
+Happy DOM supports rendering custom elements (web components) server-side using a new web feature called [Declarative Shadow DOM](https://developer.chrome.com/docs/css-ui/declarative-shadow-dom).
 
-[Declarative Shadow DOM](https://chromestatus.com/feature/5191745052606464) is only supported by Chromium based browsers. Unsupported browsers will safely fallback to being rendered using client side Javascript.
+Unsupported browsers will safely fallback to being rendered using client side Javascript.
 
 ```javascript
 import { Window } from 'happy-dom';
