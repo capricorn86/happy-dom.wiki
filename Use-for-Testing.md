@@ -1,23 +1,89 @@
-# Vitest
+# Setup
+
+### Vitest
 
 [Vitest](https://vitest.dev/) supports Happy DOM out of the box.
 
 [Link to guide](https://vitest.dev/config/#environment)
 
-# Bun
+### Bun
 
 [Bun](https://bun.sh) supports Happy DOM out of the box.
 
 [Link to guide](https://bun.sh/docs/test/dom)
 
-# Testing Library
+### Testing Library
 
 [Testing Library](https://testing-library.com/) supports Happy DOM out of the box.
 
-# Jest
+### Jest
 
 Happy DOM provide with a package called [@happy-dom/jest-environment](https://github.com/capricorn86/happy-dom/tree/master/packages/jest-environment) that makes it possible to use Happy DOM with [Jest](https://jestjs.io/).
 
-# Global Registrator
+### Global Registrator
 
 Happy DOM provide with a package called [@happy-dom/global-registrator](https://github.com/capricorn86/happy-dom/tree/master/packages/global-registrator) that can register Happy DOM globally, which makes it easy to setup your own testing environment.
+
+# Browser Interface
+
+Happy DOM provide with an interface to access the Browser API functionality in test environments. It is accessible through the property `Window.happyDOM`. It provide with various functionality, such as changing viewport or settings at runtime.
+
+Read more about which methods and properties it has in the API documention for [DetachedWindowAPI](https://github.com/capricorn86/happy-dom/wiki/DetachedWindowAPI).
+
+### Type definition
+
+If you are using Typescript with `lib.dom.d.ts` and you wish to be able to access the `happyDOM` property globally, you can achieve this by creating a type definition file for your project.
+
+1. Create the file `test.global.d.ts`
+2. Add the following to it:
+   ```typescript
+    import type DetachedWindowAPI from 'happy-dom/lib/window/DetachedWindowAPI.js';
+
+    declare global {
+       const happyDOM: DetachedWindowAPI;
+    }
+    ```
+3. Add the file as an include to your `tsconfig.json`:
+   ```json
+   {
+      "include": [
+         "./test.global.d.ts"
+      ]
+   }
+   ```
+
+# Mocking / Spying
+
+## Storage
+
+### Vitest
+
+**Spy on instance**
+```javascript
+it('Should be able to spy on localStorage.getItem().', () => {
+    vi.spyOn(localStorage, 'getItem').mockImplementation(() => 'mocked');
+    expect(localStorage.getItem('key1')).toBe('mocked');
+});
+```
+
+**Spy on prototype methods**
+```javascript
+it('Should be able to spy on Storage.prototype.getItem().', () => {
+    Storage.prototype.getItem = vi.fn(() => 'mocked');
+    expect(storage.getItem('key1')).toBe('mocked');
+});
+```
+
+### Jest
+
+**Spy on instance**
+
+It is not possible to spy on the instance methods as Jest relies on `Object.getOwnPropertyDescriptor()` to return a descriptor for the method, which Storage shouldn't do according to spec.
+
+**Spy on prototype methods**
+```javascript
+it('Should be able to spy on Storage.prototype.getItem().', () => {
+    Storage.prototype.getItem = vi.fn(() => 'mocked');
+    expect(storage.getItem('key1')).toBe('mocked');
+});
+```
