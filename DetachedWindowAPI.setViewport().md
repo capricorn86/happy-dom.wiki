@@ -8,7 +8,7 @@ setViewport(viewport: IBrowserPageViewport): void;
 ### Parameters
 | Parameter | Type | Description |
 | ---- | ---- | ----------- |
-| viewport | [IBrowserPageViewport](https://github.com/capricorn86/happy-dom/wiki/IBrowserPageViewport) | Viewport object |
+| viewport | [IOptionalBrowserPageViewport](https://github.com/capricorn86/happy-dom/wiki/IOptionalBrowserPageViewport) | Viewport object |
 
 ### Returns
 
