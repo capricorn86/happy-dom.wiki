@@ -32,7 +32,7 @@ Read more about which methods and properties it has in the API documention for [
 
 ### Type definition
 
-If you are using Typescript with `lib.dom.d.ts` and you wish to be able to access the `happyDOM` property globally, you can achieve this by creating a type definition file for your project.
+If you are using Typescript and you wish to be able to access the `happyDOM` property globally, you can achieve this by creating a type definition file for your project.
 
 1. Create the file `test.global.d.ts`
 2. Add the following to it:
