@@ -71,8 +71,8 @@ it('Should be able to spy on localStorage.getItem().', () => {
 **Spy on prototype methods**
 ```javascript
 it('Should be able to spy on Storage.prototype.getItem().', () => {
-    Storage.prototype.getItem = vi.fn(() => 'mocked');
-    expect(storage.getItem('key1')).toBe('mocked');
+    vi.spyOn(Storage.prototype, 'getItem').mockImplementation(() => 'mocked');
+    expect(localStorage.getItem('key1')).toBe('mocked');
 });
 ```
 
@@ -85,7 +85,7 @@ It is not possible to spy on the instance methods as Jest relies on `Object.getO
 **Spy on prototype methods**
 ```javascript
 it('Should be able to spy on Storage.prototype.getItem().', () => {
-    Storage.prototype.getItem = vi.fn(() => 'mocked');
-    expect(storage.getItem('key1')).toBe('mocked');
+    jest.spyOn(Storage.prototype, 'getItem').mockImplementation(() => 'mocked');
+    expect(localStorage.getItem('key1')).toBe('mocked');
 });
 ```
