@@ -54,11 +54,11 @@ If you are using Typescript with `lib.dom.d.ts` and you wish to be able to acces
 
 # Mocking / Spying
 
-### Storage
+## Storage
 
 It is common to mock local and session storage for unit tests. `Storage` mocking is a special case as according to spec, `Object.getOwnPropertyDescriptor()` should return `undefined` for methods in the `Storage` class, which is something Jest doesn't play well with.
 
-#### Vitest
+### Vitest
 
 **Spy on instance**
 ```javascript
@@ -76,7 +76,7 @@ it('Should be able to spy on Storage.prototype.getItem().', () => {
 });
 ```
 
-#### Jest
+### Jest
 
 **Spy on instance**
 
