@@ -54,7 +54,7 @@ await window.happyDOM.close();
 | Property              | Modifiers | Type                                                                                         | Description                                             |
 | --------------------- | --------- | -------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
 | settings              | readonly  | [IBrowserSettings](https://github.com/capricorn86/happy-dom/wiki/IBrowserSettings)           | Browser settings. The settings can be modified runtime. |
-| virtualConsolePrinter | readonly  | [VirtualConsolePrinter](https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter) | API for reading the output of the virtual console.      |
+| virtualConsolePrinter | readonly  | [VirtualConsolePrinter](https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter) | API for reading the output of the virtual console when using a [VirtualConsole](https://github.com/capricorn86/happy-dom/wiki/VirtualConsole).      |
 
 ### Methods
 
