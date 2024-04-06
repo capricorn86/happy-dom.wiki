@@ -26,7 +26,7 @@ Happy DOM provide with a package called [@happy-dom/global-registrator](https://
 
 # Browser Interface
 
-Happy DOM provide with an interface to access the Browser API functionality in test environments. It is accessible through the property `Window.happyDOM`. It provide with various functionality, such as changing viewport or settings at runtime.
+Happy DOM provide with an interface for accessing the Browser API functionality in test environments. It is accessible through the property `Window.happyDOM`. It provide with various functionality, such as changing viewport or settings at runtime.
 
 Read more about which methods and properties it has in the API documention for [DetachedWindowAPI](https://github.com/capricorn86/happy-dom/wiki/DetachedWindowAPI).
 
