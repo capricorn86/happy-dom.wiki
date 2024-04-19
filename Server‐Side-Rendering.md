@@ -1,3 +1,36 @@
+## Simple Example
+```javascript
+import { Window } from 'happy-dom';
+
+const window = new Window({
+	innerWidth: 1024,
+	innerHeight: 768,
+	url: 'http://localhost:8080'
+});
+const document = window.document;
+
+document.write(`
+    <html>
+        <head>
+             <title>Test page</title>
+        </head>
+        <body>
+            <div class="root"></div>
+            <script src="app.js"></script>
+        </body>
+    </html>
+`);
+
+// Waits for all async operations to complete
+await window.happyDOM.waitUntilComplete();
+
+// Do something with the result
+console.log(window.document.documentElement.outerHTML);
+
+// Cancels all ongoing operations and destroys the Window instance
+await window.happyDOM.close();
+```
+
 ## Web Compontents
 
 Happy DOM supports rendering custom elements (web components) server-side using a new web feature called [Declarative Shadow DOM](https://developer.chrome.com/docs/css-ui/declarative-shadow-dom).
