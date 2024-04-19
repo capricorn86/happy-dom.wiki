@@ -1,5 +1,7 @@
 There is a separate project called [happy-dom-without-node](https://github.com/capricorn86/happy-dom-without-node) that makes it possible to use Happy DOM without Node.js (e.g. in a real browser such as Chrome).
 
+The long term goal is for Happy DOM to support this built into the `happy-dom` package.
+
 ## Installation
 
 ```bash
