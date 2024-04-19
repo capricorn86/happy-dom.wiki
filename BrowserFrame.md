@@ -24,8 +24,8 @@ page.mainFrame.url = "https://example.com";
 | childFrames | readonly  | [BrowserFrame](https://github.com/capricorn86/happy-dom/wiki/BrowserFrame)[]       | Child frames.                                |
 | parentFrame | readonly  | [BrowserFrame](https://github.com/capricorn86/happy-dom/wiki/BrowserFrame) \| null | Parent frame.                                |
 | page        | readonly  | [BrowserPage](https://github.com/capricorn86/happy-dom/wiki/BrowserPage)           | Owner page.                                  |
-| window      | readonly  | BrowserWindow                                                                      | Window instance associated with the frame.   |
-| document    | readonly  | Document                                                                           | Document instance associated with the frame. |
+| window      | readonly  | [BrowserWindow](https://github.com/capricorn86/happy-dom/wiki/BrowserWindow)                                                                      | Window instance associated with the frame.   |
+| document    | readonly  | [Document](https://github.com/capricorn86/happy-dom/wiki/Document)                                                                           | Document instance associated with the frame. |
 | content     |           | string                                                                             | Set or get the Document content HTML.                       |
 | url         |           | string                                                                             | Set or get the Window URL without navigating the page.                                         |
 
