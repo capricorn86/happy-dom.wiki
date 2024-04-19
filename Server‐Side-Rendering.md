@@ -22,6 +22,7 @@ document.write(`
 `);
 
 // Waits for all async operations to complete
+// Note that this may get stuck when using intervals or a timer in a loop
 await window.happyDOM.waitUntilComplete();
 
 // Do something with the result
