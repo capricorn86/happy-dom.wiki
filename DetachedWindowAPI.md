@@ -1,6 +1,6 @@
 DetachedWindowAPI is an API for communicating with the internal [Browser](https://github.com/capricorn86/happy-dom/wiki/Browser) in a detached [Window](https://github.com/capricorn86/happy-dom/wiki/Window). A [Window](https://github.com/capricorn86/happy-dom/wiki/Window) is considered detached when the instance is created directly without going through the Browser API (e.g. `new Window()`).
 
-An instance of DetachedWindowAPI is available as `happyDOM` on the [Window](https://github.com/capricorn86/happy-dom/wiki/Window) object.
+An instance of DetachedWindowAPI is available in the property `Window.happyDOM`.
 
 ### Signature
 ```typescript
