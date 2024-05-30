@@ -6,6 +6,29 @@
 
 [Link to guide](https://vitest.dev/config/#environment)
 
+**waitUntilComplete() and abort()**
+
+`happyDOM.waitUntilComplete()` and `happyDOM.abort()` doesn't fully work by default in Vitest, as Vitest doesn't use the timer methods from Happy DOM.
+
+As a workaround you can take in the timer methods from Happy DOM.
+
+Add this to you test setup file to add the workaround:
+```javascript
+import { PropertySymbol } from 'happy-dom';
+
+const browserWindow = global.document[PropertySymbol.ownerWindow];
+
+global.setTimeout = browserWindow.setTimeout;
+global.clearTimeout = browserWindow.clearTimeout;
+global.setInterval = browserWindow.setInterval;
+global.clearInterval = browserWindow.clearInterval;
+global.requestAnimationFrame = browserWindow.requestAnimationFrame;
+global.cancelAnimationFrame = browserWindow.cancelAnimationFrame;
+global.queueMicrotask = browserWindow.queueMicrotask;
+```
+
+Hopefully this can be fixed soon.
+
 ### Bun
 
 [Bun](https://bun.sh) supports Happy DOM out of the box.
