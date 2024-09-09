@@ -16,7 +16,8 @@ Add this to you test setup file to add the workaround:
 ```javascript
 import { PropertySymbol } from 'happy-dom';
 
-const browserWindow = global.document[PropertySymbol.ownerWindow];
+// It was "ownerWindow" in older versions of Happy DOM
+const browserWindow = global.document[PropertySymbol.ownerWindow] || global.document[PropertySymbol.window];
 
 global.setTimeout = browserWindow.setTimeout;
 global.clearTimeout = browserWindow.clearTimeout;
