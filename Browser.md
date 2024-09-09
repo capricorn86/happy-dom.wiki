@@ -1,4 +1,4 @@
-Browser represents an instance of a Happy DOM browser. The API is similar to the API for [Puppeteer](https://pptr.dev/) and [Playwright](https://playwright.dev/).
+Browser represents an instance of a Happy DOM browser. The API is similar to the API for [Puppeteer](https://pptr.dev/) or [Playwright](https://playwright.dev/).
 
 ### Signature
 
