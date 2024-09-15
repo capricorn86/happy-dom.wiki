@@ -39,14 +39,14 @@ await window.happyDOM.close();
 
 ### Constructor
 
-| Parameter | Type | Description |
-| ---- | ---- | ----------- |
-| options? | object | Window options. |
-| options.url? | string | URL of the page to load. |
-| options.height? | number | Height of the window. |
-| options.width? | number | Width of the window. |
-| options.console? | Console | Console instance to use. Defaults to an instance of [VirtualConsole](https://github.com/capricorn86/happy-dom/wiki/VirtualConsole). |
-| options.settings? | [IOptionalBrowserSettings](https://github.com/capricorn86/happy-dom/wiki/IOptionalBrowserSettings) | Browser settings. |
+| Parameter | Type | Default | Description |
+| ---- | ---- | ---- | ----------- |
+| options? | object | | Window options. |
+| options.url? | string | "about:blank" | URL of the page to load. |
+| options.height? | number | 768 | Height of the window. |
+| options.width? | number | 1024 | Width of the window. |
+| options.console? | Console | Instance of [VirtualConsole](https://github.com/capricorn86/happy-dom/wiki/VirtualConsole) | Console instance to use. |
+| options.settings? | [IOptionalBrowserSettings](https://github.com/capricorn86/happy-dom/wiki/IOptionalBrowserSettings) | | Browser settings. |
 
 ### Properties
 
