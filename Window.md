@@ -39,7 +39,7 @@ await window.happyDOM.close();
 
 ### Constructor
 
-| Parameter | Type | Default | Description |
+| Parameter | Type | Default value | Description |
 | ---- | ---- | ---- | ----------- |
 | options? | object | | Window options. |
 | options.url? | string | "about:blank" | URL of the page to load. |
