@@ -42,7 +42,7 @@ await window.happyDOM.close();
 | Parameter | Type | Default value | Description |
 | ---- | ---- | ---- | ----------- |
 | options? | object | | Window options. |
-| options.url? | string | "about:blank" | URL of the page to load. |
+| options.url? | string | about:blank | URL of the page to load. |
 | options.height? | number | 768 | Height of the window. |
 | options.width? | number | 1024 | Width of the window. |
 | options.console? | Console | Instance of [VirtualConsole](https://github.com/capricorn86/happy-dom/wiki/VirtualConsole) | Console instance to use. |
