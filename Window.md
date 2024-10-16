@@ -3,7 +3,7 @@ Window represents a window instance detached from a [Browser](https://github.com
 **Signature:**
 
 ```typescript
-class Window extends BrowserWindow implements IWindow
+class Window extends BrowserWindow
 ```
 
 ### Example
