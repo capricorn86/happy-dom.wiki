@@ -34,7 +34,7 @@ await window.happyDOM.close();
 
 ## Web Compontents
 
-Happy DOM supports rendering custom elements (web components) server-side using a new web feature called [Declarative Shadow DOM](https://developer.chrome.com/docs/css-ui/declarative-shadow-dom).
+Happy DOM supports rendering custom elements (web components) server-side using a new web feature called [Declarative Shadow DOM](https://developer.mozilla.org/en-US/docs/Web/API/Element/getHTML#serializableshadowroots).
 
 Unsupported browsers will safely fallback to being rendered using client side Javascript.
 
@@ -63,7 +63,7 @@ document.write(`
                 class MyCustomElement extends HTMLElement {
                     constructor() {
                         super();
-                        this.attachShadow({ mode: 'open' });
+                        this.attachShadow({ mode: 'open', serializable: true });
                     }
 
                     connectedCallback() {
@@ -100,5 +100,5 @@ Will output:
     </template>
 </my-custom-element>
 */
-console.log(document.body.querySelector('div').getInnerHTML({ includeShadowRoots: true }));
+console.log(document.body.querySelector('div').getHTML({ serializableShadowRoots: true }));
 ```
