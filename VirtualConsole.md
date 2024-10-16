@@ -5,7 +5,7 @@ The virtual console outputs log entries to a Virtual Console Printer. The log en
 
 ## Reading the Log
 
-Reading the console stream will flush/clear the log entries.
+Reading the console stream will clear the log entries.
 
 ### As a String
 ```javascript
