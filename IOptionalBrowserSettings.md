@@ -29,7 +29,7 @@ const browser = new Browser({
 | disableCSSFileLoading?                  | boolean  | false | Disables CSS file loading.    |
 | disableComputedStyleRendering?          | boolean  | false | Disables computed style rendering. |
 | handleDisabledFileLoadingAsSuccess?     | boolean  | false | Set to "true" to trigger a load event instead of an error event when file loading is disabled. |
-| errorCapture                           | [BrowserErrorCaptureEnum](https://github.com/capricorn86/happy-dom/wiki/BrowserErrorCaptureEnum) | "tryAndCatch" | Error capturing policy. |
+| errorCapture?                           | [BrowserErrorCaptureEnum](https://github.com/capricorn86/happy-dom/wiki/BrowserErrorCaptureEnum) | "tryAndCatch" | Error capturing policy. |
 | navigation.disableMainFrameNavigation?  | boolean | false | Disables navigation to other pages in the main frame or a page. |
 | navigation.disableChildFrameNavigation? | boolean  | false | Disables navigation to other pages in child frames (such as iframes).  |
 | navigation.disableChildPageNavigation?  | boolean  | false | Disables navigation to other pages in child pages (such as popup windows).  |
