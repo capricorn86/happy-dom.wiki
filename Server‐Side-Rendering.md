@@ -89,7 +89,7 @@ document.write(`
 Will output:
 <my-custom-element>
     <span>Slotted content</span>
-    <template shadowroot="open">
+    <template shadowroot="open" shadowrootserializable="">
         <style>
             :host {
                 display: inline-block;
