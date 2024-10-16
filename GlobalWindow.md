@@ -9,7 +9,7 @@ The package [@happy-dom/global-registrator](https://github.com/capricorn86/happy
 **Signature:**
 
 ```typescript
-class GlobalWindow extends Window implements IWindow
+class GlobalWindow extends Window
 ```
 
 ### Example
