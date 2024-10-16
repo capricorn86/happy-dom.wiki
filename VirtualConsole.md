@@ -1,4 +1,4 @@
-Happy DOM uses a virtual console by default on the `Window.console` property.
+Happy DOM uses a virtual console by default.
 
 The virtual console outputs log entries to a Virtual Console Printer. The log entries are buffered until read.
 
