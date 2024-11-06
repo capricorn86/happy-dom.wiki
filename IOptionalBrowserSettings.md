@@ -43,3 +43,4 @@ const browser = new Browser({
 | timer.preventTimerLoops?                | boolean  | false | Set to "true" to prevent timer loops (e.g. a `setTimeout()` calling itself to initialize a new `setTimeout()`). This has a performance impact as the call stack of each timer will be stored to match against. |
 | device.prefersColorScheme?              | string   | "light" | Prefers color scheme. |
 | device.mediaType?                       | string  | "screen" | Media type.  |
+| fetch.disableSameOriginPolicy?          | boolean  | false | Disables the same-origin policy for fetch requests.  |
