@@ -78,7 +78,7 @@ Happy DOM provide with a package called [@happy-dom/jest-environment](https://gi
 
 Happy DOM provide with a package called [@happy-dom/global-registrator](https://github.com/capricorn86/happy-dom/tree/master/packages/global-registrator) that can register Happy DOM globally, which makes it easy to setup your own testing environment.
 
-# Browser Interface
+# Browser API
 
 Happy DOM provide with an interface for accessing the Browser API functionality in test environments. It is accessible through the property `Window.happyDOM`. It provide with various functionality, such as changing viewport or settings at runtime.
 
