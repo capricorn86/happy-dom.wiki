@@ -13,11 +13,14 @@
 As a workaround you can take in the timer methods from Happy DOM.
 
 Add this to you test setup file to add the workaround:
+
 ```javascript
-import { PropertySymbol } from 'happy-dom';
+import { PropertySymbol } from "happy-dom";
 
 // It was "ownerWindow" in older versions of Happy DOM
-const browserWindow = global.document[PropertySymbol.ownerWindow] || global.document[PropertySymbol.window];
+const browserWindow =
+	global.document[PropertySymbol.ownerWindow] ||
+	global.document[PropertySymbol.window];
 
 global.setTimeout = browserWindow.setTimeout;
 global.clearTimeout = browserWindow.clearTimeout;
@@ -35,6 +38,33 @@ Hopefully this can be fixed soon.
 [Bun](https://bun.sh) supports Happy DOM out of the box.
 
 [Link to guide](https://bun.sh/docs/test/dom)
+
+### Node.js Native Test Runner
+
+Node.js v23 adds support for a [built in test runner](https://nodejs.org/api/test.html). The package [@happy-dom/global-registrator](https://github.com/capricorn86/happy-dom/tree/master/packages/global-registrator) can be used to setup Happy DOM as an envionment for it.
+
+Note that the Happy DOM environment needs to be imported before any setup scripts or tests in order for them to be executed within the Happy DOM environment.
+
+1. Create a file called `happy-dom-env.ts` (or any other name you prefer).
+2. Add the following to it:
+    ```typescript
+    import { GlobalRegistrator } from "@happy-dom/global-registrator";
+    
+    GlobalRegistrator.register({
+       url: 'http://localhost:3000',
+       width: 1920,
+       height: 1080,
+    });
+    ```
+3. Add the file as an import to the "test" script in `package.json`:
+
+    ```json
+    {
+       "scripts": {
+          "test": "node --import ./happy-dom-env.ts --test ./test/**/*.test.{ts,tsx}"
+       }
+    }
+    ```
 
 ### Testing Library
 
@@ -60,21 +90,21 @@ If you are using Typescript and you wish to be able to access the `happyDOM` pro
 
 1. Create the file `test.global.d.ts`
 2. Add the following to it:
-   ```typescript
-    import type DetachedWindowAPI from 'happy-dom/lib/window/DetachedWindowAPI.js';
+
+    ```typescript
+    import type DetachedWindowAPI from "happy-dom/lib/window/DetachedWindowAPI.js";
 
     declare global {
        const happyDOM: DetachedWindowAPI;
     }
     ```
+
 3. Add the file as an include to your `tsconfig.json`:
-   ```json
-   {
-      "include": [
-         "./test.global.d.ts"
-      ]
-   }
-   ```
+    ```json
+    {
+       "include": ["./test.global.d.ts"]
+    }
+    ```
 
 # Mocking / Spying
 
@@ -85,18 +115,20 @@ It is common to mock local and session storage for unit tests. `Storage` mocking
 ### Vitest
 
 **Spy on instance**
+
 ```javascript
-it('Should be able to spy on localStorage.getItem().', () => {
-    vi.spyOn(localStorage, 'getItem').mockImplementation(() => 'mocked');
-    expect(localStorage.getItem('key1')).toBe('mocked');
+it("Should be able to spy on localStorage.getItem().", () => {
+   vi.spyOn(localStorage, "getItem").mockImplementation(() => "mocked");
+   expect(localStorage.getItem("key1")).toBe("mocked");
 });
 ```
 
 **Spy on prototype methods**
+
 ```javascript
-it('Should be able to spy on Storage.prototype.getItem().', () => {
-    vi.spyOn(Storage.prototype, 'getItem').mockImplementation(() => 'mocked');
-    expect(localStorage.getItem('key1')).toBe('mocked');
+it("Should be able to spy on Storage.prototype.getItem().", () => {
+   vi.spyOn(Storage.prototype, "getItem").mockImplementation(() => "mocked");
+   expect(localStorage.getItem("key1")).toBe("mocked");
 });
 ```
 
@@ -107,9 +139,10 @@ it('Should be able to spy on Storage.prototype.getItem().', () => {
 It is not possible to spy on the instance methods as Jest relies on `Object.getOwnPropertyDescriptor()` to return a descriptor for the method, which Storage shouldn't do according to spec.
 
 **Spy on prototype methods**
+
 ```javascript
-it('Should be able to spy on Storage.prototype.getItem().', () => {
-    jest.spyOn(Storage.prototype, 'getItem').mockImplementation(() => 'mocked');
-    expect(localStorage.getItem('key1')).toBe('mocked');
+it("Should be able to spy on Storage.prototype.getItem().", () => {
+   jest.spyOn(Storage.prototype, "getItem").mockImplementation(() => "mocked");
+   expect(localStorage.getItem("key1")).toBe("mocked");
 });
 ```
