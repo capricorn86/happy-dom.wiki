@@ -8,7 +8,7 @@
 
 **Timer Functionality**
 
-`happyDOM.waitUntilComplete()` and `happyDOM.abort()` doesn't fully work by default in Vitest, as Vitest doesn't use the timer methods from Happy DOM. The timer settings will have no affect for the same reason.
+`happyDOM.waitUntilComplete()` and `happyDOM.abort()` doesn't fully work by default in Vitest, as Vitest doesn't use the timer methods from Happy DOM. The timer settings will have no effect for the same reason.
 
 As a workaround you can take in the timer methods from Happy DOM.
 
