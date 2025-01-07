@@ -84,6 +84,7 @@
 <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/VirtualConsole"><b>VirtualConsole</b></a></p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/IBrowserSettings"><b>IBrowserSettings</b></a></p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/IOptionalBrowserSettings"><b>IOptionalBrowserSettings</b></a></p>
+    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/IFetchInterceptor"><b>IFetchInterceptor</b></a></p>
   </ul>
 </details>
 </p>
