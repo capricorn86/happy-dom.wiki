@@ -44,3 +44,4 @@ const browser = new Browser({
 | device.prefersColorScheme?              | string   | "light" | Prefers color scheme. |
 | device.mediaType?                       | string  | "screen" | Media type.  |
 | fetch.disableSameOriginPolicy?          | boolean  | false | Disables the same-origin policy for fetch requests.  |
+| fetch.interceptor?          | [IFetchInterceptor](https://github.com/capricorn86/happy-dom/wiki/IFetchInterceptor)                                                                                                                        |          | Intercept fetch requests and responses                                                                                                                                                            |
