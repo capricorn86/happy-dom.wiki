@@ -1,4 +1,4 @@
-IFetchInterceptor represents an object containing hooks that are dispatched before and after making requests. It is used to intercept requests and responses and modify them.
+IFetchInterceptor represents a fetch interceptor containing hooks that are dispatched before and after making requests. It is used to intercept requests and responses and modify them.
 
 ### Signature
 
