@@ -1,4 +1,4 @@
-Navigates to URL.
+Navigates the frame to a URL. The promise is resolved after the content has been loaded into the window.
 
 ### Signature
 ```typescript
