@@ -2,6 +2,8 @@ IVirtualServer represents a simulated HTTP server that serves files from a direc
 
 When a specified base URL or path matches the request URL, the virtual server will respond with the file content from the local file system.
 
+This can be useful for server-side rendering or testing purposes.
+
 ### Signature
 
 ```typescript
