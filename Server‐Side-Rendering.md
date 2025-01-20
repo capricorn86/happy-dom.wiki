@@ -150,6 +150,8 @@ const page = browser.newPage();
 
 await page.goto("https://localhost:8080/gb/en/");
 
+// Waits for all async operations to complete
+// Note that this may get stuck when using intervals or a timer in a loop
 await page.waitUntilComplete();
 
 // Outputs the rendered result
@@ -157,5 +159,6 @@ console.log(
    document.documentElement.getHTML({ serializableShadowRoots: true })
 );
 
+// Closes the browser
 await browser.close()
 ```
