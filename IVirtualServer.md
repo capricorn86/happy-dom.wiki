@@ -30,17 +30,17 @@ File structure:
      - script.js
 ```
 ```typescript
-import { Window, IVirtualServer } from "happy-dom";
+import { Window } from "happy-dom";
 
 const window = new Window({
    settings: {
       fetch: : {
-         virtualServers: <IVirtualServer[]>[
-         {
-            url: 'https://localhost:8080',
-            directory: "./build"
-         }
-       ]
+         virtualServers: [
+            {
+               url: 'https://localhost:8080',
+               directory: "./build"
+            }
+         ]
       }
    }
 });
@@ -67,12 +67,12 @@ import { Browser, IVirtualServer } from "happy-dom";
 const browser = new Browser({
    settings: {
       fetch: : {
-         virtualServers: <IVirtualServer[]>[
-         {
-            url: /https:\/\/localhost:8080\/[a-z]{2}\/[a-z]{2}\//,
-            directory: "./build"
-         }
-       ]
+         virtualServers: [
+            {
+               url: 'https://localhost:8080',
+               directory: "./build"
+            }
+         ]
       }
    }
 });
