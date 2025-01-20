@@ -1,4 +1,4 @@
-IVirtualServer represents a simulated HTTP server, serving from a directory on the local file system.
+IVirtualServer represents a simulated HTTP server that serves files from a directory on the local file system.
 
 When a specified base URL or path matches the request URL, the server will respond with the file content from the local file system.
 
