@@ -118,7 +118,7 @@ await window.happyDOM.close();
 
 A virtual server makes it possible to simulate an HTTP server that serves files from the local file system.
 
-By using a virtual server, we can for example server side render the build result bundlers such as Vite and Webpack.
+By using a virtual server, we can for example server side render the build result of bundlers such as Vite and Webpack.
 
 [Read more about virtual server](https://github.com/capricorn86/happy-dom/wiki/IVirtualServer)
 
