@@ -1,11 +1,12 @@
 ## Simple Example
+
 ```javascript
-import { Window } from 'happy-dom';
+import { Window } from "happy-dom";
 
 const window = new Window({
 	innerWidth: 1024,
 	innerHeight: 768,
-	url: 'http://localhost:8080'
+	url: "http://localhost:8080",
 });
 const document = window.document;
 
@@ -25,7 +26,7 @@ document.write(`
 // Note that this may get stuck when using intervals or a timer in a loop
 await window.happyDOM.waitUntilComplete();
 
-// Do something with the result
+// Outputs the rendered result
 console.log(window.document.documentElement.outerHTML);
 
 // Cancels all ongoing operations and destroys the Window instance
@@ -36,54 +37,57 @@ await window.happyDOM.close();
 
 Happy DOM supports rendering custom elements (web components) server-side using a new web feature called [Declarative Shadow DOM](https://developer.mozilla.org/en-US/docs/Web/API/Element/getHTML#serializableshadowroots).
 
-Unsupported browsers will safely fallback to being rendered using client side Javascript.
-
 ```javascript
-import { Window } from 'happy-dom';
+import { Window } from "happy-dom";
 
 const window = new Window({
 	innerWidth: 1024,
 	innerHeight: 768,
-	url: 'http://localhost:8080'
+	url: "http://localhost:8080",
 });
 const document = window.document;
 
 document.write(`
-    <html>
-        <head>
-             <title>Test page</title>
-        </head>
-        <body>
-            <div>
-                <my-custom-element>
-                    <span>Slotted content</span>
-                </my-custom-element>
-            </div>
-            <script>
-                class MyCustomElement extends HTMLElement {
-                    constructor() {
-                        super();
-                        this.attachShadow({ mode: 'open', serializable: true });
-                    }
+<html>
+   <head>
+      <title>Test page</title>
+   </head>
 
-                    connectedCallback() {
-                        this.shadowRoot.innerHTML = \`
-                            <style>
-                                :host {
-                                    display: inline-block;
-                                    background: red;
-                                }
-                            </style>
-                            <div><slot></slot></div>
-                        \`;
-                    }
-                }
+   <body>
+      <div>
+         <my-custom-element>
+            <span>Slotted content</span>
+         </my-custom-element>
+      </div>
+      <script>
+         class MyCustomElement extends HTMLElement {
+            constructor() {
+               super();
+               this.attachShadow({ mode: "open", serializable: true });
+            }
 
-                customElements.define('my-custom-element', MyCustomElement);
-            </script>
-        </body>
-    </html>
+            connectedCallback() {
+               this.shadowRoot.innerHTML = \`
+                  <style>
+                     :host {
+                        display: inline-block;
+                        background: red;
+                     }
+                  </style>
+                  <div><slot></slot></div>
+               \`;
+            }
+         } 
+
+         customElements.define("my-custom-element", MyCustomElement);
+      </script>
+   </body>
+</html>
 `);
+
+// Waits for all async operations to complete
+// Note that this may get stuck when using intervals or a timer in a loop
+await window.happyDOM.waitUntilComplete();
 
 /*
 Will output:
@@ -100,5 +104,58 @@ Will output:
     </template>
 </my-custom-element>
 */
-console.log(document.body.querySelector('div').getHTML({ serializableShadowRoots: true }));
+console.log(
+	document.body
+		.querySelector("div")
+		.getHTML({ serializableShadowRoots: true })
+);
+
+// Cancels all ongoing operations and destroys the Window instance
+await window.happyDOM.close();
+```
+
+## Virtual Server
+
+A virtual server makes it possible to simulate an HTTP server that serves files from the local file system.
+
+By using a virtual server, we can server side render the build result of Webpack, Vite or any other bundler.
+
+[Read more about virtual server](https://github.com/capricorn86/happy-dom/wiki/IVirtualServer)
+
+__File structure__
+
+ - {root}
+   - build
+     - index.html
+     - style.css
+     - script.js
+
+```typescript
+import { Window, IVirtualServer } from "happy-dom";
+
+const browser = new Browser({
+   settings: {
+      fetch: : {
+         virtualServers: [
+         {
+            url: /https:\/\/localhost:8080\/[a-z]{2}\/[a-z]{2}\//,
+            directory: "./build"
+         }
+       ]
+      }
+   }
+});
+
+const page = browser.newPage();
+
+await page.goto("https://localhost:8080/gb/en/");
+
+await page.happyDOM.waitUntilComplete();
+
+// Outputs the rendered result
+console.log(
+   document.documentElement.getHTML({ serializableShadowRoots: true })
+);
+
+await browser.close()
 ```
