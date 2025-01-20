@@ -122,6 +122,14 @@ By using a virtual server, we can, among other things, render the build results 
 
 [Read more about virtual server](https://github.com/capricorn86/happy-dom/wiki/IVirtualServer)
 
+```
+File structure:
+ - {root}
+   - build
+     - index.html
+     - style.css
+     - script.js
+```
 ```typescript
 import { Window, IVirtualServer } from "happy-dom";
 
@@ -153,12 +161,4 @@ console.log(
 
 // Closes the browser
 await browser.close()
-```
-```
-File structure:
- - {root}
-   - build
-     - index.html
-     - style.css
-     - script.js
 ```
