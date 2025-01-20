@@ -12,7 +12,7 @@ interface IVirtualServer
 
 | Property            | Type                                                                                              | Default | Description |
 | ------------------- | ------------------------------------------------------------------------------------------------- | ------- | ----------- | 
-| url | string | RegExp  |             | A string or RegExp to match against the request URL. The current window origin will be used if the URL doesn't contain an origin (e.g. "/path/to/virtual-server/").                               |
+| url | string \| RegExp  |             | A string or RegExp to match against the request URL. The current window origin will be used if the URL doesn't contain an origin (e.g. "/path/to/virtual-server/").                               |
 | directory  | string    |             | File system directory. The provided directory is resolved relative to the current working directory.  |
 
 
