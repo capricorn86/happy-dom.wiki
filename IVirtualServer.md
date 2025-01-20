@@ -62,7 +62,7 @@ File structure:
      - script.js
 ```
 ```typescript
-import { Window, IVirtualServer } from "happy-dom";
+import { Browser, IVirtualServer } from "happy-dom";
 
 const browser = new Browser({
    settings: {
