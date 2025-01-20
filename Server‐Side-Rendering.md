@@ -150,7 +150,7 @@ const page = browser.newPage();
 
 await page.goto("https://localhost:8080/gb/en/");
 
-await page.happyDOM.waitUntilComplete();
+await page.waitUntilComplete();
 
 // Outputs the rendered result
 console.log(
