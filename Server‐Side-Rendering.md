@@ -22,7 +22,7 @@ document.write(`
     </html>
 `);
 
-// Waits for all async operations to complete
+// Waits for async operations such as timers, resource loading and fetch() on the page to complete
 // Note that this may get stuck when using intervals or a timer in a loop
 await window.happyDOM.waitUntilComplete();
 
@@ -143,7 +143,7 @@ const page = browser.newPage();
 
 await page.goto("https://localhost:8080");
 
-// Waits for all async operations to complete
+// Waits for async operations such as timers, resource loading and fetch() on the page to complete
 // Note that this may get stuck when using intervals or a timer in a loop
 await page.waitUntilComplete();
 
