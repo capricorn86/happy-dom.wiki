@@ -23,7 +23,7 @@ document.write(`
 `);
 
 // Waits for async operations such as timers, resource loading and fetch() on the page to complete
-// Note that this may get stuck when using intervals or a timer in a loop
+// Note that this may get stuck when using intervals or a timer in a loop (see IBrowserSettings for ways to mitigate this)
 await window.happyDOM.waitUntilComplete();
 
 // Outputs the rendered result
@@ -144,7 +144,7 @@ const page = browser.newPage();
 await page.goto("https://localhost:8080");
 
 // Waits for async operations such as timers, resource loading and fetch() on the page to complete
-// Note that this may get stuck when using intervals or a timer in a loop
+// Note that this may get stuck when using intervals or a timer in a loop (see IBrowserSettings for ways to mitigate this)
 await page.waitUntilComplete();
 
 // Outputs the rendered result
