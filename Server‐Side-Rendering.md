@@ -138,7 +138,7 @@ const browser = new Browser({
       fetch: : {
          virtualServers: [
          {
-            url: /https:\/\/localhost:8080\/[a-z]{2}\/[a-z]{2}\//,
+            url: 'https://localhost:8080',
             directory: "./build"
          }
        ]
@@ -148,7 +148,7 @@ const browser = new Browser({
 
 const page = browser.newPage();
 
-await page.goto("https://localhost:8080/gb/en/");
+await page.goto("https://localhost:8080");
 
 // Waits for all async operations to complete
 // Note that this may get stuck when using intervals or a timer in a loop
