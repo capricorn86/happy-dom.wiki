@@ -1,4 +1,4 @@
-IVirtualServer represents a simulated HTTP server serving from a directory on the local file system.
+IVirtualServer represents a simulated HTTP server, serving from a directory on the local file system.
 
 When a specified base URL or path matches the request URL, the server will respond with the file content from the local file system.
 
@@ -8,17 +8,23 @@ When a specified base URL or path matches the request URL, the server will respo
 interface IVirtualServer
 ```
 
+### Properties
+
+| Property            | Type                                                                                              | Default | Description |
+| ------------------- | ------------------------------------------------------------------------------------------------- | ------- | ----------- | 
+| url | string | RegExp  |             | A string or RegExp to match against the request URL. The current window origin will be used if the URL doesn't contain an origin (e.g. "/path/to/virtual-server/").                               |
+| directory  | string    |             | File system directory. The provided directory is resolved relative to the current working directory.  |
+
+
 ### Example 1
 
-#### File structure
+__File structure__
 
  - {root}
    - build
      - index.html
      - style.css
      - script.js
-
-#### Code
 
 ```typescript
 import { Window, IVirtualServer } from "happy-dom";
@@ -27,11 +33,11 @@ const window = new Window({
    settings: {
       fetch: : {
          virtualServers: <IVirtualServer[]>[
-			{
-			   url: 'https://localhost:8080',
-			   directory: "./build"
-			}
-		 ]
+         {
+            url: 'https://localhost:8080',
+            directory: "./build"
+         }
+       ]
       }
    }
 });
@@ -44,15 +50,13 @@ console.log(childWindow.querySelector('script').getAttribute('src'));
 
 ### Example 2
 
-#### File structure
+__File structure__
 
  - {root}
    - build
      - index.html
      - style.css
      - script.js
-
-#### Code
 
 ```typescript
 import { Window, IVirtualServer } from "happy-dom";
@@ -61,11 +65,11 @@ const browser = new Browser({
    settings: {
       fetch: : {
          virtualServers: <IVirtualServer[]>[
-			{
-			   url: /https:\/\/localhost:8080\/[a-z]{2}\/[a-z]{2}\//,
-			   directory: "./build"
-			}
-		 ]
+         {
+            url: /https:\/\/localhost:8080\/[a-z]{2}\/[a-z]{2}\//,
+            directory: "./build"
+         }
+       ]
       }
    }
 });
@@ -78,11 +82,3 @@ await page.goto("https://localhost:8080/gb/en/");
 console.log(page.mainFrame.document.querySelector('script').getAttribute('src'));
 
 ```
-
-
-### Properties
-
-| Property            | Type                                                                                              | Default | Description |
-| ------------------- | ------------------------------------------------------------------------------------------------- | ------- | ----------- | 
-| url | string | RegExp  |             | A string or RegExp to match against the request URL. The current window origin will be used if the URL doesn't contain an origin (e.g. "/path/to/virtual-server/").                               |
-| directory  | string    |             | File system directory. The provided directory is resolved relative to the current working directory.  |
