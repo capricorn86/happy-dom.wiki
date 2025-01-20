@@ -69,7 +69,7 @@ const browser = new Browser({
       fetch: : {
          virtualServers: [
             {
-               url: 'https://localhost:8080',
+               url: /https:\/\/localhost:8080\/[a-z]{2}\/[a-z]{2}\//,
                directory: "./build"
             }
          ]
