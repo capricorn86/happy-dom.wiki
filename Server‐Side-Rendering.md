@@ -85,10 +85,6 @@ document.write(`
 </html>
 `);
 
-// Waits for all async operations to complete
-// Note that this may get stuck when using intervals or a timer in a loop
-await window.happyDOM.waitUntilComplete();
-
 /*
 Will output:
 <my-custom-element>
@@ -109,9 +105,6 @@ console.log(
 		.querySelector("div")
 		.getHTML({ serializableShadowRoots: true })
 );
-
-// Cancels all ongoing operations and destroys the Window instance
-await window.happyDOM.close();
 ```
 
 ## Virtual Server
