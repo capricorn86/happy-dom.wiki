@@ -45,7 +45,7 @@ const window = new Window({
 const childWindow = window.open('https://localhost:8080');
 
 // Outputs "script.js"
-console.log(childWindow.querySelector('script').getAttribute('src'));
+console.log(childWindow.document.querySelector('script').getAttribute('src'));
 ```
 
 ### Example 2
