@@ -20,13 +20,6 @@ interface IVirtualServer
 
 ### Example 1
 
-__File structure__
-
- - {root}
-   - build
-     - index.html
-     - style.css
-     - script.js
 
 ```typescript
 import { Window, IVirtualServer } from "happy-dom";
@@ -49,16 +42,16 @@ const childWindow = window.open('https://localhost:8080');
 // Outputs "script.js"
 console.log(childWindow.document.querySelector('script').getAttribute('src'));
 ```
-
-### Example 2
-
-__File structure__
-
+```
+File structure:
  - {root}
    - build
      - index.html
      - style.css
      - script.js
+```
+
+### Example 2
 
 ```typescript
 import { Window, IVirtualServer } from "happy-dom";
@@ -83,4 +76,12 @@ await page.goto("https://localhost:8080/gb/en/");
 // Outputs "script.js"
 console.log(page.mainFrame.document.querySelector('script').getAttribute('src'));
 
+```
+```
+File structure:
+ - {root}
+   - build
+     - index.html
+     - style.css
+     - script.js
 ```
