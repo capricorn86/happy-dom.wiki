@@ -130,11 +130,11 @@ const browser = new Browser({
    settings: {
       fetch: : {
          virtualServers: [
-         {
-            url: 'https://localhost:8080',
-            directory: "./build"
-         }
-       ]
+            {
+               url: 'https://localhost:8080',
+               directory: "./build"
+            }
+         ]
       }
    }
 });
