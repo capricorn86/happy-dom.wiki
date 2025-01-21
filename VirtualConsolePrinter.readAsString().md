@@ -8,7 +8,7 @@ readAsString(logLevel?: VirtualConsoleLogLevelEnum): string;
 ### Parameters
 | Parameter | Type | Default | Description |
 | ---- | ---- | ---- | ----------- |
-| logLevel? | [VirtualConsoleLogLevelEnum](https://github.com/capricorn86/happy-dom/wiki/VirtualConsoleLogLevelEnum/) | VirtualConsoleLogLevelEnum.log | This log level or greater (e.g. "log" will output "info", "warn" and "error") |
+| logLevel? | [VirtualConsoleLogLevelEnum](https://github.com/capricorn86/happy-dom/wiki/VirtualConsoleLogLevelEnum/) | VirtualConsoleLogLevelEnum.log | This log level or greater (e.g. "log" as level will output "log", "info", "warn" and "error") |
 
 ### Returns
 
