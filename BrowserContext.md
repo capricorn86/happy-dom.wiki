@@ -6,20 +6,6 @@ BrowserContext represents a context where data such as cache and cookies can be 
 class BrowserContext implements IBrowserContext
 ```
 
-### Example
-
-```typescript
-import { Browser } from "happy-dom";
-
-const browser = new Browser();
-const context = browser.newIncognitoContext();
-const page = context.newPage();
-
-await page.goto("https://example.com");
-
-await browser.close();
-```
-
 ### Properties
 
 | Property                   | Modifiers | Type                                                                                           | Description               |
@@ -38,3 +24,18 @@ await browser.close();
 | [waitUntilComplete()](https://github.com/capricorn86/happy-dom/wiki/BrowserContext.waitUntilComplete()) | Promise\<void\> | Waits for all ongoing operations to complete. This includes operations done inside loaded pages, such as loading resources and executing scripts. |
 | [abort()](https://github.com/capricorn86/happy-dom/wiki/BrowserContext.abort())                         | Promise\<void\> | Aborts all ongoing operations.                                                                                                                    |
 | [newPage()](https://github.com/capricorn86/happy-dom/wiki/BrowserContext.newPage())                     | [BrowserPage](https://github.com/capricorn86/happy-dom/wiki/BrowserPage)   | Creates a new page.                                                                                                                               |
+
+
+### Example
+
+```typescript
+import { Browser } from "happy-dom";
+
+const browser = new Browser();
+const context = browser.newIncognitoContext();
+const page = context.newPage();
+
+await page.goto("https://example.com");
+
+await browser.close();
+```
