@@ -3,7 +3,7 @@ IVirtualConsoleLogGroup represents a [VirtualConsole](https://github.com/caprico
 ### Signature
 
 ```typescript
-interface IVirtualConsoleLogEntry
+interface IVirtualConsoleLogGroup
 ```
 
 ### Properties
