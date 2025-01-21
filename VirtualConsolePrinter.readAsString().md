@@ -8,7 +8,7 @@ readAsString(logLevel?: VirtualConsoleLogLevelEnum): string;
 ### Parameters
 | Parameter | Type | Default | Description |
 | ---- | ---- | ---- | ----------- |
-| logLevel? | VirtualConsoleLogLevelEnum | VirtualConsoleLogLevelEnum.log | Log level. |
+| logLevel? | [VirtualConsoleLogLevelEnum](https://github.com/capricorn86/happy-dom/wiki/VirtualConsoleLogLevelEnum/) | VirtualConsoleLogLevelEnum.log | Log level. |
 
 ### Returns
 
