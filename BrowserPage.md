@@ -6,19 +6,6 @@ BrowserPage represents a browser page (popup window or a tab).
 class BrowserPage implements IBrowserPage
 ```
 
-### Example
-
-```typescript
-import { Browser } from "happy-dom";
-
-const browser = new Browser();
-const page = browser.newPage();
-
-await page.goto("https://example.com");
-
-await browser.close();
-```
-
 ### Properties
 
 | Property                   | Modifiers | Type                                                                                           | Description               |
@@ -44,3 +31,18 @@ await browser.close();
 | [setViewport()](https://github.com/capricorn86/happy-dom/wiki/BrowserPage.setViewport())             | void          | Sets the viewport.                                                                                                                  |
 | [goto()](https://github.com/capricorn86/happy-dom/wiki/BrowserPage.goto())                           | Promise\<IResponse \| null\>          | Navigates the main frame to a URL. The promise is resolved after the content has been loaded into the window.                                                                                                                 |
 | [reload()](https://github.com/capricorn86/happy-dom/wiki/BrowserPage.reload())                           | Promise\<IResponse \| null\>          | Reloads the page.                                                                                                                  |
+
+
+
+### Example
+
+```typescript
+import { Browser } from "happy-dom";
+
+const browser = new Browser();
+const page = browser.newPage();
+
+await page.goto("https://example.com");
+
+await browser.close();
+```
