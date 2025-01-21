@@ -2,7 +2,7 @@ Adds an event listener.
 
 ### Signature
 ```typescript
-readAsString(logLevel: VirtualConsoleLogLevelEnum = VirtualConsoleLogLevelEnum.log): string;
+readAsString(logLevel?: VirtualConsoleLogLevelEnum): string;
 ```
 
 ### Parameters
