@@ -13,4 +13,4 @@ interface IVirtualConsoleLogEntry
 | type | [VirtualConsoleLogTypeEnum](https://github.com/capricorn86/happy-dom/wiki/VirtualConsoleLogTypeEnum)  |  Entry type.                              |
 | level  | [VirtualConsoleLogLevelEnum](https://github.com/capricorn86/happy-dom/wiki/VirtualConsoleLogLevelEnum)    |  Log level.  |
 | message  | Array<string \| object>    |  Message.  |
-| group  | [IVirtualConsoleLogGroup](https://github.com/capricorn86/happy-dom/wiki/VirtualConsoleLogLevelEnum) \| null    |  Group.  |
+| group  | [IVirtualConsoleLogGroup](https://github.com/capricorn86/happy-dom/wiki/IVirtualConsoleLogGroup) \| null    |  Group.  |
