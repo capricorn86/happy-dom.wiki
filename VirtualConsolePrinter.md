@@ -48,9 +48,7 @@ const page = browser.newPage();
 
 page.mainFrame.window.console.log("Test", { test: true });
 
-const log = page.virtualConsolePrinter.readAsString(
-   VirtualConsoleLogLevelEnum.log
-);
+const log = page.virtualConsolePrinter.readAsString();
 
 // Will output 'Test {"test": true}' to the NodeJS console
 global.console.log(log);
