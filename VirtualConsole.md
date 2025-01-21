@@ -12,7 +12,7 @@ class VirtualConsole extends Console
 
 ### Methods
 
-VirtualConsole has the same methods as the [Node.js Console class](https://nodejs.org/api/console.html).
+VirtualConsole has the same methods as the Node.js [Console](https://nodejs.org/api/console.html) class.
 
 ### Example
 
