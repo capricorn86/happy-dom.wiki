@@ -23,7 +23,7 @@ class VirtualConsolePrinter
 | [readAsString()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.readAsString()>)                           | string | Reads the stream, where each log entry is stringified. This will clear the stream.                                                                              |                             |
 
 
-### Example
+### Examples
 
 #### Example 1
 ```typescript
