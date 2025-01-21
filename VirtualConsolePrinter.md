@@ -41,7 +41,7 @@ global.console.log(log);
 
 #### Example 2
 ```typescript
-import { Browser, VirtualConsoleLogLevelEnum } from "happy-dom";
+import { Browser } from "happy-dom";
 
 const browser = new Browser();
 const page = browser.newPage();
