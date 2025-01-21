@@ -6,17 +6,6 @@ BrowserFrame represents a browser frame.
 class BrowserFrame implements IBrowserFrame
 ```
 
-### Example
-
-```typescript
-import { Browser } from "happy-dom";
-
-const browser = new Browser();
-const page = browser.newPage();
-
-page.mainFrame.url = "https://example.com";
-```
-
 ### Properties
 
 | Property    | Modifiers | Type                                                                               | Description                                  |
@@ -39,3 +28,15 @@ page.mainFrame.url = "https://example.com";
 | [evaluate()](<https://github.com/capricorn86/happy-dom/wiki/BrowserFrame.evaluate()>)                   | any               | Evaluates code or a VM Script in the frame's context.                                                                   |
 | [goto()](<https://github.com/capricorn86/happy-dom/wiki/BrowserFrame.goto()>)                           | Promise\<IResponse \| null\> | Navigates the frame to a URL. The promise is resolved after the content has been loaded into the window.                                                                                                     |
 | [reload()](<https://github.com/capricorn86/happy-dom/wiki/BrowserFrame.reload()>)                       | Promise\<IResponse \| null\> | Reloads the frame.                                                                                                      |
+
+
+### Example
+
+```typescript
+import { Browser } from "happy-dom";
+
+const browser = new Browser();
+const page = browser.newPage();
+
+page.mainFrame.url = "https://example.com";
+```
