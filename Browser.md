@@ -33,9 +33,9 @@ class Browser implements IBrowser
 | [newIncognitoContext()](https://github.com/capricorn86/happy-dom/wiki/Browser.newIncognitoContext()) | [BrowserContext](https://github.com/capricorn86/happy-dom/wiki/BrowserContext) | Creates a new incognito context. |
 | [newPage()](https://github.com/capricorn86/happy-dom/wiki/Browser.newPage())                         | [BrowserPage](https://github.com/capricorn86/happy-dom/wiki/BrowserPage)    | Creates a new page. |
 
+### Examples
 
-
-### Example 1
+#### Example 1
 
 ```typescript
 import { Browser } from "happy-dom";
@@ -52,7 +52,7 @@ console.log(page.mainFrame.document.body.textContent);
 await browser.close();
 ```
 
-### Example 2
+#### Example 2
 
 ```typescript
 import { Browser, BrowserErrorCaptureEnum } from 'happy-dom';
