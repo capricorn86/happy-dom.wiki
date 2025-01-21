@@ -11,7 +11,7 @@ Happy DOM can be used as a simulated [Browser](https://github.com/capricorn86/ha
 
 ## Window Class
 
-A simple example of how to use the **Window** class. For more information, see the [Window API documentation](https://github.com/capricorn86/happy-dom/wiki/Window).
+A simple example of how to use the **Window** class. For more information, see [Window API documentation](https://github.com/capricorn86/happy-dom/wiki/Window).
 
 ```javascript
 import { Window } from 'happy-dom';
@@ -38,7 +38,7 @@ window.close();
 
 ## Browser Class
 
-Two simple examples of how to use the **Browser** class. For more information, see the [Browser API documentation](https://github.com/capricorn86/happy-dom/wiki/Browser).
+Two simple examples of how to use the **Browser** class. For more information, see [Browser API documentation](https://github.com/capricorn86/happy-dom/wiki/Browser).
 
 #### Example 1
 
