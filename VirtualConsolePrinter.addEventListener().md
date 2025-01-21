@@ -5,6 +5,12 @@ Adds an event listener.
 addEventListener(eventType: 'print' | 'clear', listener: (event: Event) => void): void;
 ```
 
+### Parameters
+| Parameter | Type | Description |
+| ---- | ---- | ----------- |
+| eventType | 'print' \| 'clear' | Event type. |
+| listener | (event: Event) => void): void | Listener to add. |
+
 ### Returns
 
 void
