@@ -10,6 +10,19 @@ The properties `Window.console` and `BrowserPage.console` are set to an instance
 class VirtualConsolePrinter
 ```
 
+### Methods
+
+| Method                                                                                                 | Return type                  | Description                                                                                                                                                                                |
+| ------------------------------------------------------------------------------------------------------ | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [print()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.print()>)                         | void              |  Writes a log entry to the stream.                                                                                                                                                                     |
+| [clear()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.clear()>) | void              | Clears the stream.                                                                    |
+| [addEventListener()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.addEventListener()>) | void              | Adds an event listener. |
+| [removeEventListener()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.removeEventListener()>)                         | void              | Removes an event listener.                                                                                                                                                             |
+| [dispatchEvent()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.dispatchEvent()>)                   | IVirtualConsoleLogEntry[]                          | Dispatches an event.                                                                                                                                      |
+| [read()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.read()>)             | void                         | Reads log entries from stream. This will clear the stream.                                                                                                                                                                         |
+| [readAsString()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.readAsString()>)                           | string | Reads the stream, where each log entry is stringified. This will clear the stream.                                                                              |                             |
+
+
 ### Example
 
 ```typescript
@@ -26,15 +39,3 @@ const log = window.happyDOM.virtualConsolePrinter.readAsString(
 // Will output 'Test {"test": true}' to the NodeJS console
 global.console.log(log);
 ```
-
-### Methods
-
-| Method                                                                                                 | Return type                  | Description                                                                                                                                                                                |
-| ------------------------------------------------------------------------------------------------------ | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [print()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.print()>)                         | void              |  Writes a log entry to the stream.                                                                                                                                                                     |
-| [clear()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.clear()>) | void              | Clears the stream.                                                                    |
-| [addEventListener()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.addEventListener()>) | void              | Adds an event listener. |
-| [removeEventListener()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.removeEventListener()>)                         | void              | Removes an event listener.                                                                                                                                                             |
-| [dispatchEvent()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.dispatchEvent()>)                   | IVirtualConsoleLogEntry[]                          | Dispatches an event.                                                                                                                                      |
-| [read()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.read()>)             | void                         | Reads log entries from stream. This will clear the stream.                                                                                                                                                                         |
-| [readAsString()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.readAsString()>)                           | string | Reads the stream, where each log entry is stringified. This will clear the stream.                                                                              |                             |
