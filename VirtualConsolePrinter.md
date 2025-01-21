@@ -25,14 +25,30 @@ class VirtualConsolePrinter
 
 ### Example
 
+#### Example 1
 ```typescript
-import { Window, VirtualConsoleLogLevelEnum } from "happy-dom";
+import { Window } from "happy-dom";
 
 const window = new Window();
 
 window.console.log("Test", { test: true });
 
-const log = window.happyDOM.virtualConsolePrinter.readAsString(
+const log = window.happyDOM.virtualConsolePrinter.readAsString();
+
+// Will output 'Test {"test": true}' to the NodeJS console
+global.console.log(log);
+```
+
+#### Example 2
+```typescript
+import { Browser, VirtualConsoleLogLevelEnum } from "happy-dom";
+
+const browser = new Browser();
+const page = browser.newPage();
+
+page.mainFrame.window.console.log("Test", { test: true });
+
+const log = page.virtualConsolePrinter.readAsString(
    VirtualConsoleLogLevelEnum.log
 );
 
