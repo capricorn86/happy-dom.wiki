@@ -8,7 +8,7 @@ enum VirtualConsoleLogLevelEnum
 
 | Name | Description |
 | --- | --- |
-| log | Log, info, warn or error. |
-| info | Info, warn or error. |
-| warn | Warn or error. |
-| error | Only errors |
+| log | Log. |
+| info | Error. |
+| warn | Warn. |
+| error | Error. |
