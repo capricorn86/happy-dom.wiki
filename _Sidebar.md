@@ -79,6 +79,18 @@
         <li><a href="https://github.com/capricorn86/happy-dom/wiki/DetachedWindowAPI.setViewport()"><b>DetachedWindowAPI.setViewport()</b></a></li>
       </ul>
     </details>
+    <details>
+      <summary><a href="https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter"><b>VirtualConsolePrinter</b></a></summary>
+      <ul>
+        <li><a href="https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.print()"><b>VirtualConsolePrinter.print()</b></a></li>
+        <li><a href="https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.clear()"><b>VirtualConsolePrinter.clear()</b></a></li>
+        <li><a href="https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.addEventListener()"><b>VirtualConsolePrinter.addEventListener()</b></a></li>
+        <li><a href="https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.removeEventListener()"><b>VirtualConsolePrinter.removeEventListener()</b></a></li>
+        <li><a href="https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.dispatchEvent()"><b>VirtualConsolePrinter.dispatchEvent()</b></a></li>
+        <li><a href="https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.read()"><b>VirtualConsolePrinter.read()</b></a></li>
+        <li><a href="https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.readAsString()"><b>VirtualConsolePrinter.readAsString()</b></a></li>
+      </ul>
+    </details>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Window"><b>Window</b></a></p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/GlobalWindow"><b>GlobalWindow</b></a></p>
 <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/VirtualConsole"><b>VirtualConsole</b></a></p>
