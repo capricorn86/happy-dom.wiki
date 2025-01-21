@@ -149,7 +149,7 @@ await page.waitUntilComplete();
 
 // Outputs the rendered result
 console.log(
-   document.documentElement.getHTML({ serializableShadowRoots: true })
+   page.mainFrame.document.documentElement.getHTML({ serializableShadowRoots: true })
 );
 
 // Closes the browser
