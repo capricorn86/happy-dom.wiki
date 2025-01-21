@@ -1,4 +1,4 @@
-The property `Window.console` is set to an instance of [VirtualConsole](https://github.com/capricorn86/happy-dom/wiki/VirtualConsole) by default.
+The properties `Window.console` and `BrowserPage.console` are set to an instance of [VirtualConsole](https://github.com/capricorn86/happy-dom/wiki/VirtualConsole) by default.
 
 [VirtualConsole](https://github.com/capricorn86/happy-dom/wiki/VirtualConsole) will not output anything to the default console for the environment. It will instead send all messages to the [VirtualConsolePrinter](https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter) stream.
 
