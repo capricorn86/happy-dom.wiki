@@ -7,42 +7,6 @@ An instance of DetachedWindowAPI is available in the property `Window.happyDOM`.
 class DetachedWindowAPI
 ````
 
-### Example 1
-
-```typescript
-import { Window } from "happy-dom";
-
-const window = new Window({ url: "https://localhost:3000" });
-
-window.happyDOM.settings.navigation.userAgent =
-	"Mozilla/5.0 (X11; Linux x64) AppleWebKit/537.36 (KHTML, like Gecko) HappyDOM/2.0.0";
-
-await window.happyDOM.close();
-```
-
-### Example 2
-
-```typescript
-import { Window } from "happy-dom";
-
-const window = new Window({ url: "https://localhost:3000" });
-
-window.document.write(`
-    <script>
-        setTimeout(() => {
-            document.body.innerHTML = "Hello World!";
-        }, 10);
-    </script>
-`);
-
-await window.happyDOM.waitUntilComplete();
-
-// Outputs "Hello World!"
-console.log(window.document.body.innerHTML);
-
-await window.happyDOM.close();
-```
-
 ### Constructor
 
 | Parameter    | Type          | Description    |
@@ -65,3 +29,41 @@ await window.happyDOM.close();
 | [abort()](<https://github.com/capricorn86/happy-dom/wiki/DetachedWindowAPI.abort()>)                                               | Promise\<void\> | Aborts all ongoing operations.                                                                                                                    |
 | [setURL()](<https://github.com/capricorn86/happy-dom/wiki/DetachedWindowAPI.setURL()>)                                  | void            | Sets URL without navigating the browser.                                                                                                          |
 | [setViewport()](<https://github.com/capricorn86/happy-dom/wiki/DetachedWindowAPI.setViewport()>) | void            | Sets viewport.                                                                                                                                     |
+
+### Examples
+
+#### Example 1
+
+```typescript
+import { Window } from "happy-dom";
+
+const window = new Window({ url: "https://localhost:3000" });
+
+window.happyDOM.settings.navigation.userAgent =
+	"Mozilla/5.0 (X11; Linux x64) AppleWebKit/537.36 (KHTML, like Gecko) HappyDOM/2.0.0";
+
+await window.happyDOM.close();
+```
+
+#### Example 2
+
+```typescript
+import { Window } from "happy-dom";
+
+const window = new Window({ url: "https://localhost:3000" });
+
+window.document.write(`
+    <script>
+        setTimeout(() => {
+            document.body.innerHTML = "Hello World!";
+        }, 10);
+    </script>
+`);
+
+await window.happyDOM.waitUntilComplete();
+
+// Outputs "Hello World!"
+console.log(window.document.body.innerHTML);
+
+await window.happyDOM.close();
+```
