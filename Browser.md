@@ -6,6 +6,35 @@ Browser represents an instance of a Happy DOM browser. The API is similar to the
 class Browser implements IBrowser
 ```
 
+### Constructor
+
+| Parameter | Type | Description |
+| ---- | ---- | ----------- |
+| options? | object | Browser options. |
+| options.settings? | [IOptionalBrowserSettings](https://github.com/capricorn86/happy-dom/wiki/IOptionalBrowserSettings) | Browser settings. |
+| options.console? | Console | Console object. Each page will create an instance of [VirtualConsole](https://github.com/capricorn86/happy-dom/wiki/VirtualConsole) by default if not specified. |
+
+### Properties
+
+| Property           | Modifiers | Type                                                                                 | Description                                             |
+| -------------- | --------- | ------------------------------------------------------------------------------------ | ------------------------------------------------------- |
+| contexts       | readonly  | [BrowserContext](https://github.com/capricorn86/happy-dom/wiki/BrowserContext)[]   | Browser contexts. Defaults to one main context.         |
+| settings       | readonly  | [IBrowserSettings](https://github.com/capricorn86/happy-dom/wiki/IBrowserSettings) | Browser settings. The settings can be modified runtime. |
+| console        | readonly  | [Console](https://github.com/capricorn86/happy-dom/wiki/Console)                     | Console object sent in to the constructor.              |
+| defaultContext | readonly  | [BrowserContext](https://github.com/capricorn86/happy-dom/wiki/BrowserContext)       | Default context.                                        |
+
+### Methods
+
+| Method                                                                                               | Return type      | Description        |
+| -------------------------------------------------------------------------------------------------- | ---------------- | -------------- |
+| [close()](https://github.com/capricorn86/happy-dom/wiki/Browser.close())                             | Promise\<void\>  | Closes the browser.   |
+| [waitUntilComplete()](https://github.com/capricorn86/happy-dom/wiki/Browser.waitUntilComplete())     | Promise\<void\>  | Waits for all ongoing operations to complete. This includes operations done inside loaded pages, such as loading resources and executing scripts. |
+| [abort()](https://github.com/capricorn86/happy-dom/wiki/Browser.abort())                             | Promise\<void\>  | Aborts all ongoing operations. |
+| [newIncognitoContext()](https://github.com/capricorn86/happy-dom/wiki/Browser.newIncognitoContext()) | [BrowserContext](https://github.com/capricorn86/happy-dom/wiki/BrowserContext) | Creates a new incognito context. |
+| [newPage()](https://github.com/capricorn86/happy-dom/wiki/Browser.newPage())                         | [BrowserPage](https://github.com/capricorn86/happy-dom/wiki/BrowserPage)    | Creates a new page. |
+
+
+
 ### Example 1
 
 ```typescript
@@ -46,30 +75,3 @@ console.log(page.mainFrame.document.title);
 // Aborts all ongoing operations and closes the browser
 await browser.close();
 ```
-
-### Constructor
-
-| Parameter | Type | Description |
-| ---- | ---- | ----------- |
-| options? | object | Browser options. |
-| options.settings? | [IOptionalBrowserSettings](https://github.com/capricorn86/happy-dom/wiki/IOptionalBrowserSettings) | Browser settings. |
-| options.console? | Console | Console object. Each page will create an instance of [VirtualConsole](https://github.com/capricorn86/happy-dom/wiki/VirtualConsole) by default if not specified. |
-
-### Properties
-
-| Property           | Modifiers | Type                                                                                 | Description                                             |
-| -------------- | --------- | ------------------------------------------------------------------------------------ | ------------------------------------------------------- |
-| contexts       | readonly  | [BrowserContext](https://github.com/capricorn86/happy-dom/wiki/BrowserContext)[]   | Browser contexts. Defaults to one main context.         |
-| settings       | readonly  | [IBrowserSettings](https://github.com/capricorn86/happy-dom/wiki/IBrowserSettings) | Browser settings. The settings can be modified runtime. |
-| console        | readonly  | [Console](https://github.com/capricorn86/happy-dom/wiki/Console)                     | Console object sent in to the constructor.              |
-| defaultContext | readonly  | [BrowserContext](https://github.com/capricorn86/happy-dom/wiki/BrowserContext)       | Default context.                                        |
-
-### Methods
-
-| Method                                                                                               | Return type      | Description        |
-| -------------------------------------------------------------------------------------------------- | ---------------- | -------------- |
-| [close()](https://github.com/capricorn86/happy-dom/wiki/Browser.close())                             | Promise\<void\>  | Closes the browser.   |
-| [waitUntilComplete()](https://github.com/capricorn86/happy-dom/wiki/Browser.waitUntilComplete())     | Promise\<void\>  | Waits for all ongoing operations to complete. This includes operations done inside loaded pages, such as loading resources and executing scripts. |
-| [abort()](https://github.com/capricorn86/happy-dom/wiki/Browser.abort())                             | Promise\<void\>  | Aborts all ongoing operations. |
-| [newIncognitoContext()](https://github.com/capricorn86/happy-dom/wiki/Browser.newIncognitoContext()) | [BrowserContext](https://github.com/capricorn86/happy-dom/wiki/BrowserContext) | Creates a new incognito context. |
-| [newPage()](https://github.com/capricorn86/happy-dom/wiki/Browser.newPage())                         | [BrowserPage](https://github.com/capricorn86/happy-dom/wiki/BrowserPage)    | Creates a new page. |
