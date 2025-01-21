@@ -1,80 +1,39 @@
-Happy DOM uses a virtual console by default.
+The properties `Window.console` and `BrowserPage.console` are set to an instance of VirtualConsole by default.
 
-The virtual console outputs log entries to a Virtual Console Printer. The log entries are buffered until read.
+VirtualConsole will not output anything to the default console for the environment. It will instead send all messages to the [VirtualConsolePrinter](https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter) stream.
 
+[VirtualConsolePrinter](https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter) can be used to read the log messages from VirtualConsole.
 
-## Reading the Log
+### Signature
 
-Reading the console stream will clear the log entries.
+```typescript
+class VirtualConsole extends Console
+```
 
-### As a String
-```javascript
-import { Window, VirtualConsoleLogLevelEnum } from 'happy-dom';
+### Methods
+
+VirtualConsole has the same methods as the [Node.js Console class](https://nodejs.org/api/console.html).
+
+### Example
+
+```typescript
+import { Window, VirtualConsoleLogLevelEnum } from "happy-dom";
 
 const window = new Window();
 
-window.console.log('Test', { test: true });
+window.console.log("Test", { test: true });
 
-const log = window.happyDOM.virtualConsolePrinter.readAsString(VirtualConsoleLogLevelEnum.log);
+const log = window.happyDOM.virtualConsolePrinter.readAsString(
+   VirtualConsoleLogLevelEnum.log
+);
 
 // Will output 'Test {"test": true}' to the NodeJS console
 global.console.log(log);
 ```
 
-### As Log Entries
+### Use Another Console
 
-Each entry contains data about its "type", "level", "message" and "group". It is therefore possible to filter or prettify the entries depending on your needs.
-
-```javascript
-import { Window } from 'happy-dom';
-
-const window = new Window();
-
-window.console.log('Test', { test: true });
-
-const entries = window.happyDOM.virtualConsolePrinter.read();
-const log = entries.map(entry => entry.message.join(' ')).join('\n');
-
-// Will output 'Test [object Object]' to the NodeJS console
-global.console.log(log);
-```
-
-## Events
-
-### Print
-
-```javascript
-import { Window } from 'happy-dom';
-
-const window = new Window();
-
-window.happyDOM.virtualConsolePrinter.addEventListener('print', () => {
-    const log = window.happyDOM.virtualConsolePrinter.readAsString();
-    // Will output 'Test {"test": true}' to the NodeJS console
-    global.console.log(log);
-});
-
-window.console.log('Test', { test: true });
-```
-
-### Clear
-
-```javascript
-import { Window } from 'happy-dom';
-
-const window = new Window();
-
-window.happyDOM.virtualConsolePrinter.addEventListener('clear', () => {
-    // Will clear the NodeJS log
-    global.console.clear();
-});
-
-window.console.clear();
-```
-
-## Use Another Console
-
-It is possible to replace the Virtual Console with another console (such as with the Node.js console).
+It is possible to replace the Virtual Console with another console (such as the Node.js console).
 
 ```javascript
 import { Window } from 'happy-dom';
