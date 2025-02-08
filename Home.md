@@ -19,6 +19,7 @@ Happy DOM focuses heavily on performance and can be used as an alternative to [J
 -   IFrames
 -   Cookies
 -   Clipboard
+-   ECMAScript Modules
 
 And much more..
 
