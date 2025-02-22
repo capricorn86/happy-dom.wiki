@@ -2,7 +2,7 @@ Evaluates code or a VM Script in the context of the page.
 
 ### Signature
 ```typescript
-execute(): any;
+evaluate(): any;
 ```
 
 ### Returns
