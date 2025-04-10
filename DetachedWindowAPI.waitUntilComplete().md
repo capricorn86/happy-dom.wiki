@@ -26,9 +26,9 @@ Read more about this under [IOptionalBrowserSettings](https://github.com/caprico
 ### Example
 
 ```javascript
-import { Browser } from 'happy-dom';
+import { Window } from 'happy-dom';
 
-const browser = new Browser({
+const window = new Window({
   settings: {
     timer: {
       maxTimeout: 200,
@@ -39,10 +39,5 @@ const browser = new Browser({
   }
 });
 
-const page = browser.newPage();
-
-// Navigates page
-await page.goto('https://github.com/capricorn86');
-
-// Waits for the page to complete.
-await page.waitUntilComplete();
+// Waits for async tasks to complete
+await window.happyDOM.waitUntilComplete();
