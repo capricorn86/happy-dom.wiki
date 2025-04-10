@@ -46,4 +46,4 @@ const page = browser.newPage();
 await page.goto('https://github.com/capricorn86');
 
 // Waits for the page to complete.
-await page.waitUntilComplete();
+await page.mainFrame.waitUntilComplete();
