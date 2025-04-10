@@ -10,8 +10,8 @@ interface IOptionalCookie
 
 | Property  | Type               | Default | Description |
 | --------- | ------------------ | ------- | ----------- |
-| key?       | string             |         | Key.        |
-| originURL? | URL                |         | Origin URL. |
+| key       | string             |         | Key.        |
+| originURL | URL                |         | Origin URL. |
 | value?     | string \| null     |         | Value.      |
 | domain?    | string             |         | Domain.     |
 | path?      | string             |         | Path.       |
