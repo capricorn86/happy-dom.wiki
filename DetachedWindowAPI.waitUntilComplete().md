@@ -17,7 +17,7 @@ Read more about this under [IOptionalBrowserSettings](https://github.com/caprico
 
 ### Timer Workarounds
 
-This method may get stuck when using intervals or a timers in a loop. Long running timers or fetch requests will slow it down, as it will wait for them to complete.
+This method may get stuck when using intervals or timers in a loop. Long running timers or fetch requests will slow it down, as it will wait for them to complete.
 
 You can use the settings `timer.maxTimeout`, `timer.maxIntervalTime`, `timer.maxIntervalIterations` and `timer.preventTimerLoops` to prevent this from happening with timers.
 
