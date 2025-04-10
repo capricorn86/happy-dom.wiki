@@ -1,4 +1,4 @@
-CookieContainer represents as a container for cookies stored in memory in the [BrowserContext](https://github.com/capricorn86/happy-dom/wiki/BrowserContext).
+CookieContainer represents a container for cookies stored in memory in [BrowserContext](https://github.com/capricorn86/happy-dom/wiki/BrowserContext).
 
 ### Signature
 
@@ -8,10 +8,10 @@ class CookieContainer implements ICookieContainer
 
 ### Methods
 
-| Method                                                                                                                 | Return type                                                                                                   | Description   |
-| ---------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ------------- | ---------------- |
-| [addCookies(cookies: IOptionalCookie[])](<https://github.com/capricorn86/happy-dom/wiki/CookieContainer.addCookies()>) | void                                                                                                          | Adds cookies. |
-| [getCookies(url: URL                                                                                                   | null = null, httpOnly = false)](<https://github.com/capricorn86/happy-dom/wiki/CookieContainer.getCookies()>) | void          | Returns cookies. |
+| Method                                                                                                                                | Return type | Description      |
+| ------------------------------------------------------------------------------------------------------------------------------------- | ----------- | ---------------- |
+| [addCookies(cookies: IOptionalCookie[])](<https://github.com/capricorn86/happy-dom/wiki/CookieContainer.addCookies()>)                | void        | Adds cookies.    |
+| [getCookies(url: URL \| null = null, httpOnly = false)](<https://github.com/capricorn86/happy-dom/wiki/CookieContainer.getCookies()>) | void        | Returns cookies. |
 
 ### Example
 
@@ -39,6 +39,24 @@ browser.defaultContext.cookieContainer.addCookies([
 	},
 ]);
 
-// Outputs: [ { key: "key2", originURL: "https://example.com/path/to/page/", value: "value2", domain: "example.com", path: "/path/to/page/", expires, httpOnly: true, secure: true, sameSite: "Strict", } ]
-console.log(browser.defaultContext.cookieContainer.getCookies("https://example.com", true));
+// Outputs:
+// [
+// 	{
+// 		key: "key2",
+// 		originURL: "https://example.com/path/to/page/",
+// 		value: "value2",
+// 		domain: "example.com",
+// 		path: "/path/to/page/",
+// 		expires,
+// 		httpOnly: true,
+// 		secure: true,
+// 		sameSite: "Strict",
+// 	},
+// ];
+console.log(
+	browser.defaultContext.cookieContainer.getCookies(
+		"https://example.com",
+		true
+	)
+);
 ```
