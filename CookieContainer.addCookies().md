@@ -8,7 +8,7 @@ addCookies(cookies: IOptionalCookie[])
 ### Parameters
 | Parameter | Type | Description |
 | ---- | ---- | ----------- |
-| cookies | [ICookie](https://github.com/capricorn86/happy-dom/wiki/IOptionalCookie/)[] | URL |
+| cookies | [IOptionalCookie](https://github.com/capricorn86/happy-dom/wiki/IOptionalCookie/)[] | URL |
 
 ### Returns
 
