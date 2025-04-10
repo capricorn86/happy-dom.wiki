@@ -18,4 +18,4 @@ interface ICookie
 | expires   | Date \| null       |         | Expires.    |
 | httpOnly  | boolean            |         | HTTP only.  |
 | secure    | boolean            |         | Secure.     |
-| sameSite  | CookieSameSiteEnum |         | Same site.  |
+| sameSite  | [CookieSameSiteEnum](https://github.com/capricorn86/happy-dom/wiki/CookieSameSiteEnum/) |         | Same site.  |
