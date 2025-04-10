@@ -42,7 +42,7 @@ browser.defaultContext.cookieContainer.addCookies([
 // [
 // 	{
 // 		key: "key2",
-// 		originURL: "https://example.com/path/to/page/",
+// 		originURL: "https://example.com",
 // 		value: "value2",
 // 		domain: "example.com",
 // 		path: "/path/to/page/",
