@@ -16,7 +16,7 @@ class CookieContainer implements ICookieContainer
 ### Example
 
 ```typescript
-import { Browser, ICookie } from "happy-dom";
+import { Browser, ICookie, CookieSameSiteEnum } from "happy-dom";
 
 const browser = new Browser();
 
