@@ -1,4 +1,4 @@
-IOptionalCookie represents a cookie.
+IOptionalCookie represents a cookie with optional properties sent in as a parameter to [CookieContainer.addCookies()](https://github.com/capricorn86/happy-dom/wiki/CookieContainer.addCookies()).
 
 ### Signature
 
