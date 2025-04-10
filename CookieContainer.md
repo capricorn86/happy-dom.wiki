@@ -21,36 +21,36 @@ import { Browser, ICookie, CookieSameSiteEnum } from "happy-dom";
 const browser = new Browser();
 
 browser.defaultContext.cookieContainer.addCookies([
-	<ICookie>{
-		key: "key1",
-		originURL: "https://example.com",
-	},
-	<ICookie>{
-		key: "key2",
-		originURL: "https://example.com",
-		value: "value2",
-		domain: "example.com",
-		path: "/path/to/page/",
-		expires,
-		httpOnly: true,
-		secure: true,
-		sameSite: CookieSameSiteEnum.strict,
-	},
+  <ICookie>{
+    key: "key1",
+    originURL: "https://example.com",
+  },
+  <ICookie>{
+    key: "key2",
+    originURL: "https://example.com",
+    value: "value2",
+    domain: "example.com",
+    path: "/path/to/page/",
+    expires,
+    httpOnly: true,
+    secure: true,
+    sameSite: CookieSameSiteEnum.strict,
+  }
 ]);
 
 // Outputs:
 // [
-// 	{
-// 		key: "key2",
-// 		originURL: "https://example.com",
-// 		value: "value2",
-// 		domain: "example.com",
-// 		path: "/path/to/page/",
-// 		expires,
-// 		httpOnly: true,
-// 		secure: true,
-// 		sameSite: "Strict",
-// 	},
+//   {
+//     key: "key2",
+//     originURL: "https://example.com",
+//     value: "value2",
+//     domain: "example.com",
+//     path: "/path/to/page/",
+//     expires,
+//     httpOnly: true,
+//     secure: true,
+//     sameSite: "Strict"
+//   }
 // ];
 console.log(
 	browser.defaultContext.cookieContainer.getCookies(
