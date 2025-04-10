@@ -2,7 +2,7 @@ Adds cookies.
 
 ### Signature
 ```typescript
-addCookies(cookies: IOptionalCookie[])
+addCookies(cookies: IOptionalCookie[]): void
 ```
 
 ### Parameters
