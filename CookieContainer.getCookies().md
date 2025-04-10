@@ -7,4 +7,4 @@ getCookies(url: URL \| null = null, httpOnly = false)
 
 ### Returns
 
-ICookie[]
+[ICookie]()[https://github.com/capricorn86/happy-dom/wiki/ICookie/]
