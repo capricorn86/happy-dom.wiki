@@ -27,7 +27,7 @@ Read more about this under [IOptionalBrowserSettings](https://github.com/caprico
 ### Example
 
 ```javascript
-import { Browser, BrowserErrorCaptureEnum } from 'happy-dom';
+import { Browser } from 'happy-dom';
 
 const browser = new Browser({
   settings: {
