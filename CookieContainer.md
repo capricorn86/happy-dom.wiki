@@ -1,4 +1,4 @@
-CookieContainer represents a container for cookies stored in memory in [BrowserContext](https://github.com/capricorn86/happy-dom/wiki/BrowserContext).
+CookieContainer represents a container for cookies stored in memory in the [BrowserContext](https://github.com/capricorn86/happy-dom/wiki/BrowserContext).
 
 ### Signature
 
@@ -19,7 +19,6 @@ class CookieContainer implements ICookieContainer
 import { Browser, ICookie } from "happy-dom";
 
 const browser = new Browser();
-const context = browser.defaultContext;
 
 browser.defaultContext.cookieContainer.addCookies([
 	<ICookie>{
