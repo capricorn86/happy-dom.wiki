@@ -10,8 +10,8 @@ class CookieContainer implements ICookieContainer
 
 | Method                                                                                                                                | Return type | Description      |
 | ------------------------------------------------------------------------------------------------------------------------------------- | ----------- | ---------------- |
-| [addCookies(cookies: IOptionalCookie[])](<https://github.com/capricorn86/happy-dom/wiki/CookieContainer.addCookies()>)                | void        | Adds cookies.    |
-| [getCookies(url: URL \| null = null, httpOnly = false)](<https://github.com/capricorn86/happy-dom/wiki/CookieContainer.getCookies()>) | void        | Returns cookies. |
+| [addCookies()](<https://github.com/capricorn86/happy-dom/wiki/CookieContainer.addCookies()>)                | void        | Adds cookies.    |
+| [getCookies()](<https://github.com/capricorn86/happy-dom/wiki/CookieContainer.getCookies()>) | void        | Returns cookies. |
 
 ### Example
 
