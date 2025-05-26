@@ -48,7 +48,7 @@ const window = new Window({
                   return new window.Response("Hello World");
                }
             },
-            afterSyncResponse: async ({ request, response, window }) => {
+            afterSyncResponse: ({ request, response, window }) => {
                if (request.url === "https://example.com") {
                   return <ISyncResponse>{
                      status: 200,
