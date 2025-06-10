@@ -10,22 +10,29 @@ VirtualConsolePrinter can be used to read the log messages from [VirtualConsole]
 class VirtualConsolePrinter
 ```
 
+### Properties
+
+| Property | Modifiers | Type    | Description               |
+| -------- | --------- | ------- | ------------------------- |
+| closed   | readonly  | boolean | Returns true when closed. |
+
 ### Methods
 
-| Method                                                                                                 | Return type                  | Description                                                                                                                                                                                |
-| ------------------------------------------------------------------------------------------------------ | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [print()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.print()>)                         | void              |  Writes a log entry to the stream.                                                                                                                                                                     |
-| [clear()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.clear()>) | void              | Clears the stream.                                                                    |
-| [addEventListener()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.addEventListener()>) | void              | Adds an event listener. |
-| [removeEventListener()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.removeEventListener()>)                         | void              | Removes an event listener.                                                                                                                                                             |
-| [dispatchEvent()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.dispatchEvent()>)                   | void                          | Dispatches an event.                                                                                                                                      |
-| [read()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.read()>)             | [IVirtualConsoleLogEntry](https://github.com/capricorn86/happy-dom/wiki/IVirtualConsoleLogEntry/)[]                         | Reads log entries from stream. This will clear the stream.                                                                                                                                                                         |
-| [readAsString()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.readAsString()>)                           | string | Reads the stream, where each log entry is stringified. This will clear the stream.                                                                              |                             |
-
+| Method                                                                                                               | Return type                                                                                         | Description                                                                                     |
+| -------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- | --- |
+| [print()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.print()>)                             | void                                                                                                | Writes a log entry to the stream.                                                               |
+| [clear()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.clear()>)                             | void                                                                                                | Clears the stream.                                                                              |
+| [addEventListener()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.addEventListener()>)       | void                                                                                                | Adds an event listener.                                                                         |
+| [removeEventListener()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.removeEventListener()>) | void                                                                                                | Removes an event listener.                                                                      |
+| [dispatchEvent()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.dispatchEvent()>)             | void                                                                                                | Dispatches an event.                                                                            |
+| [read()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.read()>)                               | [IVirtualConsoleLogEntry](https://github.com/capricorn86/happy-dom/wiki/IVirtualConsoleLogEntry/)[] | Reads log entries from stream. This will clear the stream.                                      |
+| [readAsString()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.readAsString()>)               | string                                                                                              | Reads the stream, where each log entry is stringified. This will clear the stream.              |     |
+| [close()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.readAsString()>)                      | string                                                                                              | Closes the printer. This will clear the log entries and block any new entries from being added. |     |
 
 ### Examples
 
 #### Example 1
+
 ```typescript
 import { Window } from "happy-dom";
 
@@ -40,6 +47,7 @@ global.console.log(log);
 ```
 
 #### Example 2
+
 ```typescript
 import { Browser } from "happy-dom";
 
@@ -54,38 +62,38 @@ const log = page.virtualConsolePrinter.readAsString();
 global.console.log(log);
 ```
 
-
 #### Example 3
+
 ```typescript
 import { Browser, VirtualConsoleLogLevelEnum } from "happy-dom";
 
 const browser = new Browser();
 const page = browser.newPage();
-const error = new Error('Test error');
+const error = new Error("Test error");
 
-page.mainFrame.window.console.log('Test 1', { test: 'test' });
-page.mainFrame.window.console.info('Test 2', { test: 'test' });
-page.mainFrame.window.console.warn('Test 3', { test: 'test' });
-page.mainFrame.window.console.error('Test 4', { test: 'test' }, error);
-page.mainFrame.window.console.debug('Test 5', { test: 'test' });
-page.mainFrame.window.console.assert(false, 'Test 6', { test: 'test' });
-page.mainFrame.window.console.group('Test 7');
-page.mainFrame.window.console.log('Test 8', { test: 'test' });
-page.mainFrame.window.console.groupCollapsed('Test 9');
-page.mainFrame.window.console.log('Test 10', { test: 'test' });
+page.mainFrame.window.console.log("Test 1", { test: "test" });
+page.mainFrame.window.console.info("Test 2", { test: "test" });
+page.mainFrame.window.console.warn("Test 3", { test: "test" });
+page.mainFrame.window.console.error("Test 4", { test: "test" }, error);
+page.mainFrame.window.console.debug("Test 5", { test: "test" });
+page.mainFrame.window.console.assert(false, "Test 6", { test: "test" });
+page.mainFrame.window.console.group("Test 7");
+page.mainFrame.window.console.log("Test 8", { test: "test" });
+page.mainFrame.window.console.groupCollapsed("Test 9");
+page.mainFrame.window.console.log("Test 10", { test: "test" });
 page.mainFrame.window.console.groupEnd();
-page.mainFrame.window.console.group('Test 11');
-page.mainFrame.window.console.log('Test 12', { test: 'test' });
-page.mainFrame.window.console.error('Test 13', error);
+page.mainFrame.window.console.group("Test 11");
+page.mainFrame.window.console.log("Test 12", { test: "test" });
+page.mainFrame.window.console.error("Test 13", error);
 page.mainFrame.window.console.groupEnd();
-page.mainFrame.window.console.log('Test 14', { test: 'test' });
+page.mainFrame.window.console.log("Test 14", { test: "test" });
 page.mainFrame.window.console.groupEnd();
-page.mainFrame.window.console.count('Test 15');
-page.mainFrame.window.console.count('Test 15');
-page.mainFrame.window.console.countReset('Test 15');
+page.mainFrame.window.console.count("Test 15");
+page.mainFrame.window.console.count("Test 15");
+page.mainFrame.window.console.countReset("Test 15");
 
 const log = page.virtualConsolePrinter.readAsString(
-   VirtualConsoleLogLevelEnum.log
+	VirtualConsoleLogLevelEnum.log
 );
 
 /**
