@@ -12,6 +12,7 @@ class CookieContainer implements ICookieContainer
 | ------------------------------------------------------------------------------------------------------------------------------------- | ----------- | ---------------- |
 | [addCookies()](<https://github.com/capricorn86/happy-dom/wiki/CookieContainer.addCookies()>)                | void        | Adds cookies.    |
 | [getCookies()](<https://github.com/capricorn86/happy-dom/wiki/CookieContainer.getCookies()>) | [ICookie](https://github.com/capricorn86/happy-dom/wiki/ICookie/)[]        | Returns cookies. |
+| [clearCookies()](<https://github.com/capricorn86/happy-dom/wiki/CookieContainer.getCookies()>) | void        | Clears all cookies. |
 
 ### Example
 
