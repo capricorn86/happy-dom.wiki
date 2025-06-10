@@ -27,7 +27,7 @@ class VirtualConsolePrinter
 | [dispatchEvent()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.dispatchEvent()>)             | void                                                                                                | Dispatches an event.                                                                            |
 | [read()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.read()>)                               | [IVirtualConsoleLogEntry](https://github.com/capricorn86/happy-dom/wiki/IVirtualConsoleLogEntry/)[] | Reads log entries from stream. This will clear the stream.                                      |
 | [readAsString()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.readAsString()>)               | string                                                                                              | Reads the stream, where each log entry is stringified. This will clear the stream.              |
-| [close()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.readAsString()>)                      | string                                                                                              | Closes the printer. This will clear the log entries and block any new entries from being added. |
+| [close()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.close()>)                      | string                                                                                              | Closes the printer. This will clear the log entries and block any new entries from being added. |
 
 ### Examples
 
