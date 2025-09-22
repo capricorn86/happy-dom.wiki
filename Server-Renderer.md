@@ -216,7 +216,7 @@ document.head.appendChild(meta);
 <details>
   <summary><b>Performance Tips</b></summary>
 
-Server-side rendering can improve the perceived performance of your web application by reducing the time to first meaningful paint, but will by default increase the overall load for the client. Here are some tips to improve the performance of your server-side rendering:
+Server-side rendering can reduce the time to first meaningful paint, but will by default increase the overall load for the client. Here are some tips to improve the performance of your server-side rendering:
 
 -   **Use CSS files**: Using CSS files instead of inline styles will reduce the size of the HTML document, however, it may cause layout shifts if the CSS file is large and takes time to load. You can mitigate this by inlining critical CSS and loading the rest of the CSS asynchronously.
 -   **Only render what is needed**: Avoid rendering parts of the page that are not needed. You can detect if it is a server environment by checking `navigator.userAgent` and conditionally render parts of the page.
