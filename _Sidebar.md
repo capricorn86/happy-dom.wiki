@@ -12,10 +12,10 @@
       <summary><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserContext"><b>Server-Rendering</b></a></summary>
         <ul>
             <details>
-                <summary><b>Command Line Documentation (CLI)</b></summary>
+                <summary><b>Command Line Documentation</b></summary>
                 <ul>
-                    <li><a href="https://github.com/capricorn86/happy-dom/wiki/Server-Rendering-CLI-Arguments"><b>CLI Arguments</b></a></li>
-                    <li><a href="https://github.com/capricorn86/happy-dom/wiki/Server-Rendering-Config-File"><b>Config File</b></a></li>
+                    <li><a href="https://github.com/capricorn86/happy-dom/wiki/Server-Rendering-CLI-Arguments"><b>Arguments</b></a></li>
+                    <li><a href="https://github.com/capricorn86/happy-dom/wiki/Server-Rendering-CLI-Config-File"><b>Config File</b></a></li>
                 </ul>
             </details>
             <details>
