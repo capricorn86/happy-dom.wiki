@@ -39,7 +39,7 @@ happy-dom-sr --config=<path-to-config-file> "https://example.com/gb/en/"
 
 #### Virtual Server
 
-This will setup a virtual server that serves the content from the directory "./build" for requests towards "https://example.com/{cc}/{lc}/".
+This will setup a virtual server that serves the content from the directory "./build" for requests towards https://example.com/{cc}/{lc}/.
 
 The result will be saved to the file "./happy-dom/render/gb/en/index.html".
 
@@ -49,7 +49,7 @@ happy-dom-sr --browser.fetch.virtualServer="https:\/\/example\.com\/[a-z]{2}\/[a
 
 #### Proxy Server
 
-This will start a proxy server that proxies requests from "http://localhost:3000" to "https://example.com".
+This will start a proxy server that proxies requests from http://localhost:3000 to https://example.com.
 
 ```bash
 happy-dom-sr --server --server.targetOrigin="https://example.com"
@@ -188,7 +188,8 @@ await server.start();
 
 ## Advanced
 
-### Detecting Server Environment
+<details>
+  <summary><b>Detecting Server Environment</b></summary>
 
 You may want to detect if the code is running in a server environment or in a browser. You can do this by checking `navigator.userAgent`.
 
@@ -197,8 +198,10 @@ function isServerRendering() {
 	return navigator.userAgent.includes("HappyDOM");
 }
 ```
+</details>
 
-### Add meta tags for SEO
+<details>
+  <summary><b>Add meta tags for SEO</b></summary>
 
 When using server-side rendering, you may want to add meta tags for SEO purposes. You can do this by adding the meta tags to the head of your HTML document.
 
@@ -208,11 +211,15 @@ meta.name = "description";
 meta.content = "Your description here";
 document.head.appendChild(meta);
 ```
+</details>
 
-### Performance Tips
+<details>
+  <summary><b>Performance Tips</b></summary>
 
 Server-side rendering can improve the perceived performance of your web application by reducing the time to first meaningful paint, but will by default increase the overall load for the client. Here are some tips to improve the performance of your server-side rendering:
 
 -   **Use CSS files**: Using CSS files instead of inline styles will reduce the size of the HTML document, however, it may cause layout shifts if the CSS file is large and takes time to load. You can mitigate this by inlining critical CSS and loading the rest of the CSS asynchronously.
 -   **Only render what is needed**: Avoid rendering parts of the page that are not needed. You can detect if it is a server environment by checking `navigator.userAgent` and conditionally render parts of the page.
 -   **Minimize JavaScript**: Minimize the amount of JavaScript that is executed on the client. This will reduce the time to interactive and improve the overall performance of the page.
+
+</details>
