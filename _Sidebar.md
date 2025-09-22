@@ -9,13 +9,13 @@
     <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Global-Registrator"><b>Global Registrator</b></a></p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Jest-Environment"><b>Jest Environment</b></a></p>
     <details>
-      <summary><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserContext"><b>Server-Rendering</b></a></summary>
+      <summary><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserContext"><b>Server-Renderer</b></a></summary>
         <ul>
             <details>
                 <summary><b>Command Line Documentation</b></summary>
                 <ul>
-                    <li><a href="https://github.com/capricorn86/happy-dom/wiki/Server-Rendering-CLI-Arguments"><b>Arguments</b></a></li>
-                    <li><a href="https://github.com/capricorn86/happy-dom/wiki/Server-Rendering-CLI-Config-File"><b>Config File</b></a></li>
+                    <li><a href="https://github.com/capricorn86/happy-dom/wiki/Server-Renderer-CLI-Arguments"><b>Arguments</b></a></li>
+                    <li><a href="https://github.com/capricorn86/happy-dom/wiki/Server-Renderer-CLI-Config-File"><b>Config File</b></a></li>
                 </ul>
             </details>
             <details>
