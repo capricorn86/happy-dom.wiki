@@ -18,8 +18,6 @@ npm install @happy-dom/server-renderer --save-dev
 
 See all available command line arguments in the [Command Line Documentation](https://github.com/capricorn86/happy-dom/wiki/Server-Renderer-CLI-Arguments).
 
-#### Example
-
 This will output the result to the file `./happy-dom/render/gb/en/index.html`.
 
 ```bash
@@ -75,8 +73,6 @@ happy-dom-sr --debug --logLevel=4 "https://example.com/gb/en/"
 
 See all available configuration options in the [API Documentation](https://github.com/capricorn86/happy-dom/wiki/ServerRenderer).
 
-#### Example
-
 ```javascript
 import { ServerRenderer } from "@happy-dom/server-renderer";
 
@@ -84,15 +80,15 @@ const renderer = new ServerRenderer({
 	// Your configuration options
 });
 
-const result = await renderer.render(["https://example.com/gb/en/"]);
+const results = await renderer.render(["https://example.com/gb/en/"]);
 
 // The rendered HTML
-console.log(result[0].url);
-console.log(result[0].content);
+console.log(results[0].url);
+console.log(results[0].content);
 ```
 
 <details>
-  <summary>Show Javascript examples</summary>
+  <summary>Show more Javascript examples</summary>
 
 #### Virtual Server
 
@@ -124,6 +120,31 @@ await renderer.render([
 	},
 	{ url: "https://example.com/us/en/", outputFile: "./index_us.html" },
 ]);
+```
+
+#### Debugging
+
+Some pages may have never ending timer loops causing the rendering to never complete or there may be other issues preventing the page from rendering correctly. You can enable debugging by setting the configuration `debug` to "true".
+
+Setting the log level to 4 (debug) will provide with even more information (default is 3).
+
+Note that debug information is collected after the page rendering has timed out. The default rendering timeout is 30 seconds and can be changed using the flag "--render.timeout".
+
+```javascript
+import {
+	ServerRenderer,
+	ServerRendererLogLevelEnum,
+} from "@happy-dom/server-renderer";
+
+const renderer = new ServerRenderer({
+	debug: true,
+	logLevel: ServerRendererLogLevelEnum.debug,
+	render: {
+		timeout: 10000, // 10 seconds
+	},
+});
+
+const results = await renderer.render([["https://example.com/gb/en/"]]);
 ```
 
 #### Keeping the Workers Alive
@@ -164,3 +185,34 @@ await server.start();
 ```
 
 </details>
+
+## Advanced
+
+### Detecting Server Environment
+
+You may want to detect if the code is running in a server environment or in a browser. You can do this by checking `navigator.userAgent`.
+
+```javascript
+function isServerRendering() {
+	return navigator.userAgent.includes("HappyDOM");
+}
+```
+
+### Add meta tags for SEO
+
+When using server-side rendering, you may want to add meta tags for SEO purposes. You can do this by adding the meta tags to the head of your HTML document.
+
+```javascript
+const meta = document.createElement("meta");
+meta.name = "description";
+meta.content = "Your description here";
+document.head.appendChild(meta);
+```
+
+### Performance Tips
+
+Server-side rendering can improve the perceived performance of your web application by reducing the time to first meaningful paint, but will by default increase the overall load for the client. Here are some tips to improve the performance of your server-side rendering:
+
+-   **Use CSS files**: Using CSS files instead of inline styles will reduce the size of the HTML document, however, it may cause layout shifts if the CSS file is large and takes time to load. You can mitigate this by inlining critical CSS and loading the rest of the CSS asynchronously.
+-   **Only render what is needed**: Avoid rendering parts of the page that are not needed. You can detect if it is a server environment by checking `navigator.userAgent` and conditionally render parts of the page.
+-   **Minimize JavaScript**: Minimize the amount of JavaScript that is executed on the client. This will reduce the time to interactive and improve the overall performance of the page.
