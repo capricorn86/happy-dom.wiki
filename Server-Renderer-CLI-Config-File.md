@@ -2,7 +2,7 @@
 
 The Server Renderer CLI can be configured using a JSON or JavaScript config file. This allows you to set default options and avoid passing them via command line arguments every time you run the CLI.
 
-All available configurations options can be found in the [API Documentation for IOptionalServerRendererConfiguration](https://github.com/capricorn86/happy-dom/wiki/IOptionalServerRendererConfiguration).
+All available configurations options can be found in the API Documentation for [IOptionalServerRendererConfiguration](https://github.com/capricorn86/happy-dom/wiki/IOptionalServerRendererConfiguration).
 
 ## Creating a Config File
 
