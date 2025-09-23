@@ -14,6 +14,16 @@ import type { IOptionalServerRendererConfiguration } from "@happy-dom/server-ren
 
 const renderer = new ServerRenderer(<IOptionalServerRendererConfiguration>{
 	outputDirectory: "./output",
+    urls: [
+		{
+			url: "https://example.com/gb/en/",
+			headers: { "X-Test": "true" },
+		},
+		{
+            url: "https://example.com/se/sv/", 
+            outputFile: "sv-SE.html"
+        }
+	],
 });
 
 const results = await renderer.render(["https://example.com/gb/en/"]);
