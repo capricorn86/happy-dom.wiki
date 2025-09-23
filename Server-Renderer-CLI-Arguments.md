@@ -1,5 +1,3 @@
-# Server Renderer CLI Arguments
-
 ## Arguments
 
 | Argument        | Aliases    |  Type    |  Description     | Default |
