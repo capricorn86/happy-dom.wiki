@@ -1,5 +1,3 @@
-## Arguments
-
 | Argument        | Aliases    |  Type    |  Description     | Default |
 |-----------------|------------|----------|------------------|---------|
 | `"<url>"`          |            | `string` | One or more URLs to render. |     |
