@@ -1,4 +1,4 @@
-ServerRendererServer represents an instance of an Happy DOM server renderer proxy server.
+ServerRendererServer represents an instance of a server renderer proxy server.
 
 ### Signature
 
