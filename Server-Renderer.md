@@ -1,6 +1,4 @@
-# Server Renderer
-
-[@happy-dom/server-renderer](https://github.com/capricorn86/happy-dom/tree/master/packages/@happy-dom/server-renderer) is a tool for using [Happy DOM](https://github.com/capricorn86/happy-dom) for server-side rendering (SSR) or as a static site generation (SSG).
+[@happy-dom/server-renderer](https://github.com/capricorn86/happy-dom/tree/master/packages/@happy-dom/server-renderer) is a tool for using [Happy DOM](https://github.com/capricorn86/happy-dom) for server-side rendering (SSR) or static site generation (SSG).
 
 The benefit of using this tool compared to other SSR and SSG solutions, is that it is not tied to a specific framework. For example, you can use React, Vue, Angular and Lit on the same page. The page is rendered as a whole and outputted as HTML.
 
