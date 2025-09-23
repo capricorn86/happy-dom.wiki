@@ -14,9 +14,9 @@ npm install @happy-dom/server-renderer --save-dev
 
 ## Usage
 
-### Command Line
+### Command Line (CLI)
 
-See all available command line arguments in the [Command Line Documentation](https://github.com/capricorn86/happy-dom/wiki/Server-Renderer-CLI-Arguments).
+See all available command line arguments in the [CLI Documentation](https://github.com/capricorn86/happy-dom/wiki/Server-Renderer-CLI-Arguments).
 
 This will output the result to the file `./happy-dom/render/gb/en/index.html`.
 
@@ -31,7 +31,7 @@ happy-dom-sr "https://example.com/gb/en/"
 
 This will output the result to the file `./happy-dom/render/gb/en/index.html`.
 
-Read more about the configuration file in the [Command Line Documentation](https://github.com/capricorn86/happy-dom/wiki/Server-Renderer-CLI-Config-File).
+Read more about the configuration file in the [CLI Documentation](https://github.com/capricorn86/happy-dom/wiki/Server-Renderer-CLI-Config-File).
 
 ```bash
 happy-dom-sr --config=<path-to-config-file> "https://example.com/gb/en/"
