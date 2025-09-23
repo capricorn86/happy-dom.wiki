@@ -12,7 +12,7 @@ export default <IOptionalServerRendererConfiguration>{
 	outputDirectory: "./rendered-pages",
 	render: {
 		timeout: 10000,
-	},
+	}
 };
 ```
 
