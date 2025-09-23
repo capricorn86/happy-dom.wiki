@@ -49,7 +49,7 @@ happy-dom-sr --browser.fetch.virtualServer="https:\/\/example\.com\/[a-z]{2}\/[a
 
 #### Proxy Server
 
-This will start a proxy server that proxies requests from http://localhost:3000 to https://example.com.
+This will start a proxy server that proxies requests from https://localhost:3000 to https://example.com.
 
 ```bash
 happy-dom-sr --server --server.targetOrigin="https://example.com"
@@ -170,14 +170,14 @@ await renderer.close();
 
 #### Proxy Server
 
-Start a proxy server that proxies requests from http://localhost:3000 to https://example.com.
+Start a proxy server that proxies requests from https://localhost:3000 to https://example.com.
 
 ```javascript
 import { ServerRendererServer } from "@happy-dom/server-renderer";
 
 const server = new ServerRendererServer({
 	server: {
-		serverURL: "http://localhost:3000/gb/en/",
+		serverURL: "https://localhost:3000/gb/en/",
 		targetOrigin: "https://example.com",
 	},
 });
@@ -198,6 +198,7 @@ function isServerRendering() {
 	return navigator.userAgent.includes("HappyDOM");
 }
 ```
+
 </details>
 
 <details>
@@ -211,6 +212,7 @@ meta.name = "description";
 meta.content = "Your description here";
 document.head.appendChild(meta);
 ```
+
 </details>
 
 <details>
