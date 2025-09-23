@@ -14,6 +14,7 @@
         <ul>
             <details>
                 <summary><b>Command Line Documentation</b></summary>
+                <br>
                 <ul>
                     <li><a href="https://github.com/capricorn86/happy-dom/wiki/Server-Renderer-CLI-Arguments"><b>Arguments</b></a></li>
                     <li><a href="https://github.com/capricorn86/happy-dom/wiki/Server-Renderer-CLI-Config-File"><b>Config File</b></a></li>
@@ -21,6 +22,7 @@
             </details>
             <details>
                 <summary><b>Javascript API Documentation</b></summary>
+                <br>
                 <ul>
                     <li><a href="https://github.com/capricorn86/happy-dom/wiki/IOptionalServerRendererConfiguration"><b>IOptionalServerRendererConfiguration</b></a></li>
                     <li><a href="https://github.com/capricorn86/happy-dom/wiki/IServerRendererConfiguration"><b>IServerRendererConfiguration</b></a></li>
