@@ -13,7 +13,7 @@
       <br>
         <ul>
             <details>
-                <summary><b>Command Line Documentation</b></summary>
+                <summary><b>CLI Documentation</b></summary>
                 <ul>
                     <li><a href="https://github.com/capricorn86/happy-dom/wiki/Server-Renderer-CLI-Arguments"><b>Arguments</b></a></li>
                     <li><a href="https://github.com/capricorn86/happy-dom/wiki/Server-Renderer-CLI-Config-File"><b>Config File</b></a></li>
