@@ -1,0 +1,27 @@
+# Server Renderer CLI Config File
+
+The Server Renderer CLI can be configured using a JSON or JavaScript config file. This allows you to set default options and avoid passing them via command line arguments every time you run the CLI.
+
+## Creating a Config File
+
+1. Create a `.ts`, `.js`, `.cjs`, or `.json` file in your project directory, e.g., `server-renderer.config.ts`.
+2. Add your configuration options to the file. For example, in a Typescript config file:
+
+```typescript
+import type { IOptionalServerRendererConfiguration } from "@happy-dom/server-renderer";
+
+export default <IOptionalServerRendererConfiguration>{
+	outputDirectory: "./rendered-pages",
+	render: {
+		timeout: 10000,
+	},
+};
+```
+
+## Using the Config File
+
+You need to pass the path to the config file using the `--config` or `-c` CLI argument when running the Server Renderer CLI:
+
+```bash
+npx @happy-dom/server-renderer --config=./server-renderer.config.ts "https://example.com"
+```
