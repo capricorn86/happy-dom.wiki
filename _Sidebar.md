@@ -26,7 +26,7 @@
                     <li><a href="https://github.com/capricorn86/happy-dom/wiki/IServerRendererItem"><b>IServerRendererItem</b></a></li>
                     <li><a href="https://github.com/capricorn86/happy-dom/wiki/IServerRendererResult"><b>IServerRendererResult</b></a></li>
                     <li><a href="https://github.com/capricorn86/happy-dom/wiki/ServerRenderer"><b>ServerRenderer</b></a></li>
-                    <li><a href="https://github.com/capricorn86/happy-dom/wiki/ServerRenderer"><b>ServerRendererServer</b></a></li>
+                    <li><a href="https://github.com/capricorn86/happy-dom/wiki/ServerRendererServer"><b>ServerRendererServer</b></a></li>
                 </ul>
             </details>
         </ul>
