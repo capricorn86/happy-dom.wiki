@@ -1,6 +1,6 @@
 # Server Renderer CLI Config File
 
-The Server Renderer CLI can be configured using a JSON or JavaScript config file. This allows you to set default options and avoid passing them via command line arguments every time you run the CLI.
+The Server Renderer CLI can be configured using a JSON, TypeScript or JavaScript config file. This allows you to set default options and avoid passing them via command line arguments every time you run the CLI.
 
 All available configurations options can be found in the API Documentation for [IOptionalServerRendererConfiguration](https://github.com/capricorn86/happy-dom/wiki/IOptionalServerRendererConfiguration).
 
@@ -14,9 +14,14 @@ import type { IOptionalServerRendererConfiguration } from "@happy-dom/server-ren
 
 export default <IOptionalServerRendererConfiguration>{
 	outputDirectory: "./rendered-pages",
-	render: {
-		timeout: 10000,
-	},
+	urls: [
+		{
+			url: "https://example.com/gb/en/",
+			outputFile: "en-GB.html",
+			headers: { "X-Test": "true" },
+		},
+		{ url: "https://example.com/se/sv/", outputFile: "sv-SE.html" },
+	],
 };
 ```
 
@@ -25,5 +30,5 @@ export default <IOptionalServerRendererConfiguration>{
 You need to pass the path to the config file using the `--config` or `-c` CLI argument when running the Server Renderer CLI:
 
 ```bash
-npx @happy-dom/server-renderer --config=./server-renderer.config.ts "https://example.com"
+npx @happy-dom/server-renderer --config=./server-renderer.config.ts
 ```
