@@ -1,9 +1,13 @@
-The Server Renderer CLI can be configured using a JSON, TypeScript or JavaScript config file. This allows you to set default options and avoid passing them via command line arguments every time you run the CLI.
+# Server Renderer CLI Config File
+
+The Server Renderer CLI can be configured using a JSON or JavaScript config file. This allows you to set default options and avoid passing them via command line arguments every time you run the CLI.
+
+All available configurations options can be found in the [API Documentation for IOptionalServerRendererConfiguration](https://github.com/capricorn86/happy-dom/wiki/IOptionalServerRendererConfiguration).
 
 ## Creating a Config File
 
 1. Create a `.ts`, `.js`, `.cjs`, or `.json` file in your project directory, e.g., `server-renderer.config.ts`.
-2. Add your configuration options to the file. For example, in a TypeScript config file:
+2. Add your configuration options to the file. For example, in a Typescript config file:
 
 ```typescript
 import type { IOptionalServerRendererConfiguration } from "@happy-dom/server-renderer";
@@ -12,7 +16,7 @@ export default <IOptionalServerRendererConfiguration>{
 	outputDirectory: "./rendered-pages",
 	render: {
 		timeout: 10000,
-	}
+	},
 };
 ```
 
