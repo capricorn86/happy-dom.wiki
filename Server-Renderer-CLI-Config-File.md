@@ -1,9 +1,9 @@
-The Server Renderer CLI can be configured using a JSON or JavaScript config file. This allows you to set default options and avoid passing them via command line arguments every time you run the CLI.
+The Server Renderer CLI can be configured using a JSON, TypeScript or JavaScript config file. This allows you to set default options and avoid passing them via command line arguments every time you run the CLI.
 
 ## Creating a Config File
 
 1. Create a `.ts`, `.js`, `.cjs`, or `.json` file in your project directory, e.g., `server-renderer.config.ts`.
-2. Add your configuration options to the file. For example, in a Typescript config file:
+2. Add your configuration options to the file. For example, in a TypeScript config file:
 
 ```typescript
 import type { IOptionalServerRendererConfiguration } from "@happy-dom/server-renderer";
