@@ -10,6 +10,7 @@
     <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Jest-Environment"><b>Jest Environment</b></a></p>
     <details>
       <summary><a href="https://github.com/capricorn86/happy-dom/wiki/Server-Renderer"><b>Server Renderer</b></a></summary>
+      <br>
         <ul>
             <details>
                 <summary><b>Command Line Documentation</b></summary>
