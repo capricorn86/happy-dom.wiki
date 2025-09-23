@@ -13,17 +13,7 @@ import { ServerRenderer } from "@happy-dom/server-renderer";
 import type { IOptionalServerRendererConfiguration } from "@happy-dom/server-renderer";
 
 const renderer = new ServerRenderer(<IOptionalServerRendererConfiguration>{
-	outputDirectory: "./output",
-    urls: [
-		{
-			url: "https://example.com/gb/en/",
-			headers: { "X-Test": "true" },
-		},
-		{
-            url: "https://example.com/se/sv/", 
-            outputFile: "sv-SE.html"
-        }
-	],
+	outputDirectory: "./output"
 });
 
 const results = await renderer.render(["https://example.com/gb/en/"]);
@@ -37,7 +27,7 @@ console.log(results[0].content);
 
 | Property                        | Type                                                                                                   | Default                | Description                                                                   |
 | ------------------------------- | ------------------------------------------------------------------------------------------------------ | ---------------------- | ----------------------------------------------------------------------------- |
-| urls?                           | Array<string \| [IServerRendererItem](https://github.com/capricorn86/happy-dom/wiki/IServerRendererItem)>                                       |                        | List of URLs to render.                                                       |
+| urls?                           | Array<string \| [IServerRendererItem](https://github.com/capricorn86/happy-dom/wiki/IServerRendererItem)>                                       |                        | List of URLs to render. It is also possible to send in the URL items to the render() method.                                                       |
 | browser?                        | [IOptionalBrowserSettings](https://github.com/capricorn86/happy-dom/wiki/IOptionalBrowserSettings)     |                        | Browser settings.                                                             |
 | logLevel?                       | [ServerRendererLogLevelEnum](https://github.com/capricorn86/happy-dom/wiki/ServerRendererLogLevelEnum) | 3                      | Log level (0-4). `0: none`, `1: error`, `2: warn`, `3: info`, `4: debug`.     |
 | debug?                          | boolean                                                                                                | false                  | Enables debugging. This will override "browser.debug.traceWaitUntilComplete". |
