@@ -13,4 +13,4 @@ async render(urls?: Array<string | IServerRendererItem> | null, options?: { keep
 
 ### Returns
 
-Promise\<IServerRendererResult[]\>
+Promise\<[IServerRendererResult](https://github.com/capricorn86/happy-dom/wiki/IServerRendererResult)[]\>
