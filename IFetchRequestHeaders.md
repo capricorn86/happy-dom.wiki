@@ -27,7 +27,7 @@ const browser = new Browser({
 
 ### Properties
 
-| Property | Type                     | Default | Description                           |
-| -------- | ------------------------ | ------- | ------------------------------------- |
-| url?     | string \| RegExp \| null |         | URL to match. Matches all if not set. |
-| headers  | Record<string, string>   |         | Request headers.                      |
+| Property | Type                     | Description                           |
+| -------- | ------------------------ | ------------------------------------- |
+| url?     | string \| RegExp \| null | URL to match. Matches all if not set. |
+| headers  | Record<string, string>   | Request headers.                      |
