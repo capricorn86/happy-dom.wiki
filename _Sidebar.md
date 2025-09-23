@@ -23,7 +23,6 @@
                 <summary><b>Javascript API Documentation</b></summary>
                 <ul>
                     <li><a href="https://github.com/capricorn86/happy-dom/wiki/IOptionalServerRendererConfiguration"><b>IOptionalServerRendererConfiguration</b></a></li>
-                    <li><a href="https://github.com/capricorn86/happy-dom/wiki/IServerRendererConfiguration"><b>IServerRendererConfiguration</b></a></li>
                     <li><a href="https://github.com/capricorn86/happy-dom/wiki/IServerRendererItem"><b>IServerRendererItem</b></a></li>
                     <li><a href="https://github.com/capricorn86/happy-dom/wiki/IServerRendererResult"><b>IServerRendererResult</b></a></li>
                     <li><a href="https://github.com/capricorn86/happy-dom/wiki/ServerRenderer"><b>ServerRenderer</b></a></li>
