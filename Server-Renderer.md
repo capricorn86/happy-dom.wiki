@@ -223,5 +223,6 @@ Adding server-side rendering to your application can reduce the time to first me
 -   **Use CSS files**: Using CSS files instead of inline styles will reduce the size of the HTML document, however, it may cause layout shifts if the CSS file is large and takes time to load. You can mitigate this by inlining critical CSS and loading the rest of the CSS asynchronously.
 -   **Only render what is needed**: Avoid rendering parts of the page that are not needed. You can detect if it is a server environment by checking `navigator.userAgent` and conditionally render parts of the page.
 -   **Minimize JavaScript**: Minimize the amount of JavaScript that is executed on the client. This will reduce the time to interactive and improve the overall performance of the page.
+-   **Micro Frontends using Web Components**: One way to structure your application is to use micro frontends using Web Components. The configuration `render.serializableShadowRoots` tells the server render to serialize shadow DOMs with the [serializable option](https://developer.mozilla.org/en-US/docs/Web/API/Element/attachShadow#serializable) set to true.
 
 </details>
