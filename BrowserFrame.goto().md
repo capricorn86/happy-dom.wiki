@@ -13,7 +13,7 @@ goto(url: string, options?: IGoToOptions): void;
 
 ### Returns
 
-void
+Promise<[Response](https://github.com/capricorn86/happy-dom/wiki/Response) | null>
 
 ### Example
 ```typescript
