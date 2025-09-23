@@ -18,7 +18,13 @@ npm install @happy-dom/server-renderer --save-dev
 
 See all available command line arguments in the [CLI Documentation](https://github.com/capricorn86/happy-dom/wiki/Server-Renderer-CLI-Arguments).
 
-This will output the result to the file `./happy-dom/render/gb/en/index.html`.
+This example will output the result to the file `./happy-dom/render/gb/en/index.html`.
+
+```bash
+npx @happy-dom/server-renderer "https://example.com/gb/en/"
+```
+
+or if you have it installed
 
 ```bash
 happy-dom-sr "https://example.com/gb/en/"
