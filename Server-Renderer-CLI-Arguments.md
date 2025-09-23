@@ -23,6 +23,8 @@
 | `--render.allShadowRoots` |      | `boolean` | Render all shadow roots.  | `false` |
 | `--render.excludeShadowRootTags=<tags>` |      | `string[]` | Comma-separated list of tags to exclude shadow root rendering for.  |   |
 | `--render.disablePolyfills` |      | `boolean` | Disables polyfills.  | `false` |
+| `--worker.disable` |      | `boolean` | Disables workers.  | `false` |
+| `--worker.maxConcurrency=<number>` |      | `number`  | Maximum concurrency for the worker. 50% of CPU threads by default.  |  |
 | `--browser.viewport.width=<number>` |  `-vw`   | `number` | Sets the viewport width.  | `1024` |
 | `--browser.viewport.height=<number>` |  `-vh`   | `number` | Sets the viewport height.  | `768` |
 | `--browser.viewport.devicePixelRatio=<number>` |      | `number` | Sets the device pixel ratio.  | `1` |
