@@ -22,24 +22,26 @@
             </details>
             <details>
                 <summary><b>Javascript API Documentation</b></summary>
-                <br>
-                <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/IOptionalServerRendererConfiguration"><b>IOptionalServerRendererConfiguration</b></a></p>
-                <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/IServerRendererItem"><b>IServerRendererItem</b></a></p>
-                <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/IServerRendererResult"><b>IServerRendererResult</b></a></p>
-                <details>
-                    <summary><a href="https://github.com/capricorn86/happy-dom/wiki/ServerRenderer"><b>ServerRenderer</b></a></summary>
-                    <ul>
-                        <li><a href="https://github.com/capricorn86/happy-dom/wiki/ServerRenderer.render()"><b>render()</b></a></li>
-                        <li><a href="https://github.com/capricorn86/happy-dom/wiki/ServerRenderer.close()"><b>close()</b></a></li>
-                    </ul>
-                </details>
-                <details>
-                    <summary><a href="https://github.com/capricorn86/happy-dom/wiki/ServerRendererServer"><b>ServerRendererServer</b></a></summary>
-                    <ul>
-                        <li><a href="https://github.com/capricorn86/happy-dom/wiki/ServerRendererServer.start()"><b>start()</b></a></li>
-                        <li><a href="https://github.com/capricorn86/happy-dom/wiki/ServerRendererServer.stop()"><b>stop()</b></a></li>
-                    </ul>
-                </details>
+                <ul>
+                    <br>
+                    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/IOptionalServerRendererConfiguration"><b>IOptionalServerRendererConfiguration</b></a></p>
+                    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/IServerRendererItem"><b>IServerRendererItem</b></a></p>
+                    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/IServerRendererResult"><b>IServerRendererResult</b></a></p>
+                    <details>
+                        <summary><a href="https://github.com/capricorn86/happy-dom/wiki/ServerRenderer"><b>ServerRenderer</b></a></summary>
+                        <ul>
+                            <li><a href="https://github.com/capricorn86/happy-dom/wiki/ServerRenderer.render()"><b>render()</b></a></li>
+                            <li><a href="https://github.com/capricorn86/happy-dom/wiki/ServerRenderer.close()"><b>close()</b></a></li>
+                        </ul>
+                    </details>
+                    <details>
+                        <summary><a href="https://github.com/capricorn86/happy-dom/wiki/ServerRendererServer"><b>ServerRendererServer</b></a></summary>
+                        <ul>
+                            <li><a href="https://github.com/capricorn86/happy-dom/wiki/ServerRendererServer.start()"><b>start()</b></a></li>
+                            <li><a href="https://github.com/capricorn86/happy-dom/wiki/ServerRendererServer.stop()"><b>stop()</b></a></li>
+                        </ul>
+                    </details>
+                </ul>
             </details>
         </ul>
     </details>
