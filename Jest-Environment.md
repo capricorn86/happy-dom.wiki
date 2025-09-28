@@ -4,7 +4,7 @@
 # Installation
 
 ```bash
-npm install @jest/environment @jest/fake-timers @jest/types @jest/mock @jest/util @happy-dom/jest-environment --save-dev
+npm install --save-dev @jest/environment @jest/fake-timers @jest/types @jest/mock @jest/util @happy-dom/jest-environment
 ```
 
 # Setup
