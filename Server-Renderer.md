@@ -51,6 +51,8 @@ The result will be saved to the file "./happy-dom/render/gb/en/index.html".
 happy-dom-sr --browser.fetch.virtualServer="https:\/\/example\.com\/[a-z]{2}\/[a-z]{2}\/"|"./build" "https://example.com/gb/en/"
 ```
 
+Read more about virtual servers in the [API Documentation](https://github.com/capricorn86/happy-dom/wiki/IVirtualServer) for Happy DOM.
+
 #### Proxy Server
 
 This will start a proxy server that proxies requests from https://localhost:3000 to https://example.com.
@@ -125,6 +127,8 @@ await renderer.render([
 	{ url: "https://example.com/us/en/", outputFile: "./index_us.html" },
 ]);
 ```
+
+Read more about virtual servers in the [API Documentation](https://github.com/capricorn86/happy-dom/wiki/IVirtualServer) for Happy DOM.
 
 #### Debugging
 
