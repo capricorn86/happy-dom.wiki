@@ -1,4 +1,4 @@
-There is now a help package for doing server-side rendering (SSR) or static site generation (SSG) called `@happy-dom/server-renderer`. Read more about it in the Wiki for [Server-Renderer](https://github.com/capricorn86/happy-dom/wiki/Server-Renderer).
+There is now a help package for doing server-side rendering (SSR) or static site generation (SSG) called `@happy-dom/server-renderer`. Read more about it in the Wiki under [Server-Renderer](https://github.com/capricorn86/happy-dom/wiki/Server-Renderer).
 
 These examples show how to setup this yourself.
 
