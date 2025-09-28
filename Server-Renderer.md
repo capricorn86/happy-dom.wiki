@@ -309,6 +309,6 @@ Adding server-side rendering to your application can reduce the time to first me
 -   **Only render what is needed**: Avoid rendering parts of the page that are not needed. You can detect if it is a server environment by checking `navigator.userAgent` and conditionally render parts of the page.
 -   **Minimize JavaScript**: Minimize the amount of JavaScript that is executed on the client on first load. This will reduce the time to interactive and improve the overall performance of the page. You can use code splitting and lazy loading to achieve this.
 -   **Micro Frontends using Web Components**: One way to structure your application is to use micro frontends using Web Components. The configuration `render.serializableShadowRoots` tells the server render to serialize shadow DOMs with the [serializable option](https://developer.mozilla.org/en-US/docs/Web/API/Element/attachShadow#serializable) set to true.
--   **Cache rendered pages**: If you are rendering the same page multiple times, you can cache the rendered HTML to avoid rendering it multiple times. You can use a CDN or a caching layer to achieve this. Use cache headers like `Cache-Control` to control how long the rendered HTML should be cached.
+-   **Cache rendered pages**: You can use a CDN or a caching layer to achieve this. Use cache headers like `Cache-Control` to control how long the rendered HTML should be cached.
 
 </details>
