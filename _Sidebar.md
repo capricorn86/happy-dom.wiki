@@ -90,6 +90,9 @@
         <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserFrame.abort()"><b>abort()</b></a></li>
         <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserFrame.evaluate()"><b>evaluate()</b></a></li>
         <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserFrame.goto()"><b>goto()</b></a></li>
+        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserFrame.goBack()"><b>goBack()</b></a></li>
+        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserFrame.goForward()"><b>goForward()</b></a></li>
+        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserFrame.goSteps()"><b>goSteps()</b></a></li>
         <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserFrame.reload()"><b>reload()</b></a></li>
       </ul>
     </details>
@@ -103,6 +106,9 @@
         <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserPage.evaluate()"><b>evaluate()</b></a></li>
         <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserPage.setViewport()"><b>setViewport()</b></a></li>
         <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserPage.goto()"><b>goto()</b></a></li>
+        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserPage.goBack()"><b>goBack()</b></a></li>
+        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserPage.goForward()"><b>goForward()</b></a></li>
+        <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserPage.goSteps()"><b>goSteps()</b></a></li>
         <li><a href="https://github.com/capricorn86/happy-dom/wiki/BrowserPage.reload()"><b>reload()</b></a></li>
       </ul>
     </details>
