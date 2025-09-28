@@ -23,8 +23,8 @@ const page = browser.newPage();
 
 // Reloads the current URL.
 await page.mainFrame.reload({
-   referrer: 'https://github.com/capricorn86/happy-dom/',
-   referrerPolicy: 'origin-when-cross-origin'
+   hard: true,
+   timeout: 60000,
 });
 
 await browser.close();
