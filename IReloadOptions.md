@@ -23,8 +23,8 @@ import { Browser } from "happy-dom";
 const browser = new Browser();
 const page = browser.newPage();
 
-await page.goto("https://example.com", {
-	hard: true,
-	timeout: 60000,
+await page.reload("https://example.com", {
+   hard: true,
+   timeout: 60000,
 });
 ```
