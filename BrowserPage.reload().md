@@ -2,13 +2,13 @@ Reloads the current URL.
 
 ### Signature
 ```typescript
-reload(options?: IGoToOptions): void;
+reload(options?: IReloadOptions): void;
 ```
 
 ### Parameters
 | Parameter | Type | Description |
 | ---- | ---- | ----------- |
-| options? | [IGoToOptions](https://github.com/capricorn86/happy-dom/wiki/IGoToOptions) | Options (Optional) |
+| options? | [IReloadOptions](https://github.com/capricorn86/happy-dom/wiki/IReloadOptions) | Options |
 
 ### Returns
 
@@ -23,8 +23,8 @@ const page = browser.newPage();
 
 // Reloads the current URL.
 await page.reload({
-   referrer: 'https://github.com/capricorn86/happy-dom/',
-   referrerPolicy: 'origin-when-cross-origin'
+   hard: true,
+   timeout: 60000,
 });
 
 await browser.close();
