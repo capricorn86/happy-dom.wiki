@@ -237,9 +237,11 @@ We will build the application using the command:
 npx vite build
 ```
 
-We want to deploy the rendered files to a server where the home page is available at `https://example.com/{cc}/{lc}/` and the about page at `https://example.com/{cc}/{lc}/about/`. We want the application to be able to support translations by path, so we will add country and language code (`{cc}` and `{lc}`). The built files are outputted to the directory `./dist`.
+The build files are outputted to the directory `./dist`.
 
-Lets create a config file for the server renderer called `server-renderer.config.ts`:
+We want to deploy the rendered files to a server where the home page is available at `https://example.com/{cc}/{lc}/` and the about page at `https://example.com/{cc}/{lc}/about/`. We want the application to be able to support translations by path, so country and language code has also been added to the URL (`{cc}` and `{lc}`).
+
+Lets create a config file for the server-renderer called `server-renderer.config.ts`:
 
 ```typescript
 import type { IOptionalServerRendererConfiguration } from "@happy-dom/server-renderer";
@@ -286,6 +288,8 @@ Next and final step is to upload the rendered files from the directory `./happy-
   <summary><b>Add meta tags for SEO</b></summary>
 
 When using server-side rendering, you may want to add meta tags for SEO purposes. You can do this by adding the meta tags to the head of your HTML document.
+
+The meta tags will be available in the rendered HTML if they are applied by a script in the application being rendered.
 
 ```javascript
 const meta = document.createElement("meta");
