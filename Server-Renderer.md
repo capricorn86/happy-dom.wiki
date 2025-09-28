@@ -296,7 +296,7 @@ Next and final step is to upload the rendered files from the directory `./happy-
 <details>
   <summary><b>Add meta tags for SEO</b></summary>
 
-When using server-side rendering, you may want to add meta tags for SEO purposes. You can do this by adding the meta tags to the head of your HTML document.
+When using server rendering, you may want to add meta tags for SEO purposes. You can do this by adding the meta tags to the head of your HTML document.
 
 The meta tags will be available in the rendered HTML if they are applied by a script in the application being rendered.
 
