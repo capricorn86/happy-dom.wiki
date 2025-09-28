@@ -261,6 +261,11 @@ export default <IOptionalServerRendererConfiguration>{
 			],
 		},
 	},
+	render: {
+		// Serialize shadow DOMs with the "serializable" option set to true
+		// This is only needed if you want to render Web Components with shadow DOMs
+		serializableShadowRoots: true,
+	},
 	urls: [
 		// Home page for US and SE
 		"https://example.com/us/en/",
