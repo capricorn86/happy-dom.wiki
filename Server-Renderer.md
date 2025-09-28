@@ -206,6 +206,83 @@ function isServerRendering() {
 </details>
 
 <details>
+  <summary><b>Static Site Generation (SSG) with Vite or Webpack</b></summary>
+
+This example shows how to statically render (SSG) your application after it has been built using [Vite](https://vite.dev/) or [Webpack](https://webpack.js.org/).
+
+The easiest way to simulate a server environment is to use the browser setting `fetch.virtualServers` to serve the built files using a virtual server. Read more about virtual servers in the [API Documentation](https://github.com/capricorn86/happy-dom/wiki/IVirtualServer) for Happy DOM.
+
+We will use [Vite](https://vite.dev/) in this example, but the same principles apply to Webpack.
+
+The Vite config file looks like this:
+
+```typescript
+import { defineConfig } from "vite";
+
+export default defineConfig({
+	build: {
+		rollupOptions: {
+			input: {
+				home: "./src/index.html",
+				about: "./src/about/index.html",
+			},
+		},
+	},
+});
+```
+
+We will build the application using the command:
+
+```bash
+npx vite build
+```
+
+We want to deploy the rendered files to a server where the home page is available at `https://example.com/{cc}/{lc}/` and the about page at `https://example.com/{cc}/{lc}/about/`. We want the application to be able to support translations by path, so we will add country and language code (`{cc}` and `{lc}`). The built files are outputted to the directory `./dist`.
+
+Lets create a config file for the server renderer called `server-renderer.config.ts`:
+
+```typescript
+import type { IOptionalServerRendererConfiguration } from "@happy-dom/server-renderer";
+
+export default <IOptionalServerRendererConfiguration>{
+	browser: {
+		fetch: {
+			virtualServers: [
+				{
+					url: /https:\/\/example\.com\/[a-z]{2}\/[a-z]{2}\//,
+					directory: "./dist",
+				},
+			],
+		},
+	},
+	urls: [
+		// Home page for US and SE
+		"https://example.com/us/en/",
+		"https://example.com/se/sv/",
+		// About page for US and SE
+		"https://example.com/us/en/about/",
+		"https://example.com/se/sv/about/",
+	],
+};
+```
+
+Now we can render the pages using the following CLI command:
+
+```bash
+npx happy-dom-sr --config=./server-renderer.config.ts
+```
+
+or if you have it installed
+
+```bash
+happy-dom-sr --config=./server-renderer.config.ts
+```
+
+Next and final step is to upload the rendered files from the directory `./happy-dom/render/` to your server, together with the static assets from the directory `./dist/static/`.
+
+</details>
+
+<details>
   <summary><b>Add meta tags for SEO</b></summary>
 
 When using server-side rendering, you may want to add meta tags for SEO purposes. You can do this by adding the meta tags to the head of your HTML document.
