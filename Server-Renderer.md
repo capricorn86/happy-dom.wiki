@@ -241,7 +241,7 @@ We will build the application using the command:
 npx vite build
 ```
 
-The build files are outputted to the directory `./dist`.
+The built files are outputted to the directory `./dist`.
 
 We want to deploy the rendered files to a server where the home page is available at `https://example.com/{cc}/{lc}/` and the about page at `https://example.com/{cc}/{lc}/about/`. We want the application to be able to support translations by path, so country and language code has also been added to the URL (`{cc}` and `{lc}`).
 
