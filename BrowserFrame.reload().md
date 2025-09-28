@@ -8,7 +8,7 @@ reload(options?: IGoToOptions): void;
 ### Parameters
 | Parameter | Type | Description |
 | ---- | ---- | ----------- |
-| options? | [IGoToOptions](https://github.com/capricorn86/happy-dom/wiki/IGoToOptions) | Options (Optional) |
+| options? | [IReloadOptions](https://github.com/capricorn86/happy-dom/wiki/IReloadOptions) | Options (Optional) |
 
 ### Returns
 
