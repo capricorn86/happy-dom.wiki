@@ -2,7 +2,7 @@ Reloads the current URL.
 
 ### Signature
 ```typescript
-reload(options?: IGoToOptions): void;
+reload(options?: IReloadOptions): void;
 ```
 
 ### Parameters
