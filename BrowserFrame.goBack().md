@@ -3,7 +3,7 @@ Navigates back in history. The promise is resolved after the content has been lo
 ### Signature
 
 ```typescript
-goBack(options?: IGoToOptions): void;
+goBack(options?: IGoToOptions): Promise<Response | null>;
 ```
 
 ### Parameters
