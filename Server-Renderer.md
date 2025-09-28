@@ -275,7 +275,7 @@ export default <IOptionalServerRendererConfiguration>{
 Now we can render the pages using the following CLI command:
 
 ```bash
-npx happy-dom-sr --config=./server-renderer.config.ts
+npx @happy-dom/server-renderer --config=./server-renderer.config.ts
 ```
 
 or if you have it installed
