@@ -13,7 +13,7 @@ interface IReloadOptions
 | hard?                  | boolean                                                                                        | false   | Bypass cache.                                                     |
 | timeout?               | number                                                                                         | 30000   | Timeout in ms.                                                    |
 | beforeContentCallback? | (window: [BrowserWindow](https://github.com/capricorn86/happy-dom/wiki/BrowserWindow)) => void |         | Hook that is triggered before content is loaded into the document |
-| headers?               | [IHeadersInit](https://github.com/capricorn86/happy-dom/wiki/IHeadersInit)                     |         | Request headers.                                                  |
+| headers?               | string[][] \| { [key: string]: string } \| [Headers](https://github.com/capricorn86/happy-dom/wiki/Headers)                     |         | Request headers.                                                  |
 
 ### Example
 
