@@ -8,7 +8,7 @@ This is currently the only known way to escape a VM Context that we know about, 
 
 # How to fix this?
 
-## Disabling Code Generation From String in Node
+## Option 1: Disabling Code Generation From String in Node
 
 You can disable code generation from strings by running Node with the "--disallow-code-generation-from-strings" flag.
 
@@ -24,13 +24,13 @@ or by setting an environment variable
 export NODE_OPTIONS="--disallow-code-generation-from-strings"
 ```
 
-## Disable JavaScript Evaluation
+## Option 2: Disable JavaScript Evaluation
 
 JavaScript evaluation is disabled by default in Happy DOM since v20.
 
 Remove or set the setting [enableJavaScriptEvaluation](https://github.com/capricorn86/happy-dom/wiki/IOptionalBrowserSettings) to "false" to disable JavaScript evaluation.
 
-## Suppress Warning
+## Option 3: Suppress Warning
 
 Only ignore this warning if you trust the code that is executed within Happy DOM. JavaScript can be loaded from external sources or a developer in your project may copy and paste code from the internet with an attack.
 
