@@ -1,4 +1,4 @@
-A VM Context is not an isolated environment, and if you run untrusted code you are at risk of RCE (Remote Code Execution) attacks. The attacker can use code generation to escape the VM and run code at process level.
+A VM Context is not an isolated environment, and if you run untrusted code you are at risk of RCE (Remote Code Execution) attacks.
 
 When code generation from strings (eval) is enabled at process level, it's possible to escape the VM Context and execute code at the process level.
 
