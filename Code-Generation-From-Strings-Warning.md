@@ -1,8 +1,8 @@
+Happy DOM will output a warning in the console if JavaScript evaluation is enabled in an environment with code generation from strings enabled at process level.
+
 A VM Context is not an isolated environment, and if you run untrusted JavaScript code you are at risk of RCE (Remote Code Execution) attacks.
 
 When code generation from strings (eval) is enabled at process level, it's possible to escape the VM Context and execute code at the process level.
-
-Happy DOM will output a warning in the console if JavaScript evaluation is enabled in an environment with code generation from strings enabled at process level.
 
 This is currently the only known way to escape a VM Context that we know about, but there's always a risk with running untrusted JavaScript code within a VM Context, as it's not completely isolated.
 
