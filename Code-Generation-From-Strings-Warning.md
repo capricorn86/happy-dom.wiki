@@ -4,7 +4,7 @@ When code generation from strings (eval) is enabled at process level, it's possi
 
 Happy DOM will output a warning in the console if JavaScript evaluation is enabled in an environment with code generation from strings enabled at process level.
 
-This currently the only known way to execute code code at the process level, but there is always a risk of running untrusted JavaScript code within a VM Context, as it's not completely isolated.
+This is currently the only known way to execute code code at the process level, but there's always a risk of running untrusted JavaScript code within a VM Context, as it's not completely isolated.
 
 # How to fix this?
 
