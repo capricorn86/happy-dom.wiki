@@ -1,5 +1,7 @@
 There is now a help package for doing server-side rendering (SSR) or static site generation (SSG) called `@happy-dom/server-renderer`. Read more about it in the Wiki under [Server-Renderer](https://github.com/capricorn86/happy-dom/wiki/Server-Renderer).
 
+This requires JavaScript evaluation to be enabled. Read more about potential risks with this [here](https://github.com/capricorn86/happy-dom/wiki/Code-Generation-From-Strings-Warning).
+
 These examples show how to setup this yourself.
 
 ## Simple Example
@@ -8,9 +10,10 @@ These examples show how to setup this yourself.
 import { Window } from "happy-dom";
 
 const window = new Window({
-	innerWidth: 1024,
-	innerHeight: 768,
-	url: "http://localhost:8080",
+   innerWidth: 1024,
+   innerHeight: 768,
+   url: "http://localhost:8080",
+   settings: { enableJavaScriptEvaluation: true }
 });
 const document = window.document;
 
@@ -45,9 +48,10 @@ Happy DOM supports rendering custom elements (web components) server-side using 
 import { Window } from "happy-dom";
 
 const window = new Window({
-	innerWidth: 1024,
-	innerHeight: 768,
-	url: "http://localhost:8080",
+   innerWidth: 1024,
+   innerHeight: 768,
+   url: "http://localhost:8080",
+   settings: { enableJavaScriptEvaluation: true }
 });
 const document = window.document;
 
