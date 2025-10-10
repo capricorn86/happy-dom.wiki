@@ -1,4 +1,4 @@
-JavaScript evaluation can be enabled in Happy DOM by setting the Browser setting [enableJavaScriptEvaluation](https://github.com/capricorn86/happy-dom/wiki/IOptionalBrowserSettings) to "true". Happy DOM will output a warning in the console if JavaScript evaluation is enabled in an environment with code generation from strings enabled at process level. 
+JavaScript evaluation can be enabled in Happy DOM by setting the Browser setting [enableJavaScriptEvaluation](https://github.com/capricorn86/happy-dom/wiki/IOptionalBrowserSettings) to "true". Happy DOM will output a warning in the console if JavaScript evaluation is enabled in an environment with code generation from strings (eval) enabled at process level. 
 
 A VM Context is not an isolated environment, and if you run untrusted JavaScript code you are at risk of RCE (Remote Code Execution) attacks. When code generation from strings (eval) is enabled at process level, it's possible to escape the VM Context and execute code at the process level.
 
