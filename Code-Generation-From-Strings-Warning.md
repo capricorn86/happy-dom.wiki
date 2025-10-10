@@ -54,7 +54,7 @@ window.document.write(`
   </script>
 `);
 ```
-#### ESM (Not possible to get hold of import or require)
+#### ESM (No known way to get hold of import or require)
 
 ```javascript
 const { Window } = require('happy-dom');
