@@ -6,13 +6,7 @@ This is currently the only known way to escape a VM Context that we know about, 
 
 # How to fix this?
 
-## Option 1: Disable JavaScript Evaluation
-
-JavaScript evaluation is disabled by default in Happy DOM since v20.
-
-Remove or set the setting [enableJavaScriptEvaluation](https://github.com/capricorn86/happy-dom/wiki/IOptionalBrowserSettings) to "false" to disable JavaScript evaluation.
-
-## Option 2: Disable Code Generation From String in Node
+## Option 1: Disable Code Generation From String in Node
 
 You can disable code generation from strings (eval) by running Node with the "--disallow-code-generation-from-strings" flag.
 
@@ -27,6 +21,12 @@ or by setting an environment variable
 ```bash
 export NODE_OPTIONS="--disallow-code-generation-from-strings"
 ```
+
+## Option 2: Keep JavaScript Evaluation Disabled
+
+JavaScript evaluation is disabled by default in Happy DOM since v20.
+
+Remove or set the setting [enableJavaScriptEvaluation](https://github.com/capricorn86/happy-dom/wiki/IOptionalBrowserSettings) to "false" to disable JavaScript evaluation.
 
 ## Option 3: Suppress Warning
 
