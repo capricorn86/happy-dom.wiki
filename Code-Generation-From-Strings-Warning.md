@@ -20,6 +20,8 @@ You can disable code generation from strings by running Node with the "--disallo
 
 `eval()` and `Function` will still work within the Happy DOM environment.
 
+JavaScript evaluation can be enabled in Happy DOM by setting the Browser setting [enableJavaScriptEvaluation](https://github.com/capricorn86/happy-dom/wiki/IOptionalBrowserSettings) to "true".
+
 #### Example:
 ```bash
 node --disallow-code-generation-from-strings ./index.js
@@ -35,6 +37,8 @@ export NODE_OPTIONS="--disallow-code-generation-from-strings"
 Only ignore this warning if you trust the code that is executed within Happy DOM. JavaScript can be loaded from external sources or a developer in your project may copy and paste code from the internet with an attack.
 
 To suppress the warning message you can set the setting [suppressCodeGenerationFromStringsWarning](https://github.com/capricorn86/happy-dom/wiki/IOptionalBrowserSettings) to "true".
+
+JavaScript evaluation can be enabled in Happy DOM by setting the Browser setting [enableJavaScriptEvaluation](https://github.com/capricorn86/happy-dom/wiki/IOptionalBrowserSettings) to "true".
 
 
 # How is the attack performed?
