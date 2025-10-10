@@ -39,7 +39,7 @@ To suppress the warning message you can set the setting [suppressCodeGenerationF
 
 All classes and functions inherit from [Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function). By walking the constructor chain it's possible to get hold of [Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function) at process level. As [Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function) can evaluate code from strings, it's possible to execute code at process level.
 
-### CommonJS (Possible to get hold of require)
+#### CommonJS (Possible to get hold of require)
 
 ```javascript
 const { Window } = require('happy-dom');
@@ -54,7 +54,7 @@ window.document.write(`
   </script>
 `);
 ```
-### ESM (Not possible to get hold of import or require)
+#### ESM (Not possible to get hold of import or require)
 
 ```javascript
 const { Window } = require('happy-dom');
