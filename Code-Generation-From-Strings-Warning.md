@@ -30,7 +30,7 @@ Remove or set the setting [enableJavaScriptEvaluation](https://github.com/capric
 
 ## Option 3: Suppress Warning
 
-Only ignore this warning if you trust the code that is executed within Happy DOM. JavaScript can be loaded from external sources or a developer in your project may copy and paste code from the internet with an attack.
+Only ignore this warning if you trust the code that is executed within Happy DOM. JavaScript can be loaded from external sources or a developer in your project may copy and paste code from the internet containing an attack.
 
 To suppress the warning message you can set the setting [suppressCodeGenerationFromStringsWarning](https://github.com/capricorn86/happy-dom/wiki/IOptionalBrowserSettings) to "true".
 
