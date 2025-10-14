@@ -1,7 +1,7 @@
 <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki"><b>Home</b></a></p>
 <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Getting-started"><b>Getting Started</b></a></p>
 <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Setup-as-Test-Environment"><b>Use as Test Environment</b></a></p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Code-Generation-From-Strings-Warning"><b>JavaScript Evaluation Warning</b></a></p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning"><b>JavaScript Evaluation Warning</b></a></p>
 <p>
 <details open>
   <summary><b>Help Packages</b></summary>
