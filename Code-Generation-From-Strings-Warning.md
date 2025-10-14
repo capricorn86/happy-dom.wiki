@@ -1,1 +1,1 @@
-This page has been moved to https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning
+This page has been moved to [JavaScript Evaluation Warning](https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning)
