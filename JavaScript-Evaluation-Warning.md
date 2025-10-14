@@ -4,7 +4,7 @@ A VM Context is not an isolated environment, and if you run untrusted JavaScript
 
 We strongly recommend to run Node.js with the flags `--disallow-code-generation-from-strings` and `--frozen-intrinsics`, which disables evaluation and freezes intrinsics at the process level. However, there are still no guarantees that an attacker will not find another way to escape the VM.
 
-Happy DOM will output a warning in the console if JavaScript evaluation is enabled in an insecure environment
+Happy DOM will output a warning in the console if JavaScript evaluation is enabled in an insecure environment.
 
 # How to fix this?
 
