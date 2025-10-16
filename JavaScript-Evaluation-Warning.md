@@ -2,7 +2,7 @@ JavaScript evaluation can be enabled in Happy DOM by setting the Browser setting
 
 A VM Context is not an isolated environment, and if you run untrusted JavaScript code you are at risk of RCE (Remote Code Execution) attacks. The attacker may escape the VM and execute code at the process level. 
 
-We strongly recommend to run Node.js with the flags `--disallow-code-generation-from-strings` and `--frozen-intrinsics` when executing potentially untrusted code within Happy DOM. This disables evaluation and freezes intrinsics at the process level. However, there are still no guarantees that an attacker will not find another way to escape the VM.
+We strongly recommend to run Node.js with the flags `--disallow-code-generation-from-strings` and `--frozen-intrinsics` when executing untrusted code within Happy DOM. This disables evaluation and freezes intrinsics at the process level, which prevents attackers from escaping the VM. However, there are still no guarantees that an attacker won't find another way to escape the VM that we don't know about yet.
 
 Happy DOM will output a warning in the console if JavaScript evaluation is enabled in an environment without these flags enabled.
 
