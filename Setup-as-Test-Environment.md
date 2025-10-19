@@ -41,7 +41,7 @@ Hopefully this can be fixed soon.
 
 ## Node.js Native Test Runner
 
-Node.js v23 adds support for a [built in test runner](https://nodejs.org/api/test.html). The package [@happy-dom/global-registrator](https://github.com/capricorn86/happy-dom/tree/master/packages/global-registrator) can be used to setup Happy DOM as an envionment for it.
+Node.js v23 adds support for a [built in test runner](https://nodejs.org/api/test.html). The package [@happy-dom/global-registrator](https://github.com/capricorn86/happy-dom/tree/master/packages/@happy-dom/global-registrator) can be used to setup Happy DOM as an envionment for it.
 
 Note that the Happy DOM environment needs to be imported before any setup scripts or tests in order for them to be executed within the Happy DOM environment.
 
@@ -72,11 +72,11 @@ Note that the Happy DOM environment needs to be imported before any setup script
 
 ## Jest
 
-Happy DOM provide with a package called [@happy-dom/jest-environment](https://github.com/capricorn86/happy-dom/tree/master/packages/jest-environment) that makes it possible to use Happy DOM with [Jest](https://jestjs.io/).
+Happy DOM provide with a package called [@happy-dom/jest-environment](https://github.com/capricorn86/happy-dom/tree/master/packages/@happy-dom/jest-environment) that makes it possible to use Happy DOM with [Jest](https://jestjs.io/).
 
 ## Global Registrator
 
-Happy DOM provide with a package called [@happy-dom/global-registrator](https://github.com/capricorn86/happy-dom/tree/master/packages/global-registrator) that can register Happy DOM globally, which makes it easy to setup your own testing environment.
+Happy DOM provide with a package called [@happy-dom/global-registrator](https://github.com/capricorn86/happy-dom/tree/master/packages/@happy-dom/global-registrator) that can register Happy DOM globally, which makes it easy to setup your own testing environment.
 
 # Browser API
 
