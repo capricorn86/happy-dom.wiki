@@ -337,7 +337,7 @@ const renderer = new ServerRenderer({
         // Enables Shadow DOM support for all Web Components.
         // It's also possible to use "serializableShadowRoots: true" to only serialize Shadow DOM's configured with "serializable: true".
         allShadowRoots: true,
-        // JavaScript evaluation is disabled by default in Happy DOM and we want to keep it disabled as running the client-side Svelte code will not work during this stage.
+        // JavaScript evaluation is disabled by default in Happy DOM and we want to keep it disabled as running the Svelte client-side code will not work during this stage.
         // We can instead use a setup script to only import the Web Components we need.
         setupScript: `
             import "@web-component/button";
@@ -347,10 +347,7 @@ const renderer = new ServerRenderer({
     }
 });
 
-export const handle = sequence((async ({
-  event,
-  resolve,
-}) => {
+const handleWebComponentSSR = async ({ event, resolve }) => {
   const response = await resolve(event, {
     // Hook into the page rendering to transform the HTML
     transformPageChunk: async ({ html }) => {
@@ -366,7 +363,9 @@ export const handle = sequence((async ({
     },
   });
   return response;
-}) satisfies Handle);
+};
+
+export const handle = sequence(handleWebComponentSSR);
 ```
 
 </details>
