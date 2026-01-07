@@ -28,7 +28,8 @@
 | `--browser.viewport.width=<number>` |  `-vw`   | `number` | Sets the viewport width.  | `1024` |
 | `--browser.viewport.height=<number>` |  `-vh`   | `number` | Sets the viewport height.  | `768` |
 | `--browser.viewport.devicePixelRatio=<number>` |      | `number` | Sets the device pixel ratio.  | `1` |
-| `--browser.disableJavascriptEvaluation` |      | `boolean` | Disables JavaScript evaluation.  | `false` |
+| `--browser.enableJavaScriptEvaluation` |   `--javascript`, `--javaScript`, `--j`   | `boolean` | Enables JavaScript evaluation. A VM Context is not an isolated environment, and if you run untrusted JavaScript code you are at risk of RCE (Remote Code Execution) attacks. [Read more about risks and recommended security precautions here](https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning). | `false` |
+| `--browser.suppressInsecureJavaScriptEnvironmentWarning` |   `--suppressJavaScriptWarning`, `--sj`   | `boolean` | Suppresses the warning that is printed when the JavaScript execution environment is insecure. | `false` |
 | `--browser.disableJavaScriptFileLoading` |      | `boolean` | Disables JavaScript file loading.  | `false` |
 | `--browser.disableCSSFileLoading` |      | `boolean` | Disables CSS file loading.  | `false` |
 | `--browser.disableComputedStyleRendering` |     | `boolean` | Disables computed style rendering.  | `false` |
@@ -40,6 +41,9 @@
 | `--browser.fetch.disableStrictSSL` |     | `boolean` | Disables strict SSL for fetch requests.  | `false` |
 | `--browser.fetch.requestHeaders=<value>` |   `--browser.fetch.requestHeader`, `-rh`  | `string` | Custom request header for fetch requests. Use an argument for each header. E.g. `-rh="Header:Value"` or `-rh="^https://example.com/[a-z]{2}/[a-z]{2}/\|Header:Value"`  |   |
 | `--browser.fetch.virtualServers=<value>` |   `--browser.fetch.virtualServer`, `-vs`  | `string` | Setup a virtual server serving content from a directory. Use an argument for each virtual server. E.g. `-vs="^https://example.com/[a-z]{2}/[a-z]{2}/\|./build"`  |   |
+| `--browser.module.resolveNodeModules.url` |     | `string` | Resolve node modules URL  |  |
+| `--browser.module.resolveNodeModules.directory` |     | `string` | Resolve node modules directory  |  |
+| `--browser.module.resolveNodeModules.mainFields` |     | `string` | Resolve node modules main fields  | "module,main" |
 | `--browser.navigation.disableMainFrameNavigation` |     | `boolean` | Disables main frame navigation.  | `false` |
 | `--browser.navigation.disableChildFrameNavigation` |     | `boolean` | Disables child frame navigation.  | `false` |
 | `--browser.navigation.disableChildPageNavigation` |     | `boolean` | Disables child page navigation.  | `false` |
