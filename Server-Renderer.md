@@ -311,7 +311,7 @@ Next and final step is to upload the rendered files from the directory `./happy-
 <details>
   <summary><b>Server-Side Rendering of Web Components in SvelteKit</b></summary>
 
-SvelteKit doesn't support server-side rendering of Web Components out of the box. However, by using `@happy-dom/server-renderer` you can add support for server-side rendering of Web Components in [SvelteKit](https://svelte.dev/docs/kit/introduction).
+[SvelteKit](https://svelte.dev/docs/kit/introduction) doesn't support server-side rendering of Web Components out of the box. However, by using `@happy-dom/server-renderer` you can add support for server-side rendering of Web Components in [SvelteKit](https://svelte.dev/docs/kit/introduction).
 
 ```typescript
 import { sequence } from "@sveltejs/kit/hooks";
