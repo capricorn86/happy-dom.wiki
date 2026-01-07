@@ -15,7 +15,7 @@ interface IResolveNodeModules
 
 | Property            | Type                                                                                              | Default | Description |
 | ------------------- | ------------------------------------------------------------------------------------------------- | ------- | ----------- | 
-| url | string  |             | URL for the virtual server. The modules will be resolved to this path internally. The name itself doesn't matter for the logic to work as long as it's unique. (e.g. "/my-unique-path-to-node-modules/")                             |
+| url | string  |             | URL for the virtual server. The modules will be resolved to this path internally. The name itself doesn't matter for the logic to work as long as it's unique. (e.g. "/my-unique-path-for-node-modules/")                             |
 | directory  | string    |             | Path to the "node_modules" directory (e.g. "./node_modules") |
 | mainFields? | string[]   |  ["module", "main"]  | Array of main fields to use in the "package.json" files (in order) |
 
@@ -30,7 +30,7 @@ const window = new Window({
    settings: {
       module: : {
          resolveNodeModules: {
-            url: '/my-unique-path-to-node-modules/',
+            url: '/my-unique-path-for-node-modules/',
             directory: './node_modules'
          }
       }
