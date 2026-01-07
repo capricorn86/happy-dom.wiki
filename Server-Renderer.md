@@ -315,54 +315,51 @@ SvelteKit doesn't support server-side rendering of Web Components out of the box
 
 ```typescript
 import { sequence } from "@sveltejs/kit/hooks";
-import {
-  ServerRenderer,
-  ServerRendererModeEnum
-} from "@happy-dom/server-renderer";
+import { ServerRenderer, ServerRendererModeEnum } from "@happy-dom/server-renderer";
 
 const renderer = new ServerRenderer({
-    browser: {
-        module: {
-            // Enables node modules resolution in Happy DOM for the setup script imports.
-            resolveNodeModules: {
-                url: "/$root/node_modules/",
-                directory: "./node_modules/",
-            }
-        },
-    },
-    render: {
-        // Uses "page" mode to avoid using NodeJS VM context's.
-        // This makes sure that that JavaScript execution environments without VM context support will be compatible (such as Cloudflare or Azure).
-        mode: ServerRendererModeEnum.page,
-        // Enables Shadow DOM support for all Web Components.
-        // It's also possible to use "serializableShadowRoots: true" to only serialize Shadow DOM's configured with "serializable: true".
-        allShadowRoots: true,
-        // JavaScript evaluation is disabled by default in Happy DOM and we want to keep it disabled as running the Svelte client-side code will not work during this stage.
-        // We can instead use a setup script to only import the Web Components we need.
-        setupScript: `
-            import "@web-component/button";
-            import "@web-component/carousel";
-            import "@web-component/icon";
-        `
-    }
+	browser: {
+		module: {
+			// Enables node modules resolution in Happy DOM for the setup script imports.
+			resolveNodeModules: {
+				url: "/$root/node_modules/",
+				directory: "./node_modules/"
+			}
+		}
+	},
+	render: {
+		// Uses "page" mode to avoid using NodeJS VM context's.
+		// This makes sure that that JavaScript execution environments without VM context support will be compatible (such as Cloudflare or Azure).
+		mode: ServerRendererModeEnum.page,
+		// Enables Shadow DOM support for all Web Components.
+		// It's also possible to use "serializableShadowRoots: true" to only serialize Shadow DOM's configured with "serializable: true".
+		allShadowRoots: true,
+		// JavaScript evaluation is disabled by default in Happy DOM and we want to keep it disabled as running the Svelte client-side code will not work during this stage.
+		// We can instead use a setup script to only import the Web Components we need.
+		setupScript: `
+			import "@web-component/button";
+			import "@web-component/carousel";
+			import "@web-component/icon";
+		`
+	}
 });
 
 const handleWebComponentSSR = async ({ event, resolve }) => {
-  const response = await resolve(event, {
-    // Hook into the page rendering to transform the HTML
-    transformPageChunk: async ({ html }) => {
-      // Render the page HTML using Happy DOM Server Renderer
-      // We use the "keepAlive: true" option to keep the render Worker's alive between calls for better performance
-      const results = await renderer.render([{
-        url: event.url.href,
-        html
-      }], { keepAlive: true });
+	const response = await resolve(event, {
+		// Hook into the page rendering to transform the HTML
+		transformPageChunk: async ({ html }) => {
+			// Render the page HTML using Happy DOM Server Renderer
+			// We use the "keepAlive: true" option to keep the render Worker's alive between calls for better performance
+			const results = await renderer.render(
+				[{ url: event.url.href, html }],
+				{ keepAlive: true }
+			);
 
-      // Return the transformed HTML content
-      return results[0].content;
-    },
-  });
-  return response;
+			// Return the transformed HTML content
+			return results[0].content;
+		}
+	});
+	return response;
 };
 
 export const handle = sequence(handleWebComponentSSR);
