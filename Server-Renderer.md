@@ -311,7 +311,7 @@ Next and final step is to upload the rendered files from the directory `./happy-
 <details>
   <summary><b>Server-Side Rendering of Web Components in SvelteKit</b></summary>
 
-[SvelteKit](https://svelte.dev/docs/kit/introduction) doesn't support server-side rendering of Web Components out of the box. However, by using `@happy-dom/server-renderer` you can add support for server-side rendering of Web Components in [SvelteKit](https://svelte.dev/docs/kit/introduction).
+SvelteKit doesn't support server-side rendering of Web Components out of the box. However, by using `@happy-dom/server-renderer` you can add support for server-side rendering of Web Components in [SvelteKit](https://svelte.dev/docs/kit/introduction).
 
 ```typescript
 import { sequence } from "@sveltejs/kit/hooks";
@@ -332,7 +332,7 @@ const renderer = new ServerRenderer({
 		// This makes sure that that JavaScript execution environments without VM context support will be compatible (such as Cloudflare or Azure).
 		mode: ServerRendererModeEnum.page,
 		// Enables Shadow DOM support for all Web Components.
-		// It's also possible to use "serializableShadowRoots: true" to only serialize Shadow DOM's configured with "serializable: true".
+		// It's also possible to use "serializableShadowRoots: true" instead to only serialize Shadow DOM's configured with "serializable: true".
 		allShadowRoots: true,
 		// JavaScript evaluation is disabled by default in Happy DOM and we want to keep it disabled as running the Svelte client-side code will not work during this stage.
 		// We can instead use a setup script to only import the Web Components we need.
