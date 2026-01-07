@@ -18,14 +18,16 @@ See all available command line arguments in the [CLI Documentation](https://gith
 
 This example will output the result to the file `./happy-dom/render/gb/en/index.html`.
 
+Note that JavaScript is disabled by default. To enable JavaScript, use the flag `--javascript`. A VM Context is not an isolated environment, and if you run untrusted JavaScript code you are at risk of RCE (Remote Code Execution) attacks. [Read more about risks and recommended security precautions here](https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning).
+
 ```bash
-npx @happy-dom/server-renderer "https://example.com/gb/en/"
+npx @happy-dom/server-renderer --javascript "https://example.com/gb/en/"
 ```
 
 or if you have it installed
 
 ```bash
-happy-dom-sr "https://example.com/gb/en/"
+happy-dom-sr --javascript "https://example.com/gb/en/"
 ```
 
 <details>
@@ -48,7 +50,7 @@ This will setup a virtual server that serves the content from the directory "./b
 The result will be saved to the file "./happy-dom/render/gb/en/index.html".
 
 ```bash
-happy-dom-sr --browser.fetch.virtualServer="https:\/\/example\.com\/[a-z]{2}\/[a-z]{2}\/"|"./build" "https://example.com/gb/en/"
+happy-dom-sr --javascript --browser.fetch.virtualServer="https:\/\/example\.com\/[a-z]{2}\/[a-z]{2}\/"|"./build" "https://example.com/gb/en/"
 ```
 
 Read more about virtual servers in the [API Documentation](https://github.com/capricorn86/happy-dom/wiki/IVirtualServer) for Happy DOM.
@@ -58,7 +60,7 @@ Read more about virtual servers in the [API Documentation](https://github.com/ca
 This will start a proxy server that proxies requests from https://localhost:3000 to https://example.com.
 
 ```bash
-happy-dom-sr --server --server.targetOrigin="https://example.com"
+happy-dom-sr --javascript --server --server.targetOrigin="https://example.com"
 ```
 
 #### Debugging
@@ -70,7 +72,7 @@ Setting the log level to 4 (debug) will provide with even more information (defa
 Note that debug information is collected after the page rendering has timed out. The default rendering timeout is 30 seconds and can be changed using the flag "--render.timeout".
 
 ```bash
-happy-dom-sr --debug --logLevel=4 "https://example.com/gb/en/"
+happy-dom-sr --javascript --debug --logLevel=4 "https://example.com/gb/en/"
 ```
 
 </details>
@@ -79,11 +81,16 @@ happy-dom-sr --debug --logLevel=4 "https://example.com/gb/en/"
 
 See all available configuration options in the [API Documentation](https://github.com/capricorn86/happy-dom/wiki/ServerRenderer).
 
+Note that JavaScript is disabled by default. To enable JavaScript, set the configuration `browser.enableJavaScriptEvaluation` to true. A VM Context is not an isolated environment, and if you run untrusted JavaScript code you are at risk of RCE (Remote Code Execution) attacks. [Read more about risks and recommended security precautions here](https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning).
+
 ```javascript
 import { ServerRenderer } from "@happy-dom/server-renderer";
 
 const renderer = new ServerRenderer({
 	// Your configuration options
+	browser: {
+		enableJavaScriptEvaluation: true,
+	},
 });
 
 const results = await renderer.render(["https://example.com/gb/en/"]);
@@ -107,6 +114,7 @@ import { ServerRenderer } from "@happy-dom/server-renderer";
 
 const renderer = new ServerRenderer({
 	browser: {
+		enableJavaScriptEvaluation: true,
 		fetch: {
 			virtualServers: [
 				{
@@ -145,6 +153,9 @@ import {
 } from "@happy-dom/server-renderer";
 
 const renderer = new ServerRenderer({
+	browser: {
+		enableJavaScriptEvaluation: true,
+	},
 	debug: true,
 	logLevel: ServerRendererLogLevelEnum.debug,
 	render: {
@@ -184,6 +195,9 @@ Start a proxy server that proxies requests from https://localhost:3000 to https:
 import { ServerRendererServer } from "@happy-dom/server-renderer";
 
 const server = new ServerRendererServer({
+	browser: {
+		enableJavaScriptEvaluation: true,
+	},
 	server: {
 		serverURL: "https://localhost:3000/gb/en/",
 		targetOrigin: "https://example.com",
@@ -252,6 +266,7 @@ import type { IOptionalServerRendererConfiguration } from "@happy-dom/server-ren
 
 export default <IOptionalServerRendererConfiguration>{
 	browser: {
+		enableJavaScriptEvaluation: true,
 		fetch: {
 			virtualServers: [
 				{
