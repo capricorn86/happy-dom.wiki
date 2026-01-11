@@ -208,6 +208,23 @@ await server.start();
 
 </details>
 
+#### Render HTML strings
+
+Rendering HTML strings instead of URLs is also supported.
+
+```javascript
+import { ServerRenderer } from "@happy-dom/server-renderer";
+
+const results = await renderer.render(
+	[{ html: '<html><body>Hello world!</body></html>', url: 'https://localhost:3000' }]
+);
+
+console.log(results[0].url);
+console.log(results[0].content);
+```
+
+</details>
+
 ## Advanced
 
 <details>
