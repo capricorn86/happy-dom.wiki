@@ -206,8 +206,6 @@ const server = new ServerRendererServer({
 await server.start();
 ```
 
-</details>
-
 #### Render HTML strings
 
 Rendering HTML strings instead of URLs is also supported.
@@ -222,7 +220,6 @@ const results = await renderer.render(
 console.log(results[0].url);
 console.log(results[0].content);
 ```
-
 </details>
 
 ## Advanced
