@@ -175,7 +175,7 @@ import { ServerRenderer } from "@happy-dom/server-renderer";
 
 const results = await renderer.render(
 	["https://example.com/gb/en/", "https://example.com/us/en/"],
-	{ keepAlive: true }
+	{ keepAlive: true },
 );
 
 for (const result of results) {
@@ -213,13 +213,17 @@ Rendering HTML strings instead of URLs is also supported.
 ```javascript
 import { ServerRenderer } from "@happy-dom/server-renderer";
 
-const results = await renderer.render(
-	[{ html: '<html><body>Hello world!</body></html>', url: 'https://localhost:3000' }]
-);
+const results = await renderer.render([
+	{
+		html: "<html><body>Hello world!</body></html>",
+		url: "https://localhost:3000",
+	},
+]);
 
 console.log(results[0].url);
 console.log(results[0].content);
 ```
+
 </details>
 
 ## Advanced
@@ -329,7 +333,10 @@ SvelteKit doesn't support server-side rendering of Web Components out of the box
 
 ```typescript
 import { sequence } from "@sveltejs/kit/hooks";
-import { ServerRenderer, ServerRendererModeEnum } from "@happy-dom/server-renderer";
+import {
+	ServerRenderer,
+	ServerRendererModeEnum,
+} from "@happy-dom/server-renderer";
 
 const renderer = new ServerRenderer({
 	browser: {
@@ -337,9 +344,9 @@ const renderer = new ServerRenderer({
 			// Enables node modules resolution in Happy DOM for the setup script imports.
 			resolveNodeModules: {
 				url: "/$root/node_modules/",
-				directory: "./node_modules/"
-			}
-		}
+				directory: "./node_modules/",
+			},
+		},
 	},
 	render: {
 		// Uses "page" mode to avoid using NodeJS VM context's.
@@ -354,8 +361,8 @@ const renderer = new ServerRenderer({
 			import "@web-component/button";
 			import "@web-component/carousel";
 			import "@web-component/icon";
-		`
-	}
+		`,
+	},
 });
 
 const handleWebComponentSSR = async ({ event, resolve }) => {
@@ -366,12 +373,12 @@ const handleWebComponentSSR = async ({ event, resolve }) => {
 			// We use the "keepAlive: true" option to keep the render Worker's alive between calls for better performance
 			const results = await renderer.render(
 				[{ url: event.url.href, html }],
-				{ keepAlive: true }
+				{ keepAlive: true },
 			);
 
 			// Return the transformed HTML content
 			return results[0].content;
-		}
+		},
 	});
 	return response;
 };
@@ -402,10 +409,12 @@ document.head.appendChild(meta);
 
 Adding server-side rendering to your application can reduce the time to first meaningful paint, but will by default increase the overall load for the client. Here are some tips to improve the performance of your server-side rendering:
 
--   **Use CSS files**: Using CSS files instead of inline styles will reduce the size of the HTML document, however, it may cause layout shifts if the CSS file is large and takes time to load. You can mitigate this by inlining critical CSS and loading the rest of the CSS asynchronously.
--   **Only render what is needed**: Avoid rendering parts of the page that are not needed. You can detect if it is a server environment by checking `navigator.userAgent` and conditionally render parts of the page.
--   **Minimize JavaScript**: Minimize the amount of JavaScript that is executed on the client on first load. This will reduce the time to interactive and improve the overall performance of the page. You can use code splitting and lazy loading to achieve this.
--   **Micro Frontends using Web Components**: One way to structure your application is to use micro frontends using Web Components. The configuration `render.serializableShadowRoots` tells the server render to serialize shadow DOMs with the [serializable option](https://developer.mozilla.org/en-US/docs/Web/API/Element/attachShadow#serializable) set to true.
--   **Cache rendered pages**: You can use a CDN or a caching layer to achieve this. Use cache headers like `Cache-Control` to control how long the rendered HTML should be cached.
+- **CSS files**: Using CSS files instead of inline styles will reduce the size of the HTML document, however, it may cause layout shifts if the CSS file is large and takes time to load. You can mitigate this by inlining critical CSS and loading the rest of the CSS asynchronously.
+- **Only render what is needed**: Avoid rendering parts of the page that are not needed. You can detect if it is a server environment by checking `navigator.userAgent` and conditionally render parts of the page.
+- **Minimize JavaScript**: Minimize the amount of JavaScript that is executed on the client on first load. This will reduce the time to interactive and improve the overall performance of the page. You can use code splitting and lazy loading to achieve this.
+- **Micro Frontends using Web Components**: One way to structure your application is to use micro frontends using Web Components. The configuration `render.serializableShadowRoots` tells the server render to serialize shadow DOMs with the [serializable option](https://developer.mozilla.org/en-US/docs/Web/API/Element/attachShadow#serializable) set to true.
+- **Cache rendered pages**: You can use a CDN or a caching layer to achieve this. Use cache headers like `Cache-Control` to control how long the rendered HTML should be cached.
+- **Avoid costly DOM API calls**: Avoid using costly DOM API calls during the rendering process (such as `getComputedStyle()`). These calls can slow down the rendering process significantly. You can use the "inspect" configuration option and connect to the inspector using Chrome DevTools to identify any performance bottlenecks during rendering.
+- **Page vs Browser mode**: "page" mode reused resources (such as compiled ESM modules) between renders, while "browser" mode creates a new isolated environment for each render. If you don't need full isolation between renders, using "page" mode may improve performance. Be aware that ESM modules that are reused can have memory leaks in them if they are not designed to be reused.
 
 </details>
