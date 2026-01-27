@@ -333,6 +333,7 @@ SvelteKit doesn't support server-side rendering of Web Components out of the box
 
 ```typescript
 import { sequence } from "@sveltejs/kit/hooks";
+import type { Handle } from "@sveltejs/kit";
 import {
 	ServerRenderer,
 	ServerRendererModeEnum,
@@ -349,8 +350,9 @@ const renderer = new ServerRenderer({
 		},
 	},
 	render: {
-		// Uses "page" mode to avoid using NodeJS VM context's.
-		// This makes sure that that JavaScript execution environments without VM context support will be compatible (such as Cloudflare or Azure).
+		// The "page" render mode only renders one page per Worker and doesn't use a VM context for each page (some JavaScript execution environments doesn't support VM context).
+		// When the "keepAlive" option is used, it will reuse resources (such as ESM modules) between renders and can therefore improve performance.
+		// Be aware that ESM modules that are reused can have memory leaks in them if they are not designed to be reused.
 		mode: ServerRendererModeEnum.page,
 		// Enables Shadow DOM support for all Web Components.
 		// It's also possible to use "serializableShadowRoots: true" instead to only serialize Shadow DOM's configured with "serializable: true".
@@ -365,7 +367,7 @@ const renderer = new ServerRenderer({
 	},
 });
 
-const handleWebComponentSSR = async ({ event, resolve }) => {
+const handleWebComponentSSR: Handle = async ({ event, resolve }) => {
 	const response = await resolve(event, {
 		// Hook into the page rendering to transform the HTML
 		transformPageChunk: async ({ html }) => {
