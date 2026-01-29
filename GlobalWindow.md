@@ -4,7 +4,7 @@ Each Window in Happy DOM is usually a [Node.js VM Context](https://nodejs.org/ap
 
 Running Happy DOM in the global scope can be useful for setting up a test environment running in its own Node process.
 
-The package [@happy-dom/global-registrator](https://github.com/capricorn86/happy-dom/tree/master/packages/global-registrator) can be used to make this easier to setup.
+The package [@happy-dom/global-registrator](https://github.com/capricorn86/happy-dom/tree/master/packages/@happy-dom/global-registrator) can be used to make this easier to setup.
 
 **Signature:**
 
