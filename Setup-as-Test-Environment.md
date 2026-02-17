@@ -6,7 +6,8 @@
 
 [Link to guide](https://vitest.dev/config/#environment)
 
-**Timer Functionality**
+<details>
+  <summary>Timer Functionality</summary>
 
 `happyDOM.waitUntilComplete()` and `happyDOM.abort()` doesn't fully work by default in Vitest, as Vitest doesn't use the timer methods from Happy DOM. The timer settings will have no effect for the same reason.
 
@@ -32,6 +33,7 @@ global.queueMicrotask = browserWindow.queueMicrotask;
 ```
 
 Hopefully this can be fixed soon.
+</details>
 
 ## Bun
 
@@ -43,7 +45,9 @@ Hopefully this can be fixed soon.
 
 Node.js v23 adds support for a [built in test runner](https://nodejs.org/api/test.html). The package [@happy-dom/global-registrator](https://github.com/capricorn86/happy-dom/wiki/Global-Registrator) can be used to setup Happy DOM as an envionment for it.
 
-Note that the Happy DOM environment needs to be imported before any setup scripts or tests in order for them to be executed within the Happy DOM environment.
+<details>
+  <summary>Guide</summary>
+Happy DOM environment needs to be imported before any setup scripts or tests in order for them to be executed within the Happy DOM environment.
 
 1. Create a file called `happy-dom-env.ts` (or any other name you prefer).
 2. Add the following to it:
@@ -65,6 +69,7 @@ Note that the Happy DOM environment needs to be imported before any setup script
        }
     }
     ```
+</details>
 
 ## Testing Library
 
@@ -84,7 +89,8 @@ Happy DOM provide with an interface for accessing the Browser API functionality 
 
 Read more about which methods and properties it has in the API documention for [DetachedWindowAPI](https://github.com/capricorn86/happy-dom/wiki/DetachedWindowAPI).
 
-### Type definition
+<details>
+  <summary>Type definition</summary>
 
 If you are using Typescript and you wish to be able to access the `happyDOM` property globally, you can achieve this by creating a type definition file for your project.
 
@@ -105,12 +111,17 @@ If you are using Typescript and you wish to be able to access the `happyDOM` pro
        "include": ["./test.global.d.ts"]
     }
     ```
+</details>
 
 # Mocking / Spying
 
-## Storage
+#### Storage
+It is common to mock local and session storage for unit tests. `Storage` mocking is a special case as according to spec, `Object.getOwnPropertyDescriptor()` should return `undefined` for methods in the `Storage` class, which is something Jest doesn't play well with. You can instead mock the prototype using `jest.spyOn(Storage.prototype, "getItem")`.
 
-It is common to mock local and session storage for unit tests. `Storage` mocking is a special case as according to spec, `Object.getOwnPropertyDescriptor()` should return `undefined` for methods in the `Storage` class, which is something Jest doesn't play well with.
+<details>
+  <summary>Examples</summary>
+
+
 
 ### Vitest
 
@@ -146,3 +157,4 @@ it("Should be able to spy on Storage.prototype.getItem().", () => {
    expect(localStorage.getItem("key1")).toBe("mocked");
 });
 ```
+</details>
