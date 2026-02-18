@@ -8,7 +8,7 @@ class Window extends BrowserWindow
 
 ### Extends
 
-[BrowserWindow](https://github.com/capricorn86/happy-dom/wiki/BrowserWindow);
+[BrowserWindow](https://github.com/capricorn86/happy-dom/wiki/BrowserWindow)
 
 ### Constructor
 
