@@ -4,7 +4,7 @@
 
 [Vitest](https://vitest.dev/) supports Happy DOM out of the box.
 
-[Link to guide](https://vitest.dev/config/#environment)
+[Link to guide](https://vitest.dev/config/environment.html)
 
 <details>
   <summary>Timer Functionality</summary>
