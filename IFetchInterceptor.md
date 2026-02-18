@@ -8,12 +8,12 @@ interface IFetchInterceptor
 
 ### Properties
 
-| Property            | Type                                                                                              | Default | Description |
-| ------------------- | ------------------------------------------------------------------------------------------------- | ------- | ----------- | 
-| beforeAsyncRequest? | (context: { request: Request; window: BrowserWindow; }) => Promise<Response \| void>  |             | Hook that is dispatched before making an async request. Return a Response object to use it instead of performing the fetch.                               |
-| beforeSyncRequest?  | (context: { request: Request; window: BrowserWindow; }) => ISyncResponse \| void    |             | Hook that is dispatched before making a sync request. Return an object following the ISyncResponse interface to use it instead of performing the fetch. |
-| afterAsyncResponse? | (context: { request: Request; response: Response; window: BrowserWindow; }) => Promise<Response \| void>   |             | Hook that is dispatched after receiving the response for an async request.                                                                                |
-| afterSyncResponse?  | (context: { request: Request; response: ISyncResponse; window: BrowserWindow; }) => ISyncResponse \| void    |             | Hook that is dispatched after receiving the response for a sync request.                                                                                  |
+| Property            | Type |                                                                                              Description |
+| ------------------- | ------------------------------------------------------------------------------------------------- | ----------- | 
+| beforeAsyncRequest? | (context: { request: Request; window: BrowserWindow; }) => Promise<Response \| void>  |  Hook that is dispatched before making an async request. Return a Response object to use it instead of performing the fetch.                               |
+| beforeSyncRequest?  | (context: { request: Request; window: BrowserWindow; }) => ISyncResponse \| void    |Hook that is dispatched before making a sync request. Return an object following the ISyncResponse interface to use it instead of performing the fetch. |
+| afterAsyncResponse? | (context: { request: Request; response: Response; window: BrowserWindow; }) => Promise<Response \| void>   | Hook that is dispatched after receiving the response for an async request.                                                                                |
+| afterSyncResponse?  | (context: { request: Request; response: ISyncResponse; window: BrowserWindow; }) => ISyncResponse \| void    | Hook that is dispatched after receiving the response for a sync request.                                                                                  |
 
 
 ### Example
