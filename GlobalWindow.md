@@ -6,11 +6,15 @@ Running Happy DOM in the global scope can be useful for setting up a test enviro
 
 The package [@happy-dom/global-registrator](https://github.com/capricorn86/happy-dom/tree/master/packages/@happy-dom/global-registrator) can be used to make this easier to setup.
 
-**Signature:**
+### Signature
 
 ```typescript
 class GlobalWindow extends Window
 ```
+
+### Extends
+
+[Window](https://github.com/capricorn86/happy-dom/wiki/Window)
 
 ### Example
 
