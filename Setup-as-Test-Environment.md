@@ -79,49 +79,11 @@ Happy DOM environment needs to be imported before any setup scripts or tests in 
 
 Happy DOM provide with a package called [@happy-dom/jest-environment](https://github.com/capricorn86/happy-dom/wiki/Jest-Environment) that makes it possible to use Happy DOM with [Jest](https://jestjs.io/).
 
-## Global Registrator
-
-Happy DOM provide with a package called [@happy-dom/global-registrator](https://github.com/capricorn86/happy-dom/wiki/Global-Registrator) that can register Happy DOM globally, which makes it easy to setup your own testing environment.
-
-# Browser API
-
-Happy DOM provide with an interface for accessing the Browser API functionality in test environments. It is accessible through the property `Window.happyDOM`. It provide with various functionality, such as changing viewport or settings at runtime.
-
-Read more about which methods and properties it has in the API documention for [DetachedWindowAPI](https://github.com/capricorn86/happy-dom/wiki/DetachedWindowAPI).
 
 <details>
-  <summary>Type definition</summary>
+  <summary>Mocking Storage API</summary>
 
-If you are using Typescript and you wish to be able to access the `happyDOM` property globally, you can achieve this by creating a type definition file for your project.
-
-1. Create the file `test.global.d.ts`
-2. Add the following to it:
-
-    ```typescript
-    import type DetachedWindowAPI from "happy-dom/lib/window/DetachedWindowAPI.js";
-
-    declare global {
-       const happyDOM: DetachedWindowAPI;
-    }
-    ```
-
-3. Add the file as an include to your `tsconfig.json`:
-    ```json
-    {
-       "include": ["./test.global.d.ts"]
-    }
-    ```
-</details>
-
-# Mocking / Spying
-
-#### Storage
 It is common to mock local and session storage for unit tests. `Storage` mocking is a special case as according to spec, `Object.getOwnPropertyDescriptor()` should return `undefined` for methods in the `Storage` class, which is something Jest doesn't play well with. You can instead mock the prototype using `jest.spyOn(Storage.prototype, "getItem")`.
-
-<details>
-  <summary>Examples</summary>
-
-
 
 ### Vitest
 
@@ -157,4 +119,38 @@ it("Should be able to spy on Storage.prototype.getItem().", () => {
    expect(localStorage.getItem("key1")).toBe("mocked");
 });
 ```
+</details>
+
+## Global Registrator
+
+Happy DOM provide with a package called [@happy-dom/global-registrator](https://github.com/capricorn86/happy-dom/wiki/Global-Registrator) that can register Happy DOM globally, which makes it easy to setup your own testing environment.
+
+# Browser API
+
+Happy DOM provide with an interface for accessing the Browser API functionality in test environments. It is accessible through the property `Window.happyDOM`. It provide with various functionality, such as changing viewport or settings at runtime.
+
+Read more about which methods and properties it has in the API documention for [DetachedWindowAPI](https://github.com/capricorn86/happy-dom/wiki/DetachedWindowAPI).
+
+<details>
+  <summary>Type definition</summary>
+
+If you are using Typescript and you wish to be able to access the `happyDOM` property globally, you can achieve this by creating a type definition file for your project.
+
+1. Create the file `test.global.d.ts`
+2. Add the following to it:
+
+    ```typescript
+    import type DetachedWindowAPI from "happy-dom/lib/window/DetachedWindowAPI.js";
+
+    declare global {
+       const happyDOM: DetachedWindowAPI;
+    }
+    ```
+
+3. Add the file as an include to your `tsconfig.json`:
+    ```json
+    {
+       "include": ["./test.global.d.ts"]
+    }
+    ```
 </details>
