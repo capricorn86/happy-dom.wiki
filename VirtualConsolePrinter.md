@@ -29,6 +29,12 @@ class VirtualConsolePrinter
 | [readAsString()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.readAsString()>)               | string                                                                                              | Reads the stream, where each log entry is stringified. This will clear the stream.              |
 | [close()](<https://github.com/capricorn86/happy-dom/wiki/VirtualConsolePrinter.close()>)                      | string                                                                                              | Closes the printer. This will clear the log entries and block any new entries from being added. |
 
+### Events
+| Name | Description |
+| ---- | ----------- |
+| print| Triggered when a new log entry is added |
+| clear | Triggered when the `clear()` method is called |
+
 ### Examples
 
 #### Example 1
