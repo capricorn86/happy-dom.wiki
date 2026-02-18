@@ -40,8 +40,6 @@ window.close();
 
 A simple example of how to use the **Browser** class. For more information, see [Browser API documentation](https://github.com/capricorn86/happy-dom/wiki/Browser).
 
-#### Example 1
-
 ```typescript
 import { Browser, BrowserErrorCaptureEnum } from 'happy-dom';
 
