@@ -83,7 +83,9 @@ Happy DOM provide with a package called [@happy-dom/jest-environment](https://gi
 <details>
   <summary>Mocking Storage API</summary>
 
-It is common to mock local and session storage for unit tests. Storage mocking is a special case, as according to spec, `Object.getOwnPropertyDescriptor()` should return `undefined` for methods in the `Storage` class, which is something Jest doesn't play well with. You can instead mock the prototype using `jest.spyOn(Storage.prototype, "getItem")`.
+It is common to mock local and session storage for unit tests. Storage mocking is a special case, as according to spec, `Object.getOwnPropertyDescriptor()` should return `undefined` for methods in the `Storage` class, which is something Jest doesn't play well with.
+
+You can instead mock the prototype using `jest.spyOn(Storage.prototype)`.
 
 ### Vitest
 
