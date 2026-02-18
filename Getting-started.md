@@ -43,23 +43,6 @@ Two simple examples of how to use the **Browser** class. For more information, s
 #### Example 1
 
 ```typescript
-import { Browser } from "happy-dom";
-
-const browser = new Browser();
-const page = browser.newPage();
-
-page.url = 'https://example.com';
-page.content = '<html><body>Hello world!</body></html>';
-
-// Outputs "Hello world!"
-console.log(page.mainFrame.document.body.textContent);
-
-await browser.close();
-```
-
-#### Example 2
-
-```typescript
 import { Browser, BrowserErrorCaptureEnum } from 'happy-dom';
 
 const browser = new Browser({ settings: { errorCapture: BrowserErrorCaptureEnum.processLevel } });
