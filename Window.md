@@ -6,6 +6,24 @@ Window represents a window instance detached from a [Browser](https://github.com
 class Window extends BrowserWindow
 ```
 
+### Constructor
+
+| Parameter | Type | Default value | Description |
+| ---- | ---- | ---- | ----------- |
+| options? | object | | Window options. |
+| options.url? | string | about:blank | URL of the page. |
+| options.height? | number | 768 | Height of the window. |
+| options.width? | number | 1024 | Width of the window. |
+| options.console? | Console | Instance of [VirtualConsole](https://github.com/capricorn86/happy-dom/wiki/VirtualConsole) | Console instance to use. |
+| options.settings? | [IOptionalBrowserSettings](https://github.com/capricorn86/happy-dom/wiki/IOptionalBrowserSettings) | | Browser settings. |
+
+### Properties
+
+| Property     | Modifiers | Type                                                                                 | Description                                                           |
+| -------- | --------- | ------------------------------------------------------------------------------------ | --------------------------------------------------------------------- |
+| happyDOM | readonly  | [DetachedWindowAPI](https://github.com/capricorn86/happy-dom/wiki/DetachedWindowAPI) | API for communicating with the underlying browser when inside a detached Window. |
+
+
 ### Example
 
 ```typescript
@@ -36,20 +54,3 @@ console.log(document.body.innerHTML);
 // Close window
 await window.happyDOM.close();
 ```
-
-### Constructor
-
-| Parameter | Type | Default value | Description |
-| ---- | ---- | ---- | ----------- |
-| options? | object | | Window options. |
-| options.url? | string | about:blank | URL of the page. |
-| options.height? | number | 768 | Height of the window. |
-| options.width? | number | 1024 | Width of the window. |
-| options.console? | Console | Instance of [VirtualConsole](https://github.com/capricorn86/happy-dom/wiki/VirtualConsole) | Console instance to use. |
-| options.settings? | [IOptionalBrowserSettings](https://github.com/capricorn86/happy-dom/wiki/IOptionalBrowserSettings) | | Browser settings. |
-
-### Properties
-
-| Property     | Modifiers | Type                                                                                 | Description                                                           |
-| -------- | --------- | ------------------------------------------------------------------------------------ | --------------------------------------------------------------------- |
-| happyDOM | readonly  | [DetachedWindowAPI](https://github.com/capricorn86/happy-dom/wiki/DetachedWindowAPI) | API for communicating with the underlying browser when inside a detached Window. |
