@@ -32,7 +32,7 @@ class VirtualConsolePrinter
 ### Events
 | Name | Description |
 | ---- | ----------- |
-| print| Triggered when a new log entry is added |
+| print| Triggered when a new log entry was added |
 | clear | Triggered when the `clear()` method is called |
 
 ### Examples
