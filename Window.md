@@ -1,10 +1,14 @@
 Window represents a window instance detached from a [Browser](https://github.com/capricorn86/happy-dom/wiki/Browser).
 
-**Signature:**
+### Signature
 
 ```typescript
 class Window extends BrowserWindow
 ```
+
+### Extends
+
+[BrowserWindow](https://github.com/capricorn86/happy-dom/wiki/BrowserWindow);
 
 ### Constructor
 
