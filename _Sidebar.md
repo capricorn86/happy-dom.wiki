@@ -9,6 +9,7 @@
   <ul>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Global-Registrator"><b>Global Registrator</b></a></p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Jest-Environment"><b>Jest Environment</b></a></p>
+    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/capricorn86/happy-dom/wiki/Node-Canvas-Adapter"><b>Node Canvas Adapter</b></a></p>
     <details>
       <summary><a href="https://github.com/capricorn86/happy-dom/wiki/Server-Renderer"><b>Server-Renderer</b></a></summary>
       <br>
