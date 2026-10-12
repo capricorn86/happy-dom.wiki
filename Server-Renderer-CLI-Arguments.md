@@ -31,7 +31,8 @@
 | `--browser.enableJavaScriptEvaluation` |   `--javascript`, `--javaScript`, `--j`   | `boolean` | Enables JavaScript evaluation. A VM Context is not an isolated environment, and if you run untrusted JavaScript code you are at risk of RCE (Remote Code Execution) attacks. [Read more about risks and recommended security precautions here](https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning). | `false` |
 | `--browser.suppressInsecureJavaScriptEnvironmentWarning` |   `--suppressJavaScriptWarning`, `--sj`   | `boolean` | Suppresses the warning that is printed when the JavaScript execution environment is insecure. | `false` |
 | `--browser.disableJavaScriptFileLoading` |      | `boolean` | Disables JavaScript file loading.  | `false` |
-| `--browser.disableCSSFileLoading` |      | `boolean` | Disables CSS file loading.  | `false` |
+| `--browser.enableCSSFileLoading` |  `--css`, `-c`    | `boolean` | Enables CSS file loading.  | `false` |
+| `--browser.enableIframePageLoading` |  `--iframe`, `-if`    | `boolean` | Enables iframe page loading.  | `false` |
 | `--browser.disableComputedStyleRendering` |     | `boolean` | Disables computed style rendering.  | `false` |
 | `--browser.timer.maxTimeout` |     | `boolean` | Maximum value for `setTimeout` and `setInterval`.  |  |
 | `--browser.timer.maxIntervalTime` |     | `boolean` | Maximum interval time for `setInterval`.  |  |
