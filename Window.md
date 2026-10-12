@@ -18,7 +18,7 @@ class Window extends BrowserWindow
 | options.url? | string | about:blank | URL of the page. |
 | options.height? | number | 768 | Height of the window. |
 | options.width? | number | 1024 | Width of the window. |
-| options.console? | Console | Instance of [VirtualConsole](https://github.com/capricorn86/happy-dom/wiki/VirtualConsole) | Console instance to use. Security warning: [Native console instance references the process](https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning). |
+| options.console? | Console | Instance of [VirtualConsole](https://github.com/capricorn86/happy-dom/wiki/VirtualConsole) | Console instance to use. Security warning: [Native Node.js console instance references the process](https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning). |
 | options.settings? | [IOptionalBrowserSettings](https://github.com/capricorn86/happy-dom/wiki/IOptionalBrowserSettings) | | Browser settings. |
 
 ### Properties
